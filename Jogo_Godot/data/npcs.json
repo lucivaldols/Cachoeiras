@@ -1,0 +1,194 @@
+{
+ "pesquisador": {
+  "nome": "Pesquisador",
+  "modelo": "Ambientalista",
+  "reserva": "Turista",
+  "x": 151.5,
+  "z": 51,
+  "g": -152,
+  "oi": "Oi! Eu estudo as águas da serra. Cuidar da nascente é cuidar do rio inteiro.",
+  "conversas": [
+   [
+    "O que é uma nascente?",
+    "É o lugar onde a água guardada debaixo da terra aparece na superfície. Ali pode começar um rio."
+   ],
+   [
+    "Por que a mata é importante?",
+    "As raízes seguram a terra e ajudam a chuva a entrar no chão. Sem mata na beira, a terra cai dentro do rio."
+   ]
+  ]
+ },
+ "brigadista": {
+  "nome": "Brigadista",
+  "modelo": "Brigadista",
+  "reserva": "Aventureira",
+  "x": -167.7,
+  "z": -78.0,
+  "g": 162,
+  "oi": "Olá! A brigada cuida da mata o ano todo. Fogo e lixo são grandes problemas na trilha.",
+  "conversas": [
+   [
+    "Como evitar incêndio?",
+    "Não faça fogueira na mata, não jogue bituca nem vidro e não queime lixo. Viu fogo? Ligue 193."
+   ],
+   [
+    "O que levar na trilha?",
+    "Água, boné, calçado fechado, lanche e um saquinho para trazer o seu lixo de volta."
+   ]
+  ]
+ },
+ "guia": {
+  "nome": "Guia da trilha",
+  "modelo": "Guia",
+  "reserva": "Aventureira",
+  "x": -334.4,
+  "z": -343.0,
+  "g": -60,
+  "oi": "Boa trilha! Daqui já dá para ouvir a cachoeira.",
+  "conversas": [
+   [
+    "Como nadar com segurança?",
+    "Entre devagar, não pule de cabeça e não suba em pedra molhada. Nunca vá sozinho."
+   ],
+   [
+    "O que é cabeça d'água?",
+    "É quando chove lá em cima da serra e o rio sobe de repente. Se a água ficar barrenta ou subir, saia na hora."
+   ]
+  ]
+ },
+ "vendedora": {
+  "nome": "Vendedora",
+  "modelo": "Aventureira",
+  "reserva": "Turista",
+  "loja": true,
+  "x": 156.6,
+  "z": 56.5,
+  "g": -90,
+  "oi": "Olha a fruta fresquinha! Fruta recupera a vida e água recupera a mana. Tem bota e perneira para quem vai subir a serra.",
+  "conversas": [
+   [
+    "Como ganho moedas?",
+    "Cumpra missões, recolha lixo, registre bichos no álbum e espante os bichos bravos."
+   ],
+   [
+    "Como me protejo na trilha?",
+    "Bota e perneira protegem de picada. Elas diminuem o dano dos ataques. Abra a mochila para equipar."
+   ]
+  ]
+ },
+ "vendedor": {
+  "nome": "Vendedor da trilha",
+  "modelo": "Turista",
+  "reserva": "Aventureira",
+  "loja": true,
+  "x": -176.7,
+  "z": -90.3,
+  "g": -20,
+  "oi": "Última parada antes da serra! Vai subir sem água? Abasteça aqui.",
+  "conversas": [
+   [
+    "Como espanto um bicho bravo?",
+    "Chegue perto e use Atacar. Ninguém se machuca: o bicho leva um susto e vai embora. Se a vida baixar, corra!"
+   ],
+   [
+    "O que são os chefões?",
+    "São três desafios grandes da serra. Quem dá essas missões são o guia, o pesquisador e o brigadista. Vá com a vida cheia."
+   ]
+  ]
+ },
+ "contadora": {
+  "nome": "Contadora de histórias",
+  "modelo": "Turista",
+  "reserva": "Aventureira",
+  "x": 147,
+  "z": 96,
+  "g": -110,
+  "oi": "Cada canto desta vila tem uma história. Quer ouvir?",
+  "conversas": [
+   [
+    "De onde vem o nome Itaitu?",
+    "É tupi e quer dizer \"pedra grande\". Antes a vila se chamava Riachão, e depois Serra Azul."
+   ],
+   [
+    "Quem morava aqui antes?",
+    "Os Payayá e outros povos indígenas. Depois chegaram garimpeiros, gente escravizada da África e europeus."
+   ]
+  ]
+ },
+ "dona_palha": {
+  "nome": "Dona da Palha",
+  "modelo": "Aventureira",
+  "reserva": "Turista",
+  "x": 147,
+  "z": 32,
+  "g": -100,
+  "oi": "Vassoura de palha de licuri e cesto de cipó: tudo feito à mão aqui na vila.",
+  "conversas": [
+   [
+    "Como era a feira?",
+    "Era na Praça da Matriz, às segundas. Tinha rapadura, beiju, caçuá e balaio feitos pelas mulheres."
+   ],
+   [
+    "Por que comprar daqui?",
+    "O dinheiro fica com a gente da vila, e o saber de fazer não se perde."
+   ]
+  ]
+ },
+ "mestre_fitas": {
+  "nome": "Mestre das Fitas",
+  "modelo": "Guia",
+  "reserva": "Ambientalista",
+  "x": 146,
+  "z": 60,
+  "g": -100,
+  "oi": "Sanfona, pandeiro e triângulo! Bora trançar as fitas?",
+  "conversas": [
+   [
+    "O que é a Dança de Fitas?",
+    "Cada um segura uma fita presa num mastro e a gente dança trançando, cantando junto."
+   ],
+   [
+    "Por que ensinar as crianças?",
+    "Se ninguém ensinar, a brincadeira some. Cultura viva é cultura que passa adiante."
+   ]
+  ]
+ },
+ "raizeira": {
+  "nome": "Raizeira",
+  "modelo": "Turista",
+  "reserva": "Aventureira",
+  "x": 220,
+  "z": 61,
+  "g": -90,
+  "oi": "Cada planta do meu quintal tem nome e história.",
+  "conversas": [
+   [
+    "Quem são as raizeiras?",
+    "Mulheres e homens que conhecem as plantas. É um saber que veio dos povos indígenas e africanos."
+   ],
+   [
+    "Posso usar planta como remédio?",
+    "Só com orientação de quem sabe e do posto de saúde. Planta errada também faz mal."
+   ]
+  ]
+ },
+ "guardiao": {
+  "nome": "Seu Guardião",
+  "modelo": "Ambientalista",
+  "reserva": "Guia",
+  "x": -160,
+  "z": -66,
+  "g": 30,
+  "oi": "Eu não corto árvore, não toco fogo e não caço. Me chamavam de doido!",
+  "conversas": [
+   [
+    "Por que cuidar da mata?",
+    "Não é por mim, é pelas outras gerações. A mata segura a água e a terra."
+   ],
+   [
+    "O fogo faz mal à serra?",
+    "O campo de pedra não nasceu para o fogo. Depois que queima, pode levar décadas para voltar."
+   ]
+  ]
+ }
+}

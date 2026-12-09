@@ -1,0 +1,11 @@
+# so o jogo e as ferramentas dele
+/*
+!/.gitignore
+!/README.md
+!/Jogo_Godot/
+!/guia/
+Jogo_Godot/.godot/
+guia/v/
+__pycache__/
+*.apk
+*.tmp

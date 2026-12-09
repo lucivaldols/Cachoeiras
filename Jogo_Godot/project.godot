@@ -1,0 +1,54 @@
+config_version=5
+
+[application]
+
+config/name="Caça às Cachoeiras"
+config/description="Aventura e educação ambiental em Itaitu, Jacobina-BA"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/version="0.5.0"
+config/quit_on_go_back=false
+config/icon="res://icon.png"
+boot_splash/bg_color=Color(0.09, 0.2, 0.22, 1)
+boot_splash/show_image=false
+
+[autoload]
+
+Jogo="*res://scripts/core/jogo.gd"
+Controles="*res://scripts/core/controles.gd"
+Som="*res://scripts/core/som.gd"
+Radio="*res://scripts/core/radio.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false
+pointing/emulate_mouse_from_touch=true
+
+[layer_names]
+
+3d_physics/layer_1="mundo"
+3d_physics/layer_2="jogador"
+3d_physics/layer_3="npc"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+common/physics_interpolation=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+lights_and_shadows/directional_shadow/size=2048
+lights_and_shadows/directional_shadow/size.mobile=1024
+anti_aliasing/quality/msaa_3d=1
+environment/defaults/default_clear_color=Color(0.6, 0.8, 0.92, 1)

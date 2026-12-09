@@ -1,0 +1,45 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://cl21jqm6couth"
+path.s3tc="res://.godot/imported/Mirante_pedra_cinza_cor.jpg-c3a10a59de32b1df978e995b3575998d.s3tc.ctex"
+path.etc2="res://.godot/imported/Mirante_pedra_cinza_cor.jpg-c3a10a59de32b1df978e995b3575998d.etc2.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "fada114e6d3989a3f50438642b37ef1e"
+}
+
+[deps]
+
+source_file="res://assets/cenarios/Mirante_pedra_cinza_cor.jpg"
+dest_files=["res://.godot/imported/Mirante_pedra_cinza_cor.jpg-c3a10a59de32b1df978e995b3575998d.s3tc.ctex", "res://.godot/imported/Mirante_pedra_cinza_cor.jpg-c3a10a59de32b1df978e995b3575998d.etc2.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=256
+detect_3d/compress_to=0

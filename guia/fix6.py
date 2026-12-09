@@ -1,0 +1,5 @@
+p='bichos.py'; s=open(p,encoding='utf8').read()
+s=s.replace("vmat('pelagem', rough)","vmat(f'pelagem_{int(rough*100)}', rough)")
+a="[E(HC + A([0, .03, -.015]), (.058, .060, .050))]"; assert a in s; s=s.replace(a,"[E(HC + A([0, .03, -.015]), (.058, .060, .050)), E((0, -.064, .496), (.0545, .0545, .0545))]")
+a="b['cabeca'] = (HC + A([0, .05, 0])"; assert a in s; s=s.replace(a,"b['cabeca'] = (A([0, -.064, .496])")
+open(p,'w',encoding='utf8').write(s)

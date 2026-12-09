@@ -1,0 +1,95 @@
+{
+ "umbu": {
+  "nome": "Umbu",
+  "tipo": "vida",
+  "valor": 25,
+  "preco": 10,
+  "texto": "Recupera 25 de vida. Fruta da Caatinga: o umbuzeiro guarda água nas raízes para aguentar a seca."
+ },
+ "manga": {
+  "nome": "Manga",
+  "tipo": "vida",
+  "valor": 50,
+  "preco": 18,
+  "texto": "Recupera 50 de vida. Doce e cheia de energia."
+ },
+ "agua": {
+  "nome": "Água",
+  "tipo": "mana",
+  "valor": 30,
+  "preco": 10,
+  "texto": "Recupera 30 de mana. Guarde a garrafa vazia e traga de volta."
+ },
+ "coco": {
+  "nome": "Água de coco",
+  "tipo": "mana",
+  "valor": 60,
+  "preco": 18,
+  "texto": "Recupera 60 de mana. A casca do coco vira adubo."
+ },
+ "kit": {
+  "nome": "Kit de socorro",
+  "tipo": "cura",
+  "valor": 100,
+  "preco": 40,
+  "texto": "Recupera toda a vida. É só no jogo: em picada de verdade, vá logo ao hospital ou ligue 192."
+ },
+ "cajado": {
+  "nome": "Cajado",
+  "tipo": "equipa",
+  "lugar": "mao",
+  "ataque": 20,
+  "alcance": 3.2,
+  "preco": 80,
+  "modelo": "itens/Item_Cajado",
+  "texto": "Ataque 20. Bate no chão e espanta o bicho de mais longe."
+ },
+ "lanterna": {
+  "nome": "Lanterna forte",
+  "tipo": "equipa",
+  "lugar": "mao",
+  "ataque": 35,
+  "alcance": 5.0,
+  "preco": 240,
+  "modelo": "itens/Item_Lanterna",
+  "texto": "Ataque 35. A luz forte assusta a até 5 metros."
+ },
+ "bota": {
+  "nome": "Bota reforçada",
+  "tipo": "equipa",
+  "lugar": "pes",
+  "defesa": 20,
+  "preco": 100,
+  "texto": "Defesa 20%. Calçado fechado é a primeira proteção na trilha."
+ },
+ "perneira": {
+  "nome": "Perneira",
+  "tipo": "equipa",
+  "lugar": "pernas",
+  "defesa": 30,
+  "preco": 180,
+  "texto": "Defesa 30%. Cobre a canela, onde a cobra costuma picar."
+ },
+ "cantil": {
+  "nome": "Cantil",
+  "tipo": "equipa",
+  "lugar": "cinto",
+  "mana": 50,
+  "preco": 120,
+  "texto": "Aumenta a mana máxima de 100 para 150."
+ },
+ "rapadura": {
+  "nome": "Rapadura",
+  "tipo": "vida",
+  "valor": 40,
+  "preco": 14,
+  "texto": "Recupera 40 de vida. Os engenhos de Itaitu mandavam rapadura no lombo do burro para as cidades vizinhas."
+ },
+ "beiju": {
+  "nome": "Beiju",
+  "tipo": "vida",
+  "valor": 30,
+  "preco": 12,
+  "texto": "Recupera 30 de vida. Feito de mandioca, nas casas de farinha da vila."
+ }
+}

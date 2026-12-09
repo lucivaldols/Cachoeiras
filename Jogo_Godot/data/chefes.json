@@ -1,0 +1,104 @@
+{
+ "escorpiao": {
+  "nome": "Escorpião-rei",
+  "modelo": "animais/Escorpiao",
+  "escala": 3.4,
+  "meio": 1.0,
+  "x": -316,
+  "z": -234,
+  "vida": 450,
+  "dano": 10,
+  "raio": 3.2,
+  "ve": 12,
+  "corre": 3.0,
+  "pausa": 1.7,
+  "especial": "volta",
+  "alto": 2.5,
+  "lugares": [
+   [
+    -430,
+    -370
+   ],
+   [
+    -202,
+    -92
+   ],
+   [
+    282,
+    -152
+   ]
+  ]
+ },
+ "javali": {
+  "nome": "Javali-rei",
+  "modelo": "animais/Javali",
+  "escala": 2.3,
+  "meio": 1.1,
+  "x": -356,
+  "z": -254,
+  "vida": 750,
+  "dano": 10,
+  "raio": 2.9,
+  "ve": 13,
+  "corre": 4.8,
+  "pausa": 1.5,
+  "especial": "volta",
+  "alto": 2.9,
+  "lugares": [
+   [
+    -296,
+    256
+   ],
+   [
+    376,
+    256
+   ],
+   [
+    24,
+    -146
+   ],
+   [
+    -198,
+    -314
+   ]
+  ]
+ },
+ "fogo": {
+  "nome": "Fogo da Serra",
+  "modelo": "riscos/Fogo_Florestal",
+  "escala": 2.6,
+  "meio": 1.4,
+  "x": -236,
+  "z": -124,
+  "vida": 650,
+  "dano": 10,
+  "raio": 3.0,
+  "ve": 13,
+  "corre": 1.6,
+  "pausa": 2.2,
+  "especial": "brasa",
+  "alto": 3.6,
+  "lugares": [
+   [
+    16,
+    -378
+   ],
+   [
+    -24,
+    256
+   ],
+   [
+    -426,
+    -140
+   ],
+   [
+    374,
+    42
+   ],
+   [
+    -56,
+    52
+   ]
+  ]
+ }
+}

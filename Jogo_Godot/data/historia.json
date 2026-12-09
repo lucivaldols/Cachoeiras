@@ -1,0 +1,650 @@
+{
+ "lugares": {
+  "igreja": {
+   "t": "",
+   "x": 150,
+   "y": 39.81,
+   "z": 92,
+   "f": "",
+   "raio": 9.0,
+   "coisas": []
+  },
+  "placa_1838": {
+   "t": "1838",
+   "x": 147,
+   "y": 40.06,
+   "z": 48,
+   "f": "1838: o Riachão vira Freguesia do Coração de Jesus.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": 147,
+     "z": 48,
+     "y": 40.06
+    }
+   ]
+  },
+  "placa_1839": {
+   "t": "1839",
+   "x": 146,
+   "y": 39.9,
+   "z": 76,
+   "f": "1839: vira Distrito de Paz, com juiz eleito para resolver as brigas pequenas.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": 146,
+     "z": 76,
+     "y": 39.9
+    }
+   ]
+  },
+  "placa_1956": {
+   "t": "1956",
+   "x": 146,
+   "y": 39.8,
+   "z": 106,
+   "f": "1956: chega a luz elétrica. É a primeira festa junina com luz na vila.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": 146,
+     "z": 106,
+     "y": 39.8
+    }
+   ]
+  },
+  "placa_2020": {
+   "t": "2020",
+   "x": 160,
+   "y": 38.58,
+   "z": 118,
+   "f": "2020: a lei protege as fachadas antigas num raio de 150 m da Igreja Matriz.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": 160,
+     "z": 118,
+     "y": 38.58
+    }
+   ]
+  },
+  "danca": {
+   "t": "",
+   "x": 147,
+   "y": 39.97,
+   "z": 64,
+   "f": "",
+   "raio": 6.0,
+   "coisas": []
+  },
+  "nascente_2": {
+   "t": "Nascente",
+   "x": -184.7,
+   "y": 52.04,
+   "z": -292.9,
+   "f": "Mais uma nascente: a água da chuva entrou nas rachaduras da pedra e saiu aqui, filtrada.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": -184.7,
+     "z": -292.9,
+     "y": 52.04
+    },
+    {
+     "m": "cenarios/Pedra",
+     "dx": 3,
+     "dz": 2,
+     "e": 0.8,
+     "g": 0,
+     "c": "malha",
+     "x": -181.7,
+     "z": -290.9,
+     "y": 51.81
+    }
+   ]
+  },
+  "nascente_3": {
+   "t": "Nascente",
+   "x": -57.2,
+   "y": 16.13,
+   "z": -362.2,
+   "f": "Daqui a água desce para longe. A serra é um castelo d'água para meio estado.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": -57.2,
+     "z": -362.2,
+     "y": 16.13
+    },
+    {
+     "m": "cenarios/Pedra",
+     "dx": -3,
+     "dz": 2,
+     "e": 0.8,
+     "g": 0,
+     "c": "malha",
+     "x": -60.2,
+     "z": -360.2,
+     "y": 16.44
+    }
+   ]
+  },
+  "poco_escuro": {
+   "t": "Poço escuro",
+   "x": -255,
+   "y": 63.72,
+   "z": -362,
+   "f": "",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": -255,
+     "z": -362,
+     "y": 63.72
+    }
+   ]
+  },
+  "caatinga": {
+   "t": "Caatinga",
+   "x": -40,
+   "y": 44.77,
+   "z": -150,
+   "f": "Caatinga: plantas que guardam água e perdem as folhas na seca. Não é deserto, é cheia de vida.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": -40,
+     "z": -150,
+     "y": 44.77
+    },
+    {
+     "m": "natureza/Cacto_Leve",
+     "e": 1.4,
+     "dx": 3,
+     "dz": 1,
+     "x": -37,
+     "z": -149,
+     "y": 44.71
+    }
+   ]
+  },
+  "mata": {
+   "t": "Mata da serra",
+   "x": -300,
+   "y": 63.15,
+   "z": -209,
+   "f": "Mata úmida da encosta: uma ilha de Mata Atlântica que ficou presa na serra.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": -300,
+     "z": -209,
+     "y": 63.15
+    }
+   ]
+  },
+  "campo_rupestre": {
+   "t": "Campo rupestre",
+   "x": -433,
+   "y": 63.47,
+   "z": -251.7,
+   "f": "Campo rupestre: planta crescendo na pedra, no vento e no sol forte do alto.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": -433,
+     "z": -251.7,
+     "y": 63.47
+    }
+   ]
+  },
+  "sempre_viva_1": {
+   "t": "Sempre-viva",
+   "x": -425,
+   "y": 63.82,
+   "z": -232,
+   "f": "Sempre-viva: a flor seca e continua bonita. Arrancar para vender ameaça a planta.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "natureza/Flor_Amarela",
+     "e": 1.6,
+     "dx": 1.5,
+     "dz": 0,
+     "x": -423.5,
+     "z": -232,
+     "y": 63.88
+    }
+   ]
+  },
+  "sempre_viva_2": {
+   "t": "Canela-de-ema",
+   "x": -443,
+   "y": 65.53,
+   "z": -272,
+   "f": "Canela-de-ema: planta típica do campo de pedra, que só cresce em lugares assim.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "natureza/Flor_Roxa",
+     "e": 1.6,
+     "dx": 1.5,
+     "dz": 0,
+     "x": -441.5,
+     "z": -272,
+     "y": 65.43
+    }
+   ]
+  },
+  "sempre_viva_3": {
+   "t": "Flor da mamangava",
+   "x": -412,
+   "y": 63.85,
+   "z": -212,
+   "f": "A mamangava, uma abelha grande, poliniza as flores do campo de pedra.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "natureza/Flor_Amarela",
+     "e": 1.6,
+     "dx": 1.5,
+     "dz": 0,
+     "x": -410.5,
+     "z": -212,
+     "y": 63.8
+    }
+   ]
+  },
+  "sempre_viva_4": {
+   "t": "Flor do beija-flor",
+   "x": -446.4,
+   "y": 65.16,
+   "z": -295.9,
+   "f": "O beija-flor-de-gravata-verde só vive nos campos rupestres e ajuda as flores daqui.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "natureza/Flor_Roxa",
+     "e": 1.6,
+     "dx": 1.5,
+     "dz": 0,
+     "x": -444.9,
+     "z": -295.9,
+     "y": 65.01
+    }
+   ]
+  },
+  "queimada_1": {
+   "t": "Área queimada",
+   "x": 16,
+   "y": 7.84,
+   "z": -378,
+   "f": "Muda plantada! Semente nativa daqui ajuda a mata a voltar.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": 16,
+     "z": -378,
+     "y": 7.84
+    }
+   ]
+  },
+  "queimada_2": {
+   "t": "Área queimada",
+   "x": -19.8,
+   "y": 19.45,
+   "z": 275.6,
+   "f": "Muda plantada! O campo de pedra pode levar décadas para voltar depois do fogo.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": -19.8,
+     "z": 275.6,
+     "y": 19.45
+    }
+   ]
+  },
+  "queimada_3": {
+   "t": "Área queimada",
+   "x": -424,
+   "y": 57.11,
+   "z": -140,
+   "f": "Muda plantada! Não é por mim, é pelas outras gerações.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": -424,
+     "z": -140,
+     "y": 57.11
+    }
+   ]
+  },
+  "queimada_4": {
+   "t": "Área queimada",
+   "x": 397.9,
+   "y": 9.54,
+   "z": 39.9,
+   "f": "Muda plantada! Cada árvore de pé é menos terra caindo no rio.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": 397.9,
+     "z": 39.9,
+     "y": 9.54
+    }
+   ]
+  },
+  "gaiola": {
+   "t": "Quintal",
+   "x": 222,
+   "y": 36.11,
+   "z": 92,
+   "f": "",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": 222,
+     "z": 92,
+     "y": 36.11
+    }
+   ]
+  },
+  "engenho": {
+   "t": "Engenho",
+   "x": 240,
+   "y": 36.47,
+   "z": 65,
+   "f": "",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": 240,
+     "z": 65,
+     "y": 36.47
+    },
+    {
+     "m": "cenarios/Barraca",
+     "dx": 4,
+     "dz": 0,
+     "g": 90,
+     "e": 1.0,
+     "c": "caixa",
+     "x": 244,
+     "z": 65,
+     "y": 36.19
+    }
+   ]
+  },
+  "erva_1": {
+   "t": "Aroeira",
+   "x": 214,
+   "y": 38.34,
+   "z": 56,
+   "f": "Aroeira: árvore nativa. A raizeira sabe o nome e o uso que aprendeu com os mais velhos.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "natureza/Arbusto",
+     "e": 1.3,
+     "dx": 1.6,
+     "dz": 0,
+     "x": 215.6,
+     "z": 56,
+     "y": 38.27
+    }
+   ]
+  },
+  "erva_2": {
+   "t": "Barbatimão",
+   "x": 225,
+   "y": 37.86,
+   "z": 56,
+   "f": "Barbatimão: planta do quintal, guardada no saber das raizeiras da vila.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "natureza/Arbusto",
+     "e": 1.1,
+     "dx": 1.6,
+     "dz": 0,
+     "x": 226.6,
+     "z": 56,
+     "y": 37.77
+    }
+   ]
+  },
+  "erva_3": {
+   "t": "Pitanga",
+   "x": 226,
+   "y": 37.19,
+   "z": 67,
+   "f": "Pitanga: dá fruta e sombra no quintal, e os passarinhos adoram.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "natureza/Arbusto",
+     "e": 1.4,
+     "dx": 1.6,
+     "dz": 0,
+     "x": 227.6,
+     "z": 67,
+     "y": 37.1
+    }
+   ]
+  },
+  "erva_4": {
+   "t": "Sucupira",
+   "x": 214,
+   "y": 37.82,
+   "z": 68,
+   "f": "Sucupira: árvore do sertão que também aparece na lista das plantas da vila.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "natureza/Arbusto",
+     "e": 1.2,
+     "dx": 1.6,
+     "dz": 0,
+     "x": 215.6,
+     "z": 68,
+     "y": 37.73
+    }
+   ]
+  },
+  "ruinas_brejo": {
+   "t": "Ruínas do Brejo",
+   "x": 60,
+   "y": 41.76,
+   "z": -60,
+   "f": "Ruínas do Brejo: pedras de um tempo antigo da vila, que contam a história de quem viveu aqui.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": 60,
+     "z": -60,
+     "y": 41.76
+    },
+    {
+     "m": "cenarios/Pedra",
+     "dx": 3,
+     "dz": 3,
+     "e": 1.1,
+     "g": 0,
+     "c": "malha",
+     "x": 63,
+     "z": -57,
+     "y": 41.41
+    },
+    {
+     "m": "cenarios/Pedra",
+     "dx": -3,
+     "dz": 4,
+     "e": 0.9,
+     "g": 40,
+     "c": "malha",
+     "x": 57,
+     "z": -56,
+     "y": 41.9
+    }
+   ]
+  },
+  "timbo": {
+   "t": "Timbó",
+   "x": 254,
+   "y": 25.19,
+   "z": 180,
+   "f": "Timbó: hoje Itaitu tem 4 comunidades quilombolas certificadas, como Lázaro do Timbó e Lagoa do Timbó.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": 254,
+     "z": 180,
+     "y": 25.19
+    }
+   ]
+  },
+  "garimpo": {
+   "t": "Garimpo velho",
+   "x": -151,
+   "y": 15.85,
+   "z": -410,
+   "f": "Garimpo velho: dizem que os primeiros a chegar foram garimpeiros, perto da cachoeira das Arapongas.",
+   "raio": 4.5,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": -151,
+     "z": -410,
+     "y": 15.85
+    },
+    {
+     "m": "cenarios/Pedra",
+     "dx": 3,
+     "dz": -2,
+     "e": 1.0,
+     "g": 0,
+     "c": "malha",
+     "x": -148,
+     "z": -412,
+     "y": 15.27
+    }
+   ]
+  },
+  "paredao": {
+   "t": "Quartzito",
+   "x": -448,
+   "y": 62.57,
+   "z": -195,
+   "f": "",
+   "raio": 5.0,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": -448,
+     "z": -195,
+     "y": 62.57
+    },
+    {
+     "m": "cenarios/Pedra",
+     "dx": -5,
+     "dz": 0,
+     "e": 3.0,
+     "g": 20,
+     "c": "malha",
+     "x": -453,
+     "z": -195,
+     "y": 62.81
+    }
+   ]
+  },
+  "gruta": {
+   "t": "Gruta dos ossos",
+   "x": -328,
+   "y": 36.35,
+   "z": 110,
+   "f": "",
+   "raio": 5.0,
+   "coisas": [
+    {
+     "m": "cenarios/Placa",
+     "c": "poste",
+     "x": -328,
+     "z": 110,
+     "y": 36.35
+    },
+    {
+     "m": "cenarios/Pedra",
+     "dx": -4,
+     "dz": -3,
+     "e": 2.2,
+     "g": 0,
+     "c": "malha",
+     "x": -332,
+     "z": 107,
+     "y": 36.46
+    },
+    {
+     "m": "cenarios/Pedra",
+     "dx": -4,
+     "dz": 3,
+     "e": 2.2,
+     "g": 90,
+     "c": "malha",
+     "x": -332,
+     "z": 113,
+     "y": 36.2
+    },
+    {
+     "m": "cenarios/Pedra",
+     "dx": -6.5,
+     "dz": 0,
+     "e": 2.6,
+     "g": 45,
+     "c": "malha",
+     "x": -334.5,
+     "z": 110,
+     "y": 36.72
+    }
+   ]
+  }
+ }
+}

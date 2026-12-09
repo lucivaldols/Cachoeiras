@@ -1,0 +1,370 @@
+{
+ "Tatu": {
+  "nome": "Tatu",
+  "grupo": "Caatinga",
+  "jeito": "anda",
+  "vel": 0.9,
+  "lugares": [
+   [
+    -310.0,
+    -290.0
+   ],
+   [
+    -370.0,
+    -324.0
+   ]
+  ],
+  "fato": "Cava tocas que depois servem de abrigo para outros animais. Come insetos e raízes.",
+  "alcance": 3.6
+ },
+ "Veado_Catingueiro": {
+  "nome": "Veado-catingueiro",
+  "grupo": "Caatinga",
+  "jeito": "foge",
+  "vel": 1.6,
+  "lugares": [
+   [
+    -304.0,
+    -352.0
+   ],
+   [
+    -374.0,
+    -282.0
+   ]
+  ],
+  "fato": "É tímido e come folhas e frutos. Ao andar, ajuda a espalhar sementes pela mata.",
+  "alcance": 5.5
+ },
+ "Raposa_do_Campo": {
+  "nome": "Raposa-do-campo",
+  "grupo": "Caatinga",
+  "jeito": "foge",
+  "vel": 1.5,
+  "lugares": [
+   [
+    -300.0,
+    -302.0
+   ],
+   [
+    -406.0,
+    -334.0
+   ]
+  ],
+  "fato": "Come muitos cupins e outros insetos. Não deve ser alimentada por pessoas.",
+  "alcance": 5.5
+ },
+ "Cabra": {
+  "nome": "Cabra",
+  "grupo": "Caatinga",
+  "jeito": "anda",
+  "vel": 0.9,
+  "lugares": [
+   [
+    -52.0,
+    -38.0
+   ],
+   [
+    -60.0,
+    -34.0
+   ],
+   [
+    -150.0,
+    -150.0
+   ]
+  ],
+  "fato": "É um animal de criação, muito comum no sertão. Precisa de manejo para não comer todos os brotos da mata.",
+  "alcance": 3.6
+ },
+ "Lagarto": {
+  "nome": "Lagarto",
+  "grupo": "Caatinga",
+  "jeito": "foge",
+  "vel": 1.3,
+  "lugares": [
+   [
+    -357.0,
+    -288.0
+   ],
+   [
+    -332.0,
+    -362.0
+   ],
+   [
+    -386.0,
+    -298.0
+   ]
+  ],
+  "fato": "Toma sol nas pedras para esquentar o corpo. Come insetos, frutos e pequenos animais.",
+  "alcance": 5.5
+ },
+ "Bem_te_vi": {
+  "nome": "Bem-te-vi",
+  "grupo": "Caatinga",
+  "jeito": "voa",
+  "vel": 5,
+  "lugares": [
+   [
+    157.0,
+    36.0
+   ],
+   [
+    -322.0,
+    -350.0
+   ]
+  ],
+  "fato": "O nome imita o seu canto: bem-te-vi! Come insetos e frutas.",
+  "alcance": 6.5
+ },
+ "Sabia": {
+  "nome": "Sabiá",
+  "grupo": "Caatinga",
+  "jeito": "voa",
+  "vel": 5,
+  "lugares": [
+   [
+    172.0,
+    70.0
+   ],
+   [
+    -360.0,
+    -372.0
+   ]
+  ],
+  "fato": "Come frutas e espalha sementes. O sabiá-laranjeira é a ave símbolo do Brasil.",
+  "alcance": 6.5
+ },
+ "Peixe_Nativo": {
+  "nome": "Peixe nativo",
+  "grupo": "Aquático",
+  "jeito": "nada",
+  "vel": 1.1,
+  "lugares": [
+   [
+    -342.0,
+    -392.0
+   ],
+   [
+    -337.0,
+    -394.0
+   ],
+   [
+    -346.0,
+    -396.0
+   ],
+   [
+    -356.0,
+    -352.0
+   ]
+  ],
+  "fato": "Precisa de água limpa e de mata na beira do rio, que dá sombra e alimento.",
+  "alcance": 6.5
+ },
+ "Tartaruga_de_Agua_Doce": {
+  "nome": "Tartaruga de água doce",
+  "grupo": "Aquático",
+  "jeito": "anda",
+  "vel": 0.35,
+  "lugares": [
+   [
+    -326.0,
+    -386.0
+   ],
+   [
+    -368.0,
+    -354.0
+   ]
+  ],
+  "fato": "Vive na água, mas sobe para respirar e sai para tomar sol.",
+  "alcance": 3.6
+ },
+ "Abelha": {
+  "nome": "Abelha",
+  "grupo": "Ajudante",
+  "jeito": "paira",
+  "vel": 1.6,
+  "lugares": [
+   [
+    -330.0,
+    -286.0
+   ],
+   [
+    -352.0,
+    -270.0
+   ],
+   [
+    -290.0,
+    -272.0
+   ]
+  ],
+  "fato": "Leva o pólen de flor em flor. Sem polinização, muitas plantas não dão frutos.",
+  "alcance": 3.6
+ },
+ "Borboleta": {
+  "nome": "Borboleta",
+  "grupo": "Ajudante",
+  "jeito": "paira",
+  "vel": 1.2,
+  "lugares": [
+   [
+    158.0,
+    31.0
+   ],
+   [
+    -344.0,
+    -278.0
+   ],
+   [
+    -320.0,
+    -358.0
+   ],
+   [
+    -380.0,
+    -304.0
+   ]
+  ],
+  "fato": "Já foi lagarta! Adulta, bebe o néctar e ajuda a polinizar as flores.",
+  "alcance": 3.6
+ },
+ "Joaninha": {
+  "nome": "Joaninha",
+  "grupo": "Ajudante",
+  "jeito": "parado",
+  "vel": 0,
+  "lugares": [
+   [
+    -335.5,
+    -292.0
+   ],
+   [
+    -322.0,
+    -364.0
+   ]
+  ],
+  "fato": "Come pulgões, que atacam as plantas. É uma ajudante natural das hortas.",
+  "alcance": 3.6
+ },
+ "Cobra": {
+  "nome": "Cobra",
+  "grupo": "Cuidado",
+  "jeito": "perigo",
+  "vel": 0,
+  "lugares": [
+   [
+    -366.0,
+    -296.0
+   ],
+   [
+    -309.0,
+    -342.0
+   ],
+   [
+    -284.0,
+    -146.0
+   ],
+   [
+    -332.0,
+    -194.0
+   ]
+  ],
+  "fato": "Só ataca para se defender. Fique longe, não mexa e use bota na trilha. Em caso de picada, procure logo um hospital.",
+  "alcance": 8,
+  "perigo": {
+   "dano": 10,
+   "vida": 40,
+   "raio": 2.0,
+   "ve": 5,
+   "corre": 0,
+   "pausa": 2.0,
+   "moedas": 5
+  }
+ },
+ "Escorpiao": {
+  "nome": "Escorpião",
+  "grupo": "Cuidado",
+  "jeito": "perigo",
+  "vel": 0,
+  "lugares": [
+   [
+    -300.0,
+    -275.0
+   ],
+   [
+    -334.0,
+    -370.0
+   ],
+   [
+    -308.0,
+    -138.0
+   ]
+  ],
+  "fato": "Gosta de lugares escuros e entulho. Olhe os calçados e não ponha a mão em buracos. Se picar, procure atendimento.",
+  "alcance": 8,
+  "perigo": {
+   "dano": 10,
+   "vida": 30,
+   "raio": 1.7,
+   "ve": 4,
+   "corre": 0,
+   "pausa": 2.2,
+   "moedas": 5
+  }
+ },
+ "Carrapato": {
+  "nome": "Carrapato",
+  "grupo": "Cuidado",
+  "jeito": "perigo",
+  "vel": 0,
+  "lugares": [
+   [
+    -354.0,
+    -320.0
+   ],
+   [
+    -260.0,
+    -130.0
+   ]
+  ],
+  "fato": "Espera na ponta do capim. Use calça comprida na trilha e olhe o corpo depois do passeio.",
+  "alcance": 7,
+  "perigo": {
+   "dano": 10,
+   "vida": 20,
+   "raio": 1.3,
+   "ve": 3,
+   "corre": 0,
+   "pausa": 3.0,
+   "moedas": 3
+  }
+ },
+ "Javali": {
+  "nome": "Javali",
+  "grupo": "Cuidado",
+  "jeito": "perigo",
+  "vel": 1.2,
+  "lugares": [
+   [
+    -402.0,
+    -272.0
+   ],
+   [
+    -324.0,
+    -178.0
+   ],
+   [
+    -212.0,
+    -114.0
+   ]
+  ],
+  "fato": "Não é nativo do Brasil. Revira o solo, suja nascentes e disputa comida com os animais daqui.",
+  "alcance": 13,
+  "perigo": {
+   "dano": 10,
+   "vida": 80,
+   "raio": 1.9,
+   "ve": 7,
+   "corre": 4.2,
+   "pausa": 1.8,
+   "moedas": 10
+  }
+ }
+}
