@@ -90,7 +90,9 @@ func _tela_inicial() -> void:
 
 func comecar(personagem: String, continuar: bool) -> void:
 	if not continuar:
+		var carro := str(Jogo.d.get("carro", ""))     # a escolha da garagem não se perde num jogo novo
 		Jogo.recomecar(personagem)
+		Jogo.d.carro = carro
 	Jogo.d.personagem = personagem
 	jogador = preload("res://scenes/jogador.tscn").instantiate()
 	jogador.mundo = mundo
@@ -191,11 +193,16 @@ func _carros() -> void:
 	if f == null:
 		return
 	var c: Dictionary = JSON.parse_string(f.get_as_text())
+	var meu := str(Jogo.d.get("carro", ""))
+	if meu and ResourceLoader.exists("res://assets/carros/%s.glb" % meu):   # o carro da garagem, perto da praça
+		c.parados = c.get("parados", []) + [{"modelo": meu, "x": 142.6, "z": 54.0, "g": 0.0, "meu": true}]
 	for p: Dictionary in c.get("parados", []):
 		var k := _carro(str(p.modelo), PackedVector2Array())
 		k.position = Vector3(p.x, mundo.altura(p.x, p.z), p.z)
 		k.rotation.y = deg_to_rad(p.g)
 		k.add_to_group("carros_parados")
+		if p.get("meu", false):
+			k.name = "MeuCarro"
 		_vivos.add_child(k)
 	for v: Dictionary in c.get("voltas", []):
 		var pts := PackedVector2Array()
@@ -261,26 +268,26 @@ func _chamar_chefes() -> void:
 	if not is_instance_valid(_vivos) or _vivos.is_queued_for_deletion() or not is_instance_valid(jogador):
 		return
 	for id: String in Jogo.chefes:
-		if Jogo.estado(id) == "nova":
+		if Jogo.estado(id) != "ativa":    # só durante a missão; vencido, morre de vez
 			continue
 		var lugares: Array = Jogo.chefes[id].get("lugares", [[Jogo.chefes[id].x, Jogo.chefes[id].z]])
-		# um chefe em cada ponto longe do mapa; os que já foram vencidos nesta missão não voltam
-		var primeiro := Jogo.feito(id) if Jogo.estado(id) == "ativa" else 0
-		for k in range(primeiro, lugares.size()):
-			var nome := "chefe_%s_%d" % [id, k]
-			if _vivos.has_node(nome):
-				continue
-			var m := Mob.new()
-			m.name = nome
-			m.chefe = id
-			m.dados = {"nome": Jogo.chefes[id].nome, "jeito": "perigo", "vel": 1.4, "alcance": 0.0, "perigo": Jogo.chefes[id]}
-			m.mundo = mundo
-			m.jogador = jogador
-			m.position = Vector3(lugares[k][0], 0, lugares[k][1])
-			m.criar_ajudantes = func() -> void:     # os ajudantes só nascem quando o jogador chega perto
-				for i in AJUDANTES:
-					m.ajudantes.append(_ajudante(m, i))
-			_vivos.add_child(m)
+		# um chefe por vez: vencido um, o próximo nasce 3 s depois no ponto seguinte (e aparece no mapa)
+		var k := Jogo.feito(id)
+		if k >= lugares.size() or _vivos.get_children().any(func(n: Node) -> bool: return str(n.name).begins_with("chefe_%s_" % id)):
+			continue
+		var nome := "chefe_%s_%d" % [id, k]
+		var m := Mob.new()
+		m.name = nome
+		m.chefe = id
+		m.dados = {"nome": Jogo.chefes[id].nome, "jeito": "perigo", "vel": 1.4, "alcance": 0.0, "perigo": Jogo.chefes[id]}
+		m.mundo = mundo
+		m.jogador = jogador
+		m.position = Vector3(lugares[k][0], 0, lugares[k][1])
+		m.ao_morrer = func() -> void: get_tree().create_timer(3.0).timeout.connect(_chamar_chefes)
+		m.criar_ajudantes = func() -> void:     # os ajudantes só nascem quando o jogador chega perto
+			for i in AJUDANTES:
+				m.ajudantes.append(_ajudante(m, i))
+		_vivos.add_child(m)
 
 
 ## Ajudante: um décimo da vida do chefe, metade do dano e o mesmo golpe, menor.
@@ -316,6 +323,8 @@ func _guardar() -> void:
 
 func _voltar() -> void:
 	_guardar()
+	Radio.no_carro = false
+	Radio.ligar(false)
 	Diario.fechou_bem()
 	Jogo.jogando = false
 	_tela_inicial()

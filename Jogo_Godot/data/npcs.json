@@ -22,8 +22,8 @@
   "nome": "Brigadista",
   "modelo": "Brigadista",
   "reserva": "Aventureira",
-  "x": -167.7,
-  "z": -78.0,
+  "x": -167.4,
+  "z": -77.0,
   "g": 162,
   "oi": "Olá! A brigada cuida da mata o ano todo. Fogo e lixo são grandes problemas na trilha.",
   "conversas": [
@@ -98,10 +98,10 @@
  },
  "contadora": {
   "nome": "Contadora de histórias",
-  "modelo": "Turista",
-  "reserva": "Aventureira",
-  "x": 147,
-  "z": 96,
+  "modelo": "Aventureira",
+  "reserva": "Turista",
+  "x": 147.5,
+  "z": 96.0,
   "g": -110,
   "oi": "Cada canto desta vila tem uma história. Quer ouvir?",
   "conversas": [
@@ -138,8 +138,8 @@
   "nome": "Mestre das Fitas",
   "modelo": "Guia",
   "reserva": "Ambientalista",
-  "x": 146,
-  "z": 60,
+  "x": 148.0,
+  "z": 60.0,
   "g": -100,
   "oi": "Sanfona, pandeiro e triângulo! Bora trançar as fitas?",
   "conversas": [
@@ -155,8 +155,8 @@
  },
  "raizeira": {
   "nome": "Raizeira",
-  "modelo": "Turista",
-  "reserva": "Aventureira",
+  "modelo": "Aventureira",
+  "reserva": "Turista",
   "x": 220,
   "z": 61,
   "g": -90,

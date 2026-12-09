@@ -11,52 +11,52 @@
   },
   "placa_1838": {
    "t": "1838",
-   "x": 147,
-   "y": 40.06,
-   "z": 48,
+   "x": 147.5,
+   "y": 40.04,
+   "z": 48.0,
    "f": "1838: o Riachão vira Freguesia do Coração de Jesus.",
    "raio": 4.5,
    "coisas": [
     {
      "m": "cenarios/Placa",
      "c": "poste",
-     "x": 147,
-     "z": 48,
-     "y": 40.06
+     "x": 147.5,
+     "z": 48.0,
+     "y": 40.04
     }
    ]
   },
   "placa_1839": {
    "t": "1839",
-   "x": 146,
-   "y": 39.9,
-   "z": 76,
+   "x": 148.0,
+   "y": 39.89,
+   "z": 76.0,
    "f": "1839: vira Distrito de Paz, com juiz eleito para resolver as brigas pequenas.",
    "raio": 4.5,
    "coisas": [
     {
      "m": "cenarios/Placa",
      "c": "poste",
-     "x": 146,
-     "z": 76,
-     "y": 39.9
+     "x": 148.0,
+     "z": 76.0,
+     "y": 39.89
     }
    ]
   },
   "placa_1956": {
    "t": "1956",
-   "x": 146,
-   "y": 39.8,
-   "z": 106,
+   "x": 147.0,
+   "y": 39.74,
+   "z": 106.0,
    "f": "1956: chega a luz elétrica. É a primeira festa junina com luz na vila.",
    "raio": 4.5,
    "coisas": [
     {
      "m": "cenarios/Placa",
      "c": "poste",
-     "x": 146,
-     "z": 106,
-     "y": 39.8
+     "x": 147.0,
+     "z": 106.0,
+     "y": 39.74
     }
    ]
   },
@@ -117,8 +117,8 @@
   "nascente_3": {
    "t": "Nascente",
    "x": -57.2,
-   "y": 16.13,
-   "z": -362.2,
+   "y": 16.38,
+   "z": -360.2,
    "f": "Daqui a água desce para longe. A serra é um castelo d'água para meio estado.",
    "raio": 4.5,
    "coisas": [
@@ -126,8 +126,8 @@
      "m": "cenarios/Placa",
      "c": "poste",
      "x": -57.2,
-     "z": -362.2,
-     "y": 16.13
+     "z": -360.2,
+     "y": 16.38
     },
     {
      "m": "cenarios/Pedra",
@@ -137,8 +137,8 @@
      "g": 0,
      "c": "malha",
      "x": -60.2,
-     "z": -360.2,
-     "y": 16.44
+     "z": -358.2,
+     "y": 16.92
     }
    ]
   },

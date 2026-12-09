@@ -89,7 +89,7 @@ func visitar(id: String, ponto: String) -> void:
 
 func _novo() -> Dictionary:
 	return {"versao": 1, "personagem": "Guia", "moedas": 0, "xp": 0, "missoes": {}, "album": [], "coletados": [], "posicao": [], "som": true,
-		"vida": VIDA_MAX, "mana": 100, "itens": {"umbu": 2, "agua": 1}, "usando": {}, "radio_volume": 0.7, "volumes": {"musica": 1.0, "efeitos": 1.0, "ambiente": 1.0}}
+		"vida": VIDA_MAX, "mana": 100, "itens": {"umbu": 2, "agua": 1}, "usando": {}, "radio_volume": 0.7, "carro": "", "volumes": {"musica": 1.0, "efeitos": 1.0, "ambiente": 1.0}}
 
 
 static func ler_json(caminho: String) -> Variant:

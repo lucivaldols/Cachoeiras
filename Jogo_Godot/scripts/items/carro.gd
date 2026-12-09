@@ -80,6 +80,7 @@ func interagir(quem: Jogador) -> void:
 		motorista = null
 		quem.sair_do_carro(self)
 		Radio.no_carro = false
+		Radio.ligar(false)      # o rádio é do carro: saiu, desliga
 	else:
 		motorista = quem
 		quem.entrar_no_carro(self)

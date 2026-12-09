@@ -72,7 +72,11 @@ H=np.where((w<.5)&(rio>10),gaussian_filter(H,.8),H); at=lambda x,z:float(map_coo
 osm=lambda k,v:Polygon(jogo(linha(next(e for e in EL if e.get('tags',{}).get(k)==v)))); CEM=Polygon([(-326,-196),(-329,-230),(-303,-234),(-300,-200)]).buffer(0); CEM=shapely.affinity.translate(CEM,34,-6); PIT=osm('leisure','pitch'); PAR=osm('leisure','park')
 # ---------- construcoes
 polis={i:Polygon(jogo(np.array(b['c']))) for i,b in enumerate(CASAS)}; polis={i:p for i,p in polis.items() if X0+15<p.centroid.x<X1-15 and Z0+15<p.centroid.y<Z1-15 and p.centroid.x>-290}
-IG=polis.pop(38); GI=polis.pop(170); LEITO,CORREDOR=RP.corredor(RUAS); polis,_c,_t=RP.aparar(polis,CORREDOR); print('casas aparadas',_c,'tiradas',_t); _pr=PAR.buffer(7).difference(LEITO).difference(shapely.union_all(list(polis.values())).buffer(1.0)); PRACA=max(getattr(_pr,'geoms',[_pr]),key=lambda g:g.intersection(PAR).area); PAR=PRACA.buffer(1.2);
+IG=polis.pop(38); GI=polis.pop(170); LEITO,CORREDOR=RP.corredor(RUAS); polis,_c,_t=RP.aparar(polis,CORREDOR); print('casas aparadas',_c,'tiradas',_t); GI=GI.minimum_rotated_rectangle
+for _ in range(60):   # o ginasio nao entra na rua nem na calcada
+    if GI.intersection(CORREDOR).area<.3: break
+    GI=shapely.affinity.scale(GI,.98,.98)
+print('ginasio',round(GI.area),'m2, na rua',round(GI.intersection(CORREDOR).area,2)); _pr=PAR.buffer(7).difference(LEITO).difference(shapely.union_all(list(polis.values())).buffer(1.0)); PRACA=max(getattr(_pr,'geoms',[_pr]),key=lambda g:g.intersection(PAR).area); PAR=PRACA.buffer(1.2);
 C0=np.array([160.95,89.45]); u=np.array([163.5-158.4,97.6-81.3]); u/=np.hypot(*u); v=np.array([-u[1],u[0]])
 def plano(P,m,y):
     """achata o chao em volta de P"""
@@ -108,7 +112,7 @@ CALC=shapely.union_all([LineString(q) for q,_,tr,_ in RUAS if not tr])
 for a,b,v_,d,e in lotes:
     m=(a+b)/2; l=CALC.distance(Point(m)); pol(dt,(a,b,b+v_*(3.5 if l>15 else l),a+v_*(3.5 if l>15 else l)),255 if l>15 else 140); pol(dt,Polygon([a,b,b-v_*(d+2.5),a-v_*(d+2.5)]).buffer(1.2),170)
 for p in polis.values(): pol(dt,p.buffer(2.2),190)
-PAR=PAR.buffer(-1.2); pol(dc,PAR,0); pol(di,PAR); pol(dt,PAR,0); pol(dt,PIT.buffer(1),235); pol(dt,CEM,200)
+PAR=PAR.buffer(-1.2); pol(dc,PAR,0); pol(di,PAR); pol(dc,GI,0); pol(dt,GI.buffer(.6),0); pol(di,GI.buffer(.6)); pol(dt,PAR,0); pol(dt,PIT.buffer(1),235); pol(dt,CEM,200)
 pol(dj,Polygon([C0+v*t+u*s for t,s in ((2,-2.2),(13.5,-3.0),(13.5,3.0),(2,2.2))]).intersection(PAR))
 canteiros=[Polygon([C0+v*t+u*s for t,s in q]).buffer(.6) for q in (((4,-4.2),(10.5,-5),(9,-9),(5,-9.5)),((4,4.2),(10.5,5),(9,9),(5,9.5)))]; NG=len(canteiros)
 nt=lambda d,n:C0-v*d-u*(8.5+n)           # lado norte da igreja: d = para o fundo, n = longe da parede
@@ -200,7 +204,7 @@ for x_,z_,s in ((157,27,2.3),(165,34,2.5),(155,45,2.7),(169,42,2.6),(174,54,2.4)
 # ---------- plantas
 pol_=pol; pol=lambda d,P,f=255:pol_(d,P,f,1)
 solo=lambda M_,x,z:M_[np.clip(((z-Z0)*S).astype(int),0,H_-1),np.clip(((x-X0)*S).astype(int),0,W_-1)]; oc=cam(); d=ImageDraw.Draw(oc); circ=lambda x,z,r:d.ellipse([(x-r-X0)*S,(z-r-Z0)*S,(x+r-X0)*S,(z+r-Z0)*S],fill=255)
-for p in list(polis.values())+[IG,GI]: pol(d,p.buffer(3.2))
+for p in list(polis.values())+[IG,GI]: pol(d,p.buffer(7.0 if p is GI else 3.2))   # copa grande nao invade o telhado do ginasio
 for a,b,v_,_,e in lotes: pol(d,Polygon([a,b,b+v_*3,a+v_*3]).buffer(1))
 viv=gaussian_filter(np.array(oc)[::4,::4]/255.,9)
 for p in (PIT.buffer(3),CEM,PAR): pol(d,p)

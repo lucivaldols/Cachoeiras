@@ -31,7 +31,7 @@ func _ready():
 	var p0 := pk.global_position; Controles.joystick = Vector2(0, -1); await espera(3.0); await foto("dirigindo"); Controles.joystick = Vector2(0.6, -1); await espera(2.0); Controles.joystick = Vector2.ZERO; await espera(2.0)
 	vale(pk.global_position.distance_to(p0) > 15.0, "picape andou %.0f m" % pk.global_position.distance_to(p0)); vale(Jogo.d.vida == 100, "ninguem fere no carro")
 	await foto("parou")
-	await aperta("interagir"); await espera(0.5); vale(J.carro == null and J.visual.visible, "saiu do carro"); vale(Radio.ligado and Radio._tocador.playing, "radio continua tocando fora do carro"); vale(J.global_position.distance_to(pk.global_position) < 4.5, "desceu do lado da picape"); await foto("desceu")
+	await aperta("interagir"); await espera(0.5); vale(J.carro == null and J.visual.visible, "saiu do carro"); vale(not Radio.ligado and not Radio._tocador.playing, "saiu do carro: radio desligou sozinho"); vale(J.global_position.distance_to(pk.global_position) < 4.5, "desceu do lado da picape"); await foto("desceu")
 	# radio
 	Radio.estacao = 0; Radio.ligar(); P.hud.abrir_radio(); await espera(0.3); await foto("radio_itaitu")
 	for i in 3: Radio.trocar_estacao(1); P.hud.abrir_radio(); await espera(0.4)

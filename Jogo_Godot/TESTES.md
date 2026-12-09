@@ -45,3 +45,25 @@ A bateria completa fica só para antes de gerar um APK grande (versão nova de n
 | joga.gd leve, resto.gd, fim.gd | ERROS 0 |
 | botoes.gd, segura.gd, carro.gd, area.gd | ERROS 0 |
 | luta.gd leve | não rodou nesta versão (a luta não mudou; passou na 0.4.3) |
+
+
+## 0.5.1 (vozes, chefe, quadra, vistoria)
+| Mudou | Rodar | Último resultado |
+|---|---|---|
+| Falas (texto de NPC, missão, lugar ou bicho) | `python vozes.py` (gera o que falta) e `tg/voz.gd` | 332 falas, ERROS 0 |
+| Chefe (nascer, morrer, mapa) | `tg/chefe.gd` | ERROS 0 |
+| Posição de placa, objeto ou pessoa | `python vistoria.py` (0 em cima do caminho) e `tg/historia.gd` | 0 itens; ERROS 0 |
+| Ginásio ou vila (itaitu.py) | rodar `itaitu.py` e depois `dados.py`; fotos com `FOTO=x tg/olhar.gd` | conferido nas fotos |
+
+## 0.5.2 (menus novos)
+| Mudou | Rodar | Último resultado |
+|---|---|---|
+| Menus (inicio.gd), garagem ou personagem | `tg/menu.gd` (tira 5 fotos em v/g) | ERROS 0 |
+| Volta ao menu durante o jogo | `tg/area.gd`, `tg/fim.gd` | ERROS 0 |
+| Arte do menu (logo, ícones) | `python menu_arte.py` | 12 imagens |
+
+## 0.5.3
+| Mudou | Rodar | Último resultado |
+|---|---|---|
+| Rádio ao entrar/sair do carro | `tg/carro.gd` | ERROS 0 |
+| Fichas de lugar e voz do fim da missão | `tg/voz.gd`, `tg/historia.gd` | ERROS 0 |

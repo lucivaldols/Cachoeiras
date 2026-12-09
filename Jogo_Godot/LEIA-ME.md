@@ -1,3 +1,20 @@
+## Novidades da 0.5.3
+- O rádio é do carro: ao sair do carro (ou voltar ao menu) ele desliga sozinho.
+- Pontos de missão sem curiosidade não mostram mais uma ficha muda: o final da missão, com voz, entra na hora.
+
+## Novidades da 0.5.2
+- Menu principal novo: cenário 3D da cachoeira ao fundo, logo de madeira, botões Jogar, Personalizar personagem, Garagem e Configurações.
+- Tela Iniciar aventura na vila: Novo jogo (pede confirmação se já existe progresso), Continuar, Escolher personagem e Servidor (em breve).
+- Personagem: girar arrastando e ver as animações (andar, correr, pular, acenar).
+- Garagem: escolha entre 4 carros; o escolhido fica parado perto da praça.
+- Configurações: volume de música, efeitos, ambiente e vozes.
+
+## Novidades da 0.5.1
+- Os personagens falam: conversas, missões e finais têm voz (vozes neurais grátis da Microsoft). As curiosidades dos lugares e dos bichos são contadas pelo personagem que você joga. Música e rádio abaixam durante a fala; nova barra "Vozes" no menu.
+- Chefe vencido some de vez; 3 s depois o próximo aparece em outro ponto, marcado no mapa.
+- Ginásio refeito: fora da rua, piso de quadra com linhas e mureta clara com entradas.
+- Vistoria: placas e pessoas saíram do meio da rua e da trilha.
+
 # Caça às Cachoeiras
 
 Versão 0.5.0, feita no Godot 4.7.

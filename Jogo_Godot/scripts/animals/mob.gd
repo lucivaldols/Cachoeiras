@@ -12,7 +12,8 @@ const FUGA := 2.2
 var chefe := ""
 var servo_de: Mob       ## ajudante de chefe: tem o mesmo modelo e o mesmo golpe, menores
 var criar_ajudantes: Callable   ## chefe: chamado uma vez, quando o jogador chega perto
-var vencido := false            ## chefe vencido durante a missão: não volta até ela acabar
+var vencido := false            ## chefe vencido durante a missão: some de vez
+var ao_morrer: Callable         ## chefe: chamado quando some (o próximo nasce 3 s depois)
 var ajudantes: Array[Mob] = []
 var coragem := 1.0
 var p: Dictionary
@@ -317,6 +318,14 @@ func _ir_embora(dt: float) -> void:
 		_virar(_rumo, dt)
 		_mexer(_rumo, 6.5, dt)
 		boneco.scale = Vector3.ONE * _escala * clampf(_fuga / 0.5, 0.01, 1.0)
+	if _fuga <= 0.0 and vencido and not servo_de:
+		for a in ajudantes:
+			if is_instance_valid(a):
+				a.queue_free()
+		if ao_morrer.is_valid():
+			ao_morrer.call()
+		queue_free()
+		return
 	if _fuga <= 0.0:
 		_sumido = VOLTA_CHEFE if chefe else VOLTA
 		visible = false

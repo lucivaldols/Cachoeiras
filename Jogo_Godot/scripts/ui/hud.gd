@@ -419,6 +419,7 @@ func _abrir(conteudo: Control, largura: float, embaixo := false) -> void:
 
 func fechar(prender := true) -> void:
 	if painel:
+		Som.calar()
 		painel.queue_free()
 		painel = null
 	Jogo.painel_aberto = false
@@ -448,6 +449,7 @@ func _falar(npc: Npc, fala: String, oferta: Dictionary) -> void:
 	l.add_child(v)
 	v.add_child(Tema.texto(npc.dados.nome, 24, Tema.SOL, true))
 	v.add_child(Tema.paragrafo(fala, 21))
+	Som.falar(npc.id, fala)
 	var opcoes := HFlowContainer.new()
 	opcoes.add_theme_constant_override("h_separation", 10)
 	opcoes.add_theme_constant_override("v_separation", 10)
@@ -799,7 +801,7 @@ func _mostrar(conteudo: Control, segundos: float, texto := "") -> void:
 	t.tween_callback(p.queue_free)
 
 
-func _ficha(imagem: String, alto: String, meio: String, baixo: String) -> void:
+func _ficha(imagem: String, alto: String, meio: String, baixo: String, segundos := 8.0) -> void:
 	var l := Tema.linha(16)
 	l.add_child(Tema.imagem("res://textures/album/%s.png" % imagem, 96))
 	var v := Tema.coluna(4)
@@ -809,7 +811,7 @@ func _ficha(imagem: String, alto: String, meio: String, baixo: String) -> void:
 	if baixo:
 		v.add_child(Tema.texto(baixo, 17, Tema.APAGADO))
 	l.add_child(v)
-	_mostrar(l, 8.0)
+	_mostrar(l, segundos)
 
 
 var _ultimo_lugar := -100.0
@@ -817,20 +819,26 @@ var _ultimo_lugar := -100.0
 
 func _lugar(titulo: String, fato: String) -> void:
 	Som.tocar("acerto", -8.0)
+	if fato == "":       # ponto sem curiosidade: nada de ficha muda; o fim da missão (com voz) entra na hora
+		return
 	_ultimo_lugar = Time.get_ticks_msec() / 1000.0
-	_ficha("Medalha", titulo, fato, "")
+	_ficha("Medalha", titulo, fato, "", maxf(8.0, Som.falar("eu_" + Jogo.d.personagem, fato) + 1.0))
 
 
 func _festa(m: Dictionary) -> void:
 	# Se acabou de mostrar o fato do último lugar, deixa ler antes da medalha.
 	if Time.get_ticks_msec() / 1000.0 - _ultimo_lugar < 0.5:
 		await get_tree().create_timer(4.0).timeout
+		var espera := 0.0
+		while Som.falando() and espera < 12.0:     # deixa a curiosidade terminar de ser contada
+			await get_tree().create_timer(0.25).timeout
+			espera += 0.25
 	Som.tocar("vitoria", -5.0)
 	if jogador.boneco and not jogador.nadando:
 		jogador.boneco.gesto("Joinha")
-	_ficha("Fogo" if m.alvo == "fogo" else {"escorpiao": "Escorpiao", "javali": "Javali"}.get(m.alvo, "Medalha"), "Missão cumprida: " + str(m.titulo), m.fim, "+%d moedas   +%d de experiência" % [int(m.moedas), int(m.xp)])
+	_ficha("Fogo" if m.alvo == "fogo" else {"escorpiao": "Escorpiao", "javali": "Javali"}.get(m.alvo, "Medalha"), "Missão cumprida: " + str(m.titulo), m.fim, "+%d moedas   +%d de experiência" % [int(m.moedas), int(m.xp)], maxf(8.0, Som.falar(m.dono, m.fim) + 1.0))
 
 
 func _cartao_especie(id: String) -> void:
 	var a: Dictionary = Jogo.animais[id]
-	_ficha(id, "Nova espécie: " + str(a.nome), a.fato, "")
+	_ficha(id, "Nova espécie: " + str(a.nome), a.fato, "", maxf(8.0, Som.falar("eu_" + Jogo.d.personagem, a.fato) + 1.0))

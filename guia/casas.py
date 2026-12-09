@@ -306,7 +306,17 @@ def ginasio(M,P,alt):
     w,L=np.hypot(*(b-a)),np.hypot(*(c-b)); u=(b-a)/w; v=A([-u[1],u[0]]);
     if (c-b)@v>0: a,b=b,a; u=-u; v=-v
     base=max(alt(*p) for p in Q)+.1; q=Quadro(M,(a+b)/2,u,base); W=w/2; n=12; an=np.linspace(0,np.pi,n+1); ar=[(-W*np.cos(t),5+2.6*np.sin(t)) for t in an]
-    q.caixa(-W,W,-L,0,-3,1.3,'#3b7a55',REBOCO,'fblr')
+    q.caixa(-W,W,-L,0,-3,0,'#cfc9ba',CIMENTO,'fblrt')                     # piso de cimento
+    m=1.0; cl=lambda u0,u1,v0,v1: q.caixa(u0,u1,v0,v1,0,.012,'#f2efe6',LISO,'t')
+    q.caixa(-W+m,W-m,-L+m,-m,0,.008,'#3f7e6e',LISO,'t')                    # quadra pintada
+    e=.06; cl(-W+m,W-m,-m-e,-m); cl(-W+m,W-m,-L+m,-L+m+e); cl(-W+m,-W+m+e,-L+m,-m); cl(W-m-e,W-m,-L+m,-m); cl(-W+m,W-m,-L/2-e/2,-L/2+e/2)
+    r=min(W-m,L/2-m)*.28; t_=np.linspace(0,2*np.pi,25)
+    for i in range(24): x0,y0,x1,y1=r*np.cos(t_[i]),-L/2+r*np.sin(t_[i]),r*np.cos(t_[i+1]),-L/2+r*np.sin(t_[i+1]); cl(min(x0,x1)-e/2,max(x0,x1)+e/2,min(y0,y1)-e/2,max(y0,y1)+e/2)
+    for s in (-1,1): a_=min(W-m,4.0); cl(-a_,a_,(-m-5) if s>0 else (-L+m+5)-e,(-m-5)+e if s>0 else (-L+m+5))    # area
+    g=1.6   # mureta clara com faixa verde e uma entrada no meio de cada lado comprido
+    for s in (-1,1):
+        for v0,v1 in ((-L,-L/2-g),(-L/2+g,0)): q.caixa(s*W-.12,s*W+.12,v0,v1,0,1.0,'#ebe6d8',REBOCO); q.caixa(s*W-.13,s*W+.13,v0,v1,.75,.85,'#2f7a4e',LISO,'fblr'); q.bate_caixa(s*W-.12,s*W+.12,v0,v1,-.5,1.0)
+    for v in (-L,0): q.caixa(-W,W,v-.12,v+.12,0,1.0,'#ebe6d8',REBOCO); q.caixa(-W,W,v-.13,v+.13,.75,.85,'#2f7a4e',LISO,'fblr'); q.bate_caixa(-W,W,v-.12,v+.12,-.5,1.0)
     for i in range(7):
         for s in (-1,1): y=-L*i/6; q.caixa(s*W-.2,s*W+.2,max(y-.2,-L),min(y+.2,0),0,5,'#d9d6cc',REBOCO)
     for i in range(n):
@@ -314,7 +324,6 @@ def ginasio(M,P,alt):
         for e in (0,1): p=[(x0,.4,y0),(x1,.4,y1),(x1,-L-.4,y1),(x0,-L-.4,y0)]; q.quad(*(p if e==0 else p[::-1]),'#d2304c',ZINCO,[(0,x0),(0,x1),(L,x1),(L,x0)])
     for z in (0,-L):
         for e in (1,-1): pts=ar if e<0 else ar; P_=A([q.w(x,z,y) for x,y in pts]); q.M.poe(q.k,P_,q.v*e,[(x,y) for x,y in pts],[k for i in range(1,n) for k in ((0,i,i+1) if e>0 else (0,i+1,i))],'#c9485c',ZINCO)
-    q.bate_caixa(-W,W,-L,0,-3,6)
 def torre(M,x,z,alt,H=42):
     b=alt(x,z); q=Quadro(M,(x,z),(1,0),b); r=lambda y:1.9*(1-y/H)+.35; n=14; ys=np.linspace(0,H,n+1)
     def barra(p,k,e,cor):

@@ -186,12 +186,22 @@ LUG = dict(   # id: (placa, x, z, fato ao chegar, coisas em volta)
  paredao=('Quartzito', -448, -195, '', [PL, PD(-5, 0, 3.0, 20)]),
  gruta=('Gruta dos ossos', -328, 110, '', [PL, PD(-4, -3, 2.2), PD(-4, 3, 2.2, 90), PD(-6.5, 0, 2.6, 45)]))
 CHEGA = dict(igreja=9.0, danca=6.0, paredao=5.0, gruta=5.0)
+import vistoria as VI   # nada em cima da rua de pedra nem da trilha (vistoria.py)
+for k, (t, x, z, f, cs) in list(LUG.items()):
+    if cs:
+        nx, nz = VI.afastar(x, z, 1.3 + max([max(abs(c.get('dx', 0)), abs(c.get('dz', 0))) for c in cs] + [0]))
+        LUG[k] = (t, nx, nz, f, cs)
+_MP = json.load(open('data/mapa.json', encoding='utf-8'))
+for p in _MP['props']:
+    if p['m'] == 'cenarios/Placa' and not VI.livre(p['x'], p['z'], 1.3):
+        p['x'], p['z'] = VI.afastar(p['x'], p['z'], 1.3); p['y'] = round(chao(p['x'], p['z']) - .02, 3)
+grava('mapa', _MP)
 H = dict(lugares={k: dict(t=t, x=x, y=chao(x, z), z=z, f=f, raio=CHEGA.get(k, 4.5), coisas=[dict(c, x=round(x + c.get('dx', 0), 1), z=round(z + c.get('dz', 0), 1), y=chao(x + c.get('dx', 0), z + c.get('dz', 0))) for c in cs]) for k, (t, x, z, f, cs) in LUG.items()})
 grava('historia', H)
 
 NP = json.load(open('data/npcs.json', encoding='utf-8'))
 NP.update(
- contadora=dict(nome='Contadora de histórias', modelo='Turista', reserva='Aventureira', x=147, z=96, g=-110,
+ contadora=dict(nome='Contadora de histórias', modelo='Aventureira', reserva='Turista', x=147, z=96, g=-110,
   oi='Cada canto desta vila tem uma história. Quer ouvir?',
   conversas=[['De onde vem o nome Itaitu?', 'É tupi e quer dizer "pedra grande". Antes a vila se chamava Riachão, e depois Serra Azul.'], ['Quem morava aqui antes?', 'Os Payayá e outros povos indígenas. Depois chegaram garimpeiros, gente escravizada da África e europeus.']]),
  dona_palha=dict(nome='Dona da Palha', modelo='Aventureira', reserva='Turista', x=147, z=32, g=-100,
@@ -200,12 +210,14 @@ NP.update(
  mestre_fitas=dict(nome='Mestre das Fitas', modelo='Guia', reserva='Ambientalista', x=146, z=60, g=-100,
   oi='Sanfona, pandeiro e triângulo! Bora trançar as fitas?',
   conversas=[['O que é a Dança de Fitas?', 'Cada um segura uma fita presa num mastro e a gente dança trançando, cantando junto.'], ['Por que ensinar as crianças?', 'Se ninguém ensinar, a brincadeira some. Cultura viva é cultura que passa adiante.']]),
- raizeira=dict(nome='Raizeira', modelo='Turista', reserva='Aventureira', x=220, z=61, g=-90,
+ raizeira=dict(nome='Raizeira', modelo='Aventureira', reserva='Turista', x=220, z=61, g=-90,
   oi='Cada planta do meu quintal tem nome e história.',
   conversas=[['Quem são as raizeiras?', 'Mulheres e homens que conhecem as plantas. É um saber que veio dos povos indígenas e africanos.'], ['Posso usar planta como remédio?', 'Só com orientação de quem sabe e do posto de saúde. Planta errada também faz mal.']]),
  guardiao=dict(nome='Seu Guardião', modelo='Ambientalista', reserva='Guia', x=-160, z=-66, g=30,
   oi='Eu não corto árvore, não toco fogo e não caço. Me chamavam de doido!',
   conversas=[['Por que cuidar da mata?', 'Não é por mim, é pelas outras gerações. A mata segura a água e a terra.'], ['O fogo faz mal à serra?', 'O campo de pedra não nasceu para o fogo. Depois que queima, pode levar décadas para voltar.']]))
+for k, n in NP.items():
+    n['x'], n['z'] = VI.afastar(n['x'], n['z'], 1.3)
 grava('npcs', NP)
 
 LJ = json.load(open('data/loja.json', encoding='utf-8'))
