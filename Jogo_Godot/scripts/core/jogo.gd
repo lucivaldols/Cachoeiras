@@ -385,6 +385,13 @@ func sofrer(n: int) -> void:
 	mudou.emit()
 
 
+## Moedas de recompensa (vídeo opcional da loja).
+func ganhar_moedas(n: int) -> void:
+	d.moedas += n
+	mudou.emit()
+	salvar()
+
+
 ## Bicho bravo que foi embora.
 func espantou(moedas: int) -> void:
 	d.moedas += moedas

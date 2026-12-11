@@ -530,9 +530,30 @@ func _abrir_itens(na_loja: bool, escolhido: String) -> void:
 		b.custom_minimum_size.x = 210
 		b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 		l.add_child(b)
-	v.add_child(fim)
+	if na_loja and Anuncios.ligado():   # vídeo e "Voltar" na mesma linha: um embaixo do outro a loja passa da tela
+		var baixo := Tema.linha(12)
+		var video := _botao_video(escolhido)
+		video.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		fim.custom_minimum_size.x = 230
+		baixo.add_child(video)
+		baixo.add_child(fim)
+		v.add_child(baixo)
+	else:
+		v.add_child(fim)
 	_abrir(v, 800)
 	_focar(fim)
+
+
+## Vídeo opcional na loja: a pessoa escolhe assistir e ganha moedas.
+func _botao_video(escolhido: String) -> Button:
+	var motivo := Anuncios.motivo()
+	var b := Tema.botao(motivo if motivo else "▶ Ver um vídeo e ganhar %d moedas" % Anuncios.MOEDAS, func() -> void:
+		Anuncios.mostrar(func() -> void:
+			Jogo.ganhar_moedas(Anuncios.MOEDAS)
+			Jogo.aviso.emit("+%d moedas pelo vídeo" % Anuncios.MOEDAS)
+			_abrir_itens.call_deferred(true, escolhido)))
+	b.disabled = motivo != ""
+	return b
 
 
 func _cartao(id: String, na_loja: bool, escolhido: bool) -> Button:

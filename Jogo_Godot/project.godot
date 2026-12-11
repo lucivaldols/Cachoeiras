@@ -1,16 +1,28 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
 config_version=5
+
+[admob]
+
+general/ios/enabled=false
 
 [application]
 
 config/name="Caça às Cachoeiras"
 config/description="Aventura e educação ambiental em Itaitu, Jacobina-BA"
+config/version="0.6.1"
 run/main_scene="res://scenes/main.tscn"
-config/features=PackedStringArray("4.7", "GL Compatibility")
-config/version="0.5.3"
 config/quit_on_go_back=false
-config/icon="res://icon.png"
+config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/bg_color=Color(0.09, 0.2, 0.22, 1)
 boot_splash/show_image=false
+config/icon="res://icon.png"
 
 [autoload]
 
@@ -18,6 +30,7 @@ Jogo="*res://scripts/core/jogo.gd"
 Controles="*res://scripts/core/controles.gd"
 Som="*res://scripts/core/som.gd"
 Radio="*res://scripts/core/radio.gd"
+Anuncios="*res://scripts/core/anuncios.gd"
 
 [display]
 
@@ -27,10 +40,9 @@ window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/handheld/orientation=4
 
-[input_devices]
+[editor_plugins]
 
-pointing/emulate_touch_from_mouse=false
-pointing/emulate_mouse_from_touch=true
+enabled=PackedStringArray("res://addons/admob/plugin.cfg")
 
 [layer_names]
 
