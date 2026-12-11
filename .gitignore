@@ -9,3 +9,5 @@ guia/v/
 __pycache__/
 *.apk
 *.tmp
+Jogo_Godot/addons/admob/ios/bin/
+Jogo_Godot/android/

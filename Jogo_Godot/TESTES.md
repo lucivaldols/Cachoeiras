@@ -67,3 +67,13 @@ A bateria completa fica só para antes de gerar um APK grande (versão nova de n
 |---|---|---|
 | Rádio ao entrar/sair do carro | `tg/carro.gd` | ERROS 0 |
 | Fichas de lugar e voz do fim da missão | `tg/voz.gd`, `tg/historia.gd` | ERROS 0 |
+
+## 0.6.0 (vídeo com recompensa na loja, AdMob, AAB da Play Store)
+| Mudou | Rodar | Último resultado |
+|---|---|---|
+| Botão de vídeo na loja (só aparece no Android com AdMob), autoload Anuncios, Jogo.ganhar_moedas | `tg/luta.gd leve` | Loja: todos ok. 3 falhas antigas do próprio teste, não da mudança: "cansou depois de 531 m" (limite 530), "escorpião: 1 cópia" e erro em `ajudantes` de chefe já liberado (o teste ainda espera o chefe da 0.4.3; na 0.5.3 o chefe passou a morrer). Atualizar luta.gd quando mexer em chefes. |
+
+## 0.6.1 (loja não fechava no celular)
+| Mudou | Rodar | Último resultado |
+|---|---|---|
+| Linha de baixo da loja: vídeo e "Voltar ao jogo" lado a lado (com o vídeo embaixo, o "Voltar" ficava fora da tela, em y=715 de 720) | `tg/loja_video.gd` (liga o botão do vídeo no PC e confere que o "Voltar" cabe na tela e fecha a loja, antes e depois do vídeo) | ERROS 0 |
