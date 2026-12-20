@@ -77,3 +77,8 @@ A bateria completa fica só para antes de gerar um APK grande (versão nova de n
 | Mudou | Rodar | Último resultado |
 |---|---|---|
 | Linha de baixo da loja: vídeo e "Voltar ao jogo" lado a lado (com o vídeo embaixo, o "Voltar" ficava fora da tela, em y=715 de 720) | `tg/loja_video.gd` (liga o botão do vídeo no PC e confere que o "Voltar" cabe na tela e fecha a loja, antes e depois do vídeo) | ERROS 0 |
+
+## Correção: placas das áreas queimadas fora do mapa (20/12/2026)
+| Mudou | Rodar | Último resultado |
+|---|---|---|
+| Placas `queimada_2` e `queimada_4` trazidas para dentro da parede da borda (testador não chegava) | `tg/historia.gd` (agora confere se todo ponto de missão fica dentro da parede) e `python vistoria.py` | ERROS 0; 75 itens, 0 em cima do caminho |

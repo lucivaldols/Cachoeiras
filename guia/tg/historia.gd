@@ -22,6 +22,9 @@ func _ready():
 	for m in Jogo.missoes:
 		if m.tipo == "local":
 			for p in Jogo.pontos_de(m): vale(Jogo.mapa.pontos.has(p), "ponto %s de %s" % [p, m.id])
+			for p in Jogo.pontos_de(m): # a parede invisivel fica 8 m antes da borda; o boneco precisa chegar a 4,5 m do ponto
+				var q: Array = Jogo.mapa.pontos.get(p, [0, 0, 0]); var o: Array = Jogo.mapa.origem; var fim: Vector2 = Vector2(o[0], o[1]) + Vector2(Jogo.mapa.celulas[0] - 1, Jogo.mapa.celulas[1] - 1) * Jogo.mapa.passo
+				vale(q[0] > o[0] + 12 and q[0] < fim.x - 12 and q[2] > o[1] + 12 and q[2] < fim.y - 12, "ponto %s de %s dentro da parede da borda" % [p, m.id])
 	vale(not Jogo.oferta_de("contadora").is_empty() and Jogo.oferta_de("contadora").id == "nome_da_vila", "contadora oferece Pedra grande")
 	# lugar unico
 	Jogo.aceitar("nome_da_vila"); await chega("igreja"); await espera(0.5)
