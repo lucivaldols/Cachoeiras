@@ -101,7 +101,7 @@ func _escolher() -> void:
 		elif m.tipo == "dirigir":
 			if not jogador.carro:
 				_mais_perto("carros_parados")
-		elif m.tipo == "radio":
+		elif m.tipo == "radio" or m.tipo == "painel":   # painel: o objetivo já diz para abrir o Menu
 			pass
 		else:
 			_mais_perto("lixo" if m.tipo == "coleta" else "bichos")

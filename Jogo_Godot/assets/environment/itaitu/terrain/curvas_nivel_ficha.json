@@ -1,0 +1,28 @@
+{
+ "fonte": "Copernicus DEM GLO-30 (ESA / Copernicus), https://dataspace.copernicus.eu",
+ "licenca": "Licença Copernicus DEM GLO-30: uso livre com crédito \"produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved\"",
+ "arquivo_original": "Copernicus_DSM_COG_10_S12_00_W041_00_DEM.tif",
+ "processado_em": "2026-12-21",
+ "aviso": "É um modelo de superfície (DSM): em mata fechada e telhados a cota inclui a altura das copas e casas. Resolução ~30 m; as curvas são suavizadas pela interpolação. Coordenadas no mapa do jogo, que encurta o oeste e o norte (guia/geo/geo.py).",
+ "equidistancia_m": 10.0,
+ "mestra_a_cada_m": 50.0,
+ "altitude_min": 523.1,
+ "altitude_max": 724.7,
+ "grade": {
+  "origem": [
+   -480.0,
+   -480.0
+  ],
+  "passo_m": 3.0,
+  "tamanho": [
+   295,
+   255
+  ]
+ },
+ "comparacao_dem_do_jogo": {
+  "media_m": 2.0,
+  "desvio_m": 1.9,
+  "max_abs_m": 10.0
+ },
+ "curvas": 42
+}

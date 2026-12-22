@@ -82,3 +82,15 @@ A bateria completa fica só para antes de gerar um APK grande (versão nova de n
 | Mudou | Rodar | Último resultado |
 |---|---|---|
 | Placas `queimada_2` e `queimada_4` trazidas para dentro da parede da borda (testador não chegava) | `tg/historia.gd` (agora confere se todo ponto de missão fica dentro da parede) e `python vistoria.py` | ERROS 0; 75 itens, 0 em cima do caminho |
+
+## 0.7.0 em preparo (Itaitu Território Vivo: dados reais do MapBiomas)
+| Mudou | Rodar | Último resultado (21/12/2026) |
+|---|---|---|
+| Dados reais (`data/territorio.json` e `.bin`, `scripts/world/territorio.gd`), Painel Ambiental (`scripts/ui/painel_ambiental.gd`, `mapa_ambiental.gd`), botão no Menu e no mapa grande | `tg/painel.gd`: dados, anos, fogo, selo "Dado real", cabe na tela em 720 e 600, troca de ano, toque no mapa, fecha. Tira 6 fotos | ERROS 0 |
+| Menu do HUD (entrou "Painel ambiental") | `tg/botoes.gd` | Tudo ok. O teste contava 3 barras de volume, mas desde a 0.5.1 são 4 (Vozes). Corrigido para usar `Som.CANAIS.size()` |
+| Refazer os dados | `py -X utf8 -I guia/geo/mapbiomas.py <cobertura> <fogo> --fogo-anos 1985-2025`, depois `guia/geo/curvas.py` e `guia/geo/territorio.py` | 41 anos de cobertura, 25 de fogo, 42 curvas; 23 KB no pacote |
+| 5 missões novas do tipo `painel` (guardioes, recuperacao, observadores, nascentes, ciencia), `Jogo.painel()`, ações do painel (`ano:`, `toque:`) | `tg/painel.gd` (cumpre as 5 só com o dado real e confere as moedas; ano repetido conta uma vez), `tg/historia.gd` (39 missões), `python vozes.py` + `tg/voz.gd` (15 falas novas), `tg/ficha.gd` (agora também tira foto de nascentes e ciencia, os textos de fim mais longos) | painel ERROS 0; historia ERROS 0; voz ERROS 0; ficha: o texto cabe (conferido na foto) |
+| Vegetação guiada pelo dado real: `guia/itaitu.py` multiplica a chance de árvore, cacto e samambaia pela classe de 2025 (mata 1,6; cerrado 0,82; pasto 0,35). Só `plantas` mudou no `mapa.json` (12.157 → 11.921). `espalha.gd` refeito (mesmos 14 bichos e 55 lixos, posições novas longe dos troncos) | `tg/area.gd`, `tg/historia.gd`, `tg/joga.gd`, `tg/resto.gd` + fotos antes/depois em mata, cerrado e pasto | ERROS 0 nos quatro; árvores por 100 células: mata 32, cerrado 24, pasto 11 (antes 28 nas três) |
+| `guia/dados.py` estava desatualizado: a correção 0.6.2 (placas queimada_2 e queimada_4) só estava no JSON, e rodar o `dados.py` a desfazia. Corrigido no gerador, que também passou a ter as 5 missões do painel | rodar `itaitu.py` e `dados.py`: o `historia.json` sai igual e o `missoes.json` com o mesmo conteúdo | conferido |
+| `tg/roda.sh` mostrava só 90 linhas e escondia o "ERROS" do `historia.gd` (92 linhas) | agora 300 | — |
+| 0.7.0 homologação: versão 0.7.0, código 16; `assets/environment/.gdignore` (fontes fora do pacote); salvar e carregar no meio de missão do painel | `tg/painel.gd` (salvo e carregado) + `bash aab.sh` | ERROS 0; AAB 132 MB assinado ("jar verified"), com `data/territorio.*` e sem `assets/environment`. Neste PC o Gradle precisa de `JAVA_TOOL_OPTIONS=-Djdk.net.unixdomain.tmpdir=C:/Users/Lucivaldo` (a pasta Temp recusa o socket local do Java) |

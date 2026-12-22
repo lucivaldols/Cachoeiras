@@ -267,7 +267,10 @@ func _montar_mapa() -> void:
 	_opcoes = Tema.coluna(6)
 	_opcoes.visible = false
 	c.add_child(_opcoes)
-	for b: Array in [["Mochila", abrir_mochila], ["Álbum", abrir_album], ["Rádio", abrir_radio], ["Pausa e ajustes", abrir_pausa]]:
+	var itens: Array = [["Mochila", abrir_mochila], ["Álbum", abrir_album], ["Rádio", abrir_radio], ["Pausa e ajustes", abrir_pausa]]
+	if Territorio.dados():   # só aparece se os dados reais vieram no pacote
+		itens.insert(2, ["Painel ambiental", abrir_painel_ambiental])
+	for b: Array in itens:
 		var acao: Callable = b[1]
 		_opcoes.add_child(_botao_topo(b[0], func() -> void:
 			_abrir_menu(false)
@@ -731,8 +734,41 @@ func abrir_mapa() -> void:
 	m.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 	v.add_child(m)
 	var b := Tema.botao("Voltar ao jogo", fechar, true)
-	v.add_child(b)
+	if Territorio.dados():
+		var l := Tema.linha(10)
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		var p := Tema.botao("Painel ambiental", abrir_painel_ambiental)
+		p.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		l.add_child(p)
+		l.add_child(b)
+		v.add_child(l)
+	else:
+		v.add_child(b)
 	_abrir(v, 640)
+	_focar(b)
+
+
+## Painel Ambiental de Itaitu: dados reais do MapBiomas (cobertura e fogo, 1985 a hoje) e curvas de nível.
+func abrir_painel_ambiental(ano := 0) -> void:
+	var t := Territorio.dados()
+	if t == null:
+		return
+	var v := Tema.coluna(10)
+	v.add_child(_cabecalho("Painel Ambiental de Itaitu", "%d a %d" % [t.anos[0], t.anos[-1]]))
+	var painel_amb := PainelAmbiental.new(t, jogador, ano)
+	painel_amb.name = "PainelAmbiental"
+	painel_amb.acao.connect(Jogo.painel)
+	Jogo.painel("ano:%d" % painel_amb.ano)   # o ano em que o painel abriu também conta
+	v.add_child(painel_amb)
+	var baixo := Tema.linha(12)
+	var nota := Tema.paragrafo("%s\nFontes: %s. %s." % [t.info.aviso, t.info.credito_mapbiomas, t.info.credito_dem], 11, Tema.APAGADO)
+	baixo.add_child(nota)
+	var b := Tema.botao("Voltar ao jogo", fechar, true)
+	b.custom_minimum_size.x = 220
+	b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	baixo.add_child(b)
+	v.add_child(baixo)
+	_abrir(v, 1150)
 	_focar(b)
 
 

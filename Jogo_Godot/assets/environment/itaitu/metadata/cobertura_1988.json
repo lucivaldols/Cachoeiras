@@ -1,0 +1,41 @@
+{
+ "camada": "cobertura",
+ "ano": 1988,
+ "fonte": "Projeto MapBiomas, https://brasil.mapbiomas.org",
+ "colecao": "MapBiomas Brasil, Coleção 11 (cobertura e uso da terra, 30 m)",
+ "licenca": "CC BY 4.0",
+ "arquivo_original": "1988_coverage_coverage-30m-droufo_1-191-3791.tif",
+ "baixado_em": "2026-12-22",
+ "processado_em": "2026-12-21",
+ "grade": {
+  "origem": [
+   -480.0,
+   -480.0
+  ],
+  "passo_m": 6.0,
+  "tamanho": [
+   147,
+   127
+  ]
+ },
+ "aviso": "A célula real tem cerca de 30 m; o mapa do jogo encurta o oeste e o norte (guia/geo/geo.py).",
+ "epsg": 4326,
+ "resolucao_graus": [
+  0.00026949458523585647,
+  0.00026949458523585647
+ ],
+ "resolucao_m": 29.4,
+ "cobre_tudo": true,
+ "classes_pct": {
+  "3": 21.9,
+  "4": 65.4,
+  "15": 12.7
+ },
+ "grupos_pct": {
+  "mata": 21.9,
+  "savana": 65.4,
+  "uso": 12.7
+ },
+ "nativa_pct": 87.3,
+ "codigos_desconhecidos": []
+}

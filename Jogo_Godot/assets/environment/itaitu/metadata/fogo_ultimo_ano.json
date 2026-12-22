@@ -1,0 +1,50 @@
+{
+ "camada": "fogo_ultimo_ano",
+ "fonte": "Projeto MapBiomas, https://brasil.mapbiomas.org",
+ "colecao": "MapBiomas Fogo, Coleção 5.1 (cicatrizes anuais de fogo)",
+ "licenca": "CC BY 4.0",
+ "derivado_de": [
+  "fogo_ano_1986",
+  "fogo_ano_1987",
+  "fogo_ano_1991",
+  "fogo_ano_1992",
+  "fogo_ano_1993",
+  "fogo_ano_1994",
+  "fogo_ano_1996",
+  "fogo_ano_1997",
+  "fogo_ano_2000",
+  "fogo_ano_2001",
+  "fogo_ano_2002",
+  "fogo_ano_2003",
+  "fogo_ano_2004",
+  "fogo_ano_2005",
+  "fogo_ano_2007",
+  "fogo_ano_2009",
+  "fogo_ano_2010",
+  "fogo_ano_2011",
+  "fogo_ano_2012",
+  "fogo_ano_2013",
+  "fogo_ano_2015",
+  "fogo_ano_2016",
+  "fogo_ano_2023",
+  "fogo_ano_2024",
+  "fogo_ano_2025"
+ ],
+ "processado_em": "2026-12-21",
+ "grade": {
+  "origem": [
+   -480.0,
+   -480.0
+  ],
+  "passo_m": 6.0,
+  "tamanho": [
+   147,
+   127
+  ]
+ },
+ "aviso": "Calculado pelo jogo somando os mapas anuais do MapBiomas Fogo; não é um produto pronto do MapBiomas.",
+ "anos": [
+  2012
+ ],
+ "codificacao": "ano - 1900; 0 = sem fogo mapeado"
+}

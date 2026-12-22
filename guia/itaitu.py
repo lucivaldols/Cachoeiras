@@ -216,12 +216,26 @@ def planta(nome,sep,chance,regra,esc):
     if sep>=9:
         for a,b in np.c_[x,z][ok]: q,t=map(int,U((a,b))); oc[max(0,t-4):t+5,max(0,q-4):q+5]=True
 mata=lambda x,z:R1(x+70,z-20,.017)+.5*R2(x,z,.05)
+# 0.7.0: densidade guiada pela cobertura real de 2025 (MapBiomas Col. 11, data/territorio.*, grade de 6 m no mesmo sistema do jogo).
+# So muda QUANTO nasce em cada lugar; sem os arquivos, fica como era (fator 1).
+def _cobertura():
+    import gzip
+    try: tj=json.load(open(G+'/data/territorio.json',encoding='utf-8')); raw=gzip.decompress(open(G+'/data/territorio.bin','rb').read())
+    except OSError: return None
+    nx_,nz_=tj['grade']['tamanho']; return np.frombuffer(raw,np.uint8).reshape(-1,nz_,nx_)[tj['anos_cobertura'].index(2025)],tj['grade']['origem'],tj['grade']['passo_m']
+COB=_cobertura()
+def real(x,z,f):
+    if COB is None: return np.ones(np.shape(x))
+    c,o,p=COB; k=np.clip(((np.asarray(z)-o[1])//p).astype(int),0,c.shape[0]-1); i=np.clip(((np.asarray(x)-o[0])//p).astype(int),0,c.shape[1]-1)
+    return np.vectorize(lambda v:f.get(int(v),1.0),otypes=['f8'])(c[k,i])
+ARV={3:1.6,4:.82,15:.35}      # mata, cerrado (savana), pasto; o total fica parecido com o de antes
+CAC={3:.3,4:1.15,15:.8}; SAM={3:2.2,4:.8,15:.6}
 el=lambda x,z,a,b,c,d:1-ss(.55,1.1,np.hypot((x-a)/c,(z-b)/d)); campo=lambda x,z:np.maximum(el(x,z,-95,25,115,105),el(x,z,-185,-110,105,90))      # pastos da foto aerea (iguais no terreno.gdshader)
-den=lambda b:(lambda x,z,r,ws,vv:b*(1-.85*campo(x,z))*(.25+.75*ss(-.15,.45,mata(x,z)+ws*.35+.5*(1-ss(8,24,r))+.45*ss(-230,-330,x)+.5*ss(185,215,x)*ss(75,45,z)))*(1-.45*ss(.02,.3,vv)))
+den=lambda b:(lambda x,z,r,ws,vv:b*real(x,z,ARV)*(1-.85*campo(x,z))*(.25+.75*ss(-.15,.45,mata(x,z)+ws*.35+.5*(1-ss(8,24,r))+.45*ss(-230,-330,x)+.5*ss(185,215,x)*ss(75,45,z)))*(1-.45*ss(.02,.3,vv)))
 for t,s,k_ in (('Arvore_A',11.5,.95),('Arvore_B',13.5,.9),('Arvore_C',12.5,.95)): planta('natureza/'+t,s,den(k_),lambda x,z,h,i,r,ws,vv:i<.62,(1.3,2.3))
-planta('natureza/Cacto_Leve',19,lambda x,z,r,ws,vv:.5*(mata(x,z)<.1),lambda x,z,h,i,r,ws,vv:(i<.5)&(r>17)&(vv<.12),(.7,1.4)); planta('natureza/Arbusto',7,lambda x,z,r,ws,vv:.10+.22*ws,lambda x,z,h,i,r,ws,vv:i<.7,(.6,1.35))
+planta('natureza/Cacto_Leve',19,lambda x,z,r,ws,vv:.5*real(x,z,CAC)*(mata(x,z)<.1),lambda x,z,h,i,r,ws,vv:(i<.5)&(r>17)&(vv<.12),(.7,1.4)); planta('natureza/Arbusto',7,lambda x,z,r,ws,vv:.10+.22*ws,lambda x,z,h,i,r,ws,vv:i<.7,(.6,1.35))
 for k in 'ABC': planta('natureza/Pedra_'+k,9,lambda x,z,r,ws,vv:.03+.10*ws+.35*(r<10)*(ws>.4),lambda x,z,h,i,r,ws,vv:(i<.9)&(vv<.2),(.5,1.9))
-planta('natureza/Samambaia',3.2,lambda x,z,r,ws,vv:.28*ws*((r<17)|(mata(x,z)>.2)),lambda x,z,h,i,r,ws,vv:(ws>.3)&(i<.8),(.7,1.5))
+planta('natureza/Samambaia',3.2,lambda x,z,r,ws,vv:.28*real(x,z,SAM)*ws*((r<17)|(mata(x,z)>.2)),lambda x,z,h,i,r,ws,vv:(ws>.3)&(i<.8),(.7,1.5))
 for k,o in (('Flor_Amarela',0),('Flor_Roxa',40)): planta('natureza/'+k,4,lambda x,z,r,ws,vv:.5*(R3(x,z+o,.06)>.35),lambda x,z,h,i,r,ws,vv:i<.5,(.9,1.5))
 for ic,c_ in enumerate(canteiros):   # jardim da praca
     a,b,c2,d2=c_.bounds

@@ -87,6 +87,13 @@ func visitar(id: String, ponto: String) -> void:
 	salvar()
 
 
+## Ação no Painel Ambiental ("ano:2012", "toque:queimou"...): conta para as missões de painel ativas.
+func painel(ponto: String) -> void:
+	for m: Dictionary in ativas():
+		if m.tipo == "painel":
+			visitar(m.id, ponto)
+
+
 func _novo() -> Dictionary:
 	return {"versao": 1, "personagem": "Guia", "moedas": 0, "xp": 0, "missoes": {}, "album": [], "coletados": [], "posicao": [], "som": true,
 		"vida": VIDA_MAX, "mana": 100, "itens": {"umbu": 2, "agua": 1}, "usando": {}, "radio_volume": 0.7, "carro": "", "volumes": {"musica": 1.0, "efeitos": 1.0, "ambiente": 1.0}}

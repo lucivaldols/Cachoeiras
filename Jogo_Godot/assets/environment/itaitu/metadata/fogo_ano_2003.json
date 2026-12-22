@@ -1,0 +1,30 @@
+{
+ "camada": "fogo_ano",
+ "ano": 2003,
+ "fonte": "Projeto MapBiomas, https://brasil.mapbiomas.org",
+ "colecao": "MapBiomas Fogo, Coleção 5.1 (cicatrizes anuais de fogo)",
+ "licenca": "CC BY 4.0",
+ "arquivo_original": "2003_fogo-copia-1h7mac_annual-t5v51p_1-191-3791.tif",
+ "baixado_em": "2026-12-22",
+ "processado_em": "2026-12-21",
+ "grade": {
+  "origem": [
+   -480.0,
+   -480.0
+  ],
+  "passo_m": 6.0,
+  "tamanho": [
+   147,
+   127
+  ]
+ },
+ "aviso": "A célula real tem cerca de 30 m; o mapa do jogo encurta o oeste e o norte (guia/geo/geo.py).",
+ "epsg": 4326,
+ "resolucao_graus": [
+  0.00026949458523585647,
+  0.00026949458523585647
+ ],
+ "resolucao_m": 29.4,
+ "cobre_tudo": true,
+ "area_queimada_pct": 0.0
+}

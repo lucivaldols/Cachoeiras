@@ -9,7 +9,7 @@ func _ready():
 	Jogo.sem_salvar = true; P = load("res://scenes/main.tscn").instantiate(); add_child(P)
 	while not P.inicio: await get_tree().process_frame
 	P.comecar("Guia", false); await espera(0.8)
-	for id in ["cachoeira", "poco_limpo"]:
+	for id in ["cachoeira", "poco_limpo", "nascentes", "ciencia"]:   # os 2 textos de fim mais longos
 		for m in Jogo.missoes: if m.id == id: P.hud._festa(m)
 		await espera(0.6); await foto(id); P.hud.fechar(); await espera(0.3)
 	get_tree().quit()

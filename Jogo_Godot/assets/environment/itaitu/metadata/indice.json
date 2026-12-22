@@ -1,0 +1,256 @@
+{
+ "cobertura": [
+  1985,
+  1986,
+  1987,
+  1988,
+  1989,
+  1990,
+  1991,
+  1992,
+  1993,
+  1994,
+  1995,
+  1996,
+  1997,
+  1998,
+  1999,
+  2000,
+  2001,
+  2002,
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "fogo_ano": [
+  1986,
+  1987,
+  1991,
+  1992,
+  1993,
+  1994,
+  1996,
+  1997,
+  2000,
+  2001,
+  2002,
+  2003,
+  2004,
+  2005,
+  2007,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2015,
+  2016,
+  2023,
+  2024,
+  2025
+ ],
+ "fogo_frequencia": true,
+ "fogo_ultimo_ano": true,
+ "grade": {
+  "origem": [
+   -480.0,
+   -480.0
+  ],
+  "passo_m": 6.0,
+  "tamanho": [
+   147,
+   127
+  ]
+ },
+ "legenda": {
+  "3": {
+   "nome": "Formação Florestal",
+   "grupo": "mata"
+  },
+  "4": {
+   "nome": "Formação Savânica",
+   "grupo": "savana"
+  },
+  "5": {
+   "nome": "Mangue",
+   "grupo": "mata"
+  },
+  "6": {
+   "nome": "Floresta Alagável",
+   "grupo": "mata"
+  },
+  "7": {
+   "nome": "Savana Alagada (beta)",
+   "grupo": "savana"
+  },
+  "77": {
+   "nome": "Formação Herbáceo Arbustiva (beta)",
+   "grupo": "campo"
+  },
+  "84": {
+   "nome": "Marisma (beta)",
+   "grupo": "campo"
+  },
+  "91": {
+   "nome": "Parque eólico (beta)",
+   "grupo": "uso"
+  },
+  "49": {
+   "nome": "Restinga Arbórea",
+   "grupo": "mata"
+  },
+  "11": {
+   "nome": "Campo Alagado e Área Pantanosa",
+   "grupo": "campo"
+  },
+  "12": {
+   "nome": "Formação Campestre",
+   "grupo": "campo"
+  },
+  "32": {
+   "nome": "Apicum",
+   "grupo": "outro"
+  },
+  "29": {
+   "nome": "Afloramento Rochoso",
+   "grupo": "rocha"
+  },
+  "50": {
+   "nome": "Restinga Herbácea ou Arbustiva",
+   "grupo": "campo"
+  },
+  "13": {
+   "nome": "Outras Formações não Florestais",
+   "grupo": "campo"
+  },
+  "15": {
+   "nome": "Pastagem",
+   "grupo": "uso"
+  },
+  "9": {
+   "nome": "Silvicultura",
+   "grupo": "uso"
+  },
+  "39": {
+   "nome": "Soja",
+   "grupo": "uso"
+  },
+  "20": {
+   "nome": "Cana",
+   "grupo": "uso"
+  },
+  "40": {
+   "nome": "Arroz",
+   "grupo": "uso"
+  },
+  "62": {
+   "nome": "Algodão (beta)",
+   "grupo": "uso"
+  },
+  "41": {
+   "nome": "Outras Lavouras Temporárias",
+   "grupo": "uso"
+  },
+  "46": {
+   "nome": "Café",
+   "grupo": "uso"
+  },
+  "47": {
+   "nome": "Citrus",
+   "grupo": "uso"
+  },
+  "35": {
+   "nome": "Dendê",
+   "grupo": "uso"
+  },
+  "48": {
+   "nome": "Outras Lavouras Perenes",
+   "grupo": "uso"
+  },
+  "21": {
+   "nome": "Mosaico de Usos",
+   "grupo": "uso"
+  },
+  "23": {
+   "nome": "Praia, Duna e Areal",
+   "grupo": "outro"
+  },
+  "24": {
+   "nome": "Área Urbanizada",
+   "grupo": "urbano"
+  },
+  "30": {
+   "nome": "Mineração",
+   "grupo": "uso"
+  },
+  "75": {
+   "nome": "Usina Fotovoltaica",
+   "grupo": "uso"
+  },
+  "25": {
+   "nome": "Outras Áreas não Vegetadas",
+   "grupo": "outro"
+  },
+  "33": {
+   "nome": "Rio, Lago e Oceano",
+   "grupo": "agua"
+  },
+  "31": {
+   "nome": "Aquicultura",
+   "grupo": "agua"
+  },
+  "27": {
+   "nome": "Não Observado",
+   "grupo": "outro"
+  },
+  "0": {
+   "nome": "Sem dado",
+   "grupo": "outro"
+  }
+ },
+ "credito": "Projeto MapBiomas – Coleção 11 de Cobertura e Uso da Terra e Coleção 5.1 do MapBiomas Fogo, https://brasil.mapbiomas.org (CC BY 4.0)",
+ "fogo_anos_consultados": [
+  1985,
+  2025
+ ],
+ "fogo_anos_sem_cicatriz": [
+  1985,
+  1988,
+  1989,
+  1990,
+  1995,
+  1998,
+  1999,
+  2006,
+  2008,
+  2014,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022
+ ],
+ "fogo_nota": "Anos sem cicatriz: a plataforma informou que não há cicatriz de fogo mapeada no distrito de Itaitu nesse ano.",
+ "problemas": []
+}

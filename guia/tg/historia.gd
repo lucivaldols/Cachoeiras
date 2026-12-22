@@ -16,7 +16,7 @@ func _ready():
 	Jogo.sem_salvar = true; P = load("res://scenes/main.tscn").instantiate(); add_child(P)
 	while not P.inicio: await get_tree().process_frame
 	P.comecar("Guia", false); J = P.jogador; await espera(0.8)
-	vale(Jogo.missoes.size() == 34, "34 missoes (%d)" % Jogo.missoes.size())
+	vale(Jogo.missoes.size() == 39, "39 missoes (%d)" % Jogo.missoes.size())
 	for id in ["contadora", "dona_palha", "mestre_fitas", "raizeira", "guardiao"]:
 		vale(get_tree().get_nodes_in_group("pessoas").any(func(x): return x.id == id), "personagem " + id)
 	for m in Jogo.missoes:
