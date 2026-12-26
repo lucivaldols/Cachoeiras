@@ -24,16 +24,38 @@ func _ready() -> void:
 	Jogo.carregar()
 	Som.ligar(Jogo.d.som)
 	Som.aplicar(Jogo.d.volumes)
-	var espera := _aviso_de_carga()
+	var espera := TelaCarregando.new()
+	add_child(espera)
+	espera.alvo = 0.08
 	await get_tree().process_frame
+	await get_tree().process_frame
+	var cena_glb := await _carregar_vila(espera)   # guardada para o load() do Mundo achar pronta
+	espera.alvo = 0.8
 	await get_tree().process_frame
 	mundo = Mundo.new()
 	add_child(mundo)
+	espera.alvo = 0.9
 	_tela_inicial()
 	mundo.alvo = inicio.camera
 	mundo.atualizar_blocos(99)
-	espera.queue_free()
+	cena_glb = null
 	_contar_queda()
+	await espera.fechar()
+
+
+## Lê o GLB da vila (o arquivo mais pesado) em outra linha de execução, para a barra andar de verdade.
+func _carregar_vila(espera: TelaCarregando) -> Resource:
+	if not Jogo.mapa.get("mundo_glb", false):
+		return null
+	if ResourceLoader.load_threaded_request(Mundo.GLB) != OK:
+		return null
+	var pr := []
+	while ResourceLoader.load_threaded_get_status(Mundo.GLB, pr) == ResourceLoader.THREAD_LOAD_IN_PROGRESS:
+		espera.alvo = 0.08 + 0.7 * float(pr[0])
+		await get_tree().process_frame
+	if ResourceLoader.load_threaded_get_status(Mundo.GLB) != ResourceLoader.THREAD_LOAD_LOADED:
+		return null                                # se falhar, o Mundo carrega do jeito antigo
+	return ResourceLoader.load_threaded_get(Mundo.GLB)
 
 
 ## O mundo é desenhado com no máximo 600 linhas; textos e botões continuam nítidos.
@@ -41,20 +63,6 @@ func _aliviar() -> void:
 	Engine.max_fps = 30
 	get_viewport().msaa_3d = Viewport.MSAA_DISABLED
 	get_viewport().scaling_3d_scale = clampf(600.0 / maxf(1.0, DisplayServer.window_get_size().y), 0.4, 1.0)
-
-
-func _aviso_de_carga() -> CanvasLayer:
-	var c := CanvasLayer.new()
-	var f := ColorRect.new()
-	f.color = Color("14312f")
-	f.set_anchors_preset(Control.PRESET_FULL_RECT)
-	c.add_child(f)
-	var l := Tema.texto("Preparando a vila de Itaitu...", 30, Tema.CREME, true)
-	l.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
-	l.grow_horizontal = Control.GROW_DIRECTION_BOTH
-	f.add_child(l)
-	add_child(c)
-	return c
 
 
 func _contar_queda() -> void:
@@ -195,7 +203,10 @@ func _carros() -> void:
 	var c: Dictionary = JSON.parse_string(f.get_as_text())
 	var meu := str(Jogo.d.get("carro", ""))
 	if meu and ResourceLoader.exists("res://assets/carros/%s.glb" % meu):   # o carro da garagem, perto da praça
-		c.parados = c.get("parados", []) + [{"modelo": meu, "x": 142.6, "z": 54.0, "g": 0.0, "meu": true}]
+		var g0: Array = Jogo.mapa.get("garagem", [[142.6, 54.0], [144.2, 50.0]])[0]
+		c.parados = c.get("parados", []) + [{"modelo": meu, "x": g0[0], "z": g0[1], "g": 0.0, "meu": true}]
+	var g1: Array = Jogo.mapa.get("garagem", [[142.6, 54.0], [144.2, 50.0]])[1]   # mapa do Blender: vaga ao lado da rua perto do início
+	c.parados = c.get("parados", []) + [{"modelo": "Moto", "x": g1[0], "z": g1[1], "g": 0.0}]   # moto de trilha, perto de onde o jogo começa
 	for p: Dictionary in c.get("parados", []):
 		var k := _carro(str(p.modelo), PackedVector2Array())
 		k.position = Vector3(p.x, mundo.altura(p.x, p.z), p.z)

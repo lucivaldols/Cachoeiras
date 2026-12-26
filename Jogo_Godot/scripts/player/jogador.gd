@@ -49,6 +49,7 @@ var _para := Vector3.ZERO
 var _passagem := 0.0
 var _empurra := 0.0
 var carro: Carro           ## carro que está dirigindo
+const QUADRIL := 0.733     ## altura do quadril do boneco em pé (osso "quadril")
 
 @onready var visual: Node3D = $Visual
 @onready var pivo: Node3D = $Pivo
@@ -93,8 +94,9 @@ func ir_para(p: Vector3, giro := 0.0) -> void:
 func _olhar(d: Vector2) -> void:
 	if not Jogo.jogando or Jogo.painel_aberto:
 		return
-	_giro = wrapf(_giro - d.x * sensibilidade, -PI, PI)
-	_cima = clampf(_cima - d.y * sensibilidade, -1.35, 1.35 if primeira_pessoa else 0.45)
+	var s := sensibilidade * float(Jogo.cfg("sens"))
+	_giro = wrapf(_giro - d.x * s, -PI, PI)
+	_cima = clampf(_cima - d.y * s, -1.35, 1.35 if primeira_pessoa else 0.45)
 
 
 func _unhandled_input(e: InputEvent) -> void:
@@ -144,8 +146,10 @@ func _process(dt: float) -> void:
 		if direcao.x == 0.0 and absf(carro.vel) > 1.0:   # câmera volta para trás do carro
 			_giro = lerp_angle(_giro, carro.rotation.y + PI, 1.0 - exp(-2.5 * dt))
 		pivo.global_position = Vector3(p.x, p.y + alto, p.z)
-	braco.spring_length = lerpf(braco.spring_length, 0.0 if primeira_pessoa else (7.5 if carro else 4.2), 1.0 - exp(-10.0 * dt))
-	visual.visible = carro == null and braco.get_hit_length() > 0.75
+	braco.spring_length = lerpf(braco.spring_length, 0.0 if primeira_pessoa else ((5.0 if carro.e_moto else 7.5) if carro else 4.2), 1.0 - exp(-10.0 * dt))
+	visual.visible = (carro == null or carro.e_moto) and braco.get_hit_length() > 0.75
+	if carro and carro.e_moto:   # o piloto vai sentado na moto, deitando com ela
+		visual.global_transform = carro.get_global_transform_interpolated() * Transform3D(Basis(), Carro.BANCO_MOTO - Vector3(0, QUADRIL, 0))
 
 
 func _physics_process(dt: float) -> void:
@@ -308,6 +312,8 @@ func _mover(dt: float) -> void:
 		rapidez = NADA * (1.5 if quer_correr else 1.0)
 	elif fundura > 0.4:
 		rapidez *= 0.6
+	if not carro and not quer_correr:   # joystick analógico: pouco empurrão = passo lento, todo = andar normal
+		rapidez *= clampf(direcao.length() * 1.25, 0.35, 1.0)
 	if boneco and boneco.atacando():
 		rapidez *= 0.4
 	var chao := Vector3(velocity.x, 0, velocity.z).lerp(rumo * rapidez, 1.0 - exp(-(12.0 if is_on_floor() or nadando else 4.0) * dt))
@@ -474,7 +480,9 @@ func entrar_no_carro(c: Carro) -> void:
 	braco.add_excluded_object(c.get_rid())
 	collision_layer = 0
 	collision_mask = 0
-	visual.visible = false
+	visual.visible = c.e_moto
+	if c.e_moto and boneco:
+		boneco.pilotar()
 	primeira_pessoa = false
 	_giro = c.rotation.y + PI
 	_cima = -0.25
@@ -489,6 +497,9 @@ func sair_do_carro(c: Carro) -> void:
 	collision_layer = 2
 	collision_mask = 5
 	visual.visible = true
+	visual.transform = Transform3D.IDENTITY
+	if boneco:
+		boneco.tocar("Parado")
 	var p := c.porta()
 	ir_para(Vector3(p.x, mundo.altura(p.x, p.z) + 0.2, p.z), c.rotation.y)
 	alvo = null

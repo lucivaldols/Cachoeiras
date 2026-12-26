@@ -1,0 +1,8318 @@
+{
+ "bloco_na_rua": [
+  {
+   "celulas": 3,
+   "nome": "MundoBlender/Quina de tijolo do beco (tijolo novo)",
+   "via": "Cimento do beco",
+   "x": -188.814071655273,
+   "z": -342.799987792969
+  },
+  {
+   "celulas": 3,
+   "nome": "MundoBlender/Tronco_147",
+   "via": "Rua de paralelepipedo",
+   "x": -185.851165771484,
+   "z": -111.896064758301
+  },
+  {
+   "celulas": 6,
+   "nome": "MundoBlender/Varanda_005",
+   "via": "Rua de paralelepipedo",
+   "x": 252.790176391602,
+   "z": 182.00520324707
+  },
+  {
+   "celulas": 3,
+   "nome": "chão do terreno por cima da rua (rua enterrada) #7,3",
+   "via": "Rua de paralelepipedo",
+   "x": 84.2480850219727,
+   "z": 39.2477264404297
+  },
+  {
+   "celulas": 3,
+   "nome": "MundoBlender/Casa azul da descida",
+   "via": "Rua de paralelepipedo",
+   "x": 76.6393814086914,
+   "z": 43.1543426513672
+  },
+  {
+   "celulas": 3,
+   "nome": "MundoBlender/Acabamento creme",
+   "via": "Rua de paralelepipedo",
+   "x": 67.7799606323242,
+   "z": 36.2808036804199
+  },
+  {
+   "celulas": 11,
+   "nome": "MundoBlender/Varanda de madeira_002",
+   "via": "Rua de paralelepipedo",
+   "x": 99.4121322631836,
+   "z": 41.1621322631836
+  },
+  {
+   "celulas": 3,
+   "nome": "chão do terreno por cima da rua (rua enterrada) #6,3",
+   "via": "Rua de paralelepipedo",
+   "x": 83.6125793457031,
+   "z": 39.0082130432129
+  },
+  {
+   "celulas": 5,
+   "nome": "chão do terreno por cima da rua (rua enterrada) #-9,-224",
+   "via": "Asfalto da estrada",
+   "x": -107.620971679688,
+   "z": -2676.9990234375
+  },
+  {
+   "celulas": 28,
+   "nome": "chão do terreno por cima da rua (rua enterrada) #-9,-223",
+   "via": "Asfalto da estrada",
+   "x": -106.88444519043,
+   "z": -2675.4033203125
+  },
+  {
+   "celulas": 15,
+   "nome": "chão do terreno por cima da rua (rua enterrada) #-10,-222",
+   "via": "Terra batida da trilha",
+   "x": -114.940841674805,
+   "z": -2655.68383789063
+  }
+ ],
+ "calcada_na_rua": [
+  {
+   "calcada": "Calcada clara",
+   "celulas": 5,
+   "x": -158.685699462891,
+   "z": -320.083129882813
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 177.154022216797,
+   "z": 23.8211250305176
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 94.14111328125,
+   "z": -47.6750526428223
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 92.3119354248047,
+   "z": -49.0895462036133
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 4,
+   "x": -69.5300903320313,
+   "z": -94.7070617675781
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -116.388809204102,
+   "z": -232.068481445313
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 5,
+   "x": -72.719482421875,
+   "z": -87.2195205688477
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -80.9613189697266,
+   "z": -98.3654251098633
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 8,
+   "x": -127.988403320313,
+   "z": -157.907348632813
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -131.942825317383,
+   "z": -164.662963867188
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 12,
+   "x": -216.928436279297,
+   "z": 6.70818328857422
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -337.950164794922,
+   "z": -179.678115844727
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 4,
+   "x": -339.011688232422,
+   "z": -181.2080078125
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 4,
+   "x": -345.588806152344,
+   "z": -182.893463134766
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -348.431945800781,
+   "z": -183.874267578125
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 6,
+   "x": -196.036682128906,
+   "z": -119.131103515625
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -198.107604980469,
+   "z": -119.930168151855
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 5,
+   "x": -340.977905273438,
+   "z": -173.176635742188
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -347.853271484375,
+   "z": -176.323303222656
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -349.456268310547,
+   "z": -176.293731689453
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 4,
+   "x": -54.3886985778809,
+   "z": 0.312116622924805
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 124.677619934082,
+   "z": 41.867919921875
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -134.183624267578,
+   "z": -153.080749511719
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -149.080169677734,
+   "z": -139.096221923828
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -150.18391418457,
+   "z": -138.060134887695
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 4,
+   "x": -169.083389282227,
+   "z": -119.494476318359
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -165.080459594727,
+   "z": -124.075317382813
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -136.36083984375,
+   "z": -273.865509033203
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -155.060974121094,
+   "z": -318.921569824219
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -162.580459594727,
+   "z": -320.172027587891
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -201.083267211914,
+   "z": -323.234924316406
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -205.435531616211,
+   "z": -334.490844726563
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -205.19123840332,
+   "z": -336.076019287109
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -189.750183105469,
+   "z": -311.901062011719
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 5,
+   "x": -189.750183105469,
+   "z": -312.659729003906
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 5,
+   "x": -16.1052780151367,
+   "z": -108.807418823242
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -18.3664283752441,
+   "z": -111.821968078613
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -112.634460449219,
+   "z": -244.489593505859
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -113.693580627441,
+   "z": -246.592056274414
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -114.048896789551,
+   "z": -246.316513061523
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -121.448997497559,
+   "z": -255.831344604492
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -123.762992858887,
+   "z": -258.804565429688
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 8,
+   "x": -4.14179992675781,
+   "z": -88.8822021484375
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -4.04194641113281,
+   "z": -90.6981048583984
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 12,
+   "x": 31.0439472198486,
+   "z": -71.4345703125
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 3,
+   "x": 32.1277275085449,
+   "z": -65.3002624511719
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 4,
+   "x": 37.5509452819824,
+   "z": -49.0127334594727
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": 38.058406829834,
+   "z": -47.5812759399414
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 5,
+   "x": 30.0690231323242,
+   "z": -74.0731430053711
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 6,
+   "x": 29.5261039733887,
+   "z": -72.0157623291016
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 11,
+   "x": 61.9238891601563,
+   "z": 23.6831665039063
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 7,
+   "x": 62.3976669311523,
+   "z": 24.128324508667
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 12,
+   "x": 59.0549774169922,
+   "z": 13.256251335144
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 5,
+   "x": 48.2919769287109,
+   "z": -21.0446033477783
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 9,
+   "x": 53.0426559448242,
+   "z": -3.51206970214844
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 9,
+   "x": 52.1306915283203,
+   "z": -6.51134204864502
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 9,
+   "x": 46.3759727478027,
+   "z": -24.574577331543
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 5,
+   "x": 47.0008811950684,
+   "z": -23.9215087890625
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 9,
+   "x": 54.1103782653809,
+   "z": 3.21275806427002
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 10,
+   "x": 49.3057670593262,
+   "z": -13.1221389770508
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 8,
+   "x": 56.1004867553711,
+   "z": 7.48024463653564
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 8,
+   "x": 44.2626190185547,
+   "z": -32.8029098510742
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": 59.369701385498,
+   "z": 18.0065650939941
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 8,
+   "x": 43.0143165588379,
+   "z": -37.2733764648438
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 3,
+   "x": 54.3491096496582,
+   "z": -0.502845764160156
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": 60.0965576171875,
+   "z": 17.596866607666
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": 53.0011215209961,
+   "z": 0.208383560180664
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 15,
+   "x": 9.71841239929199,
+   "z": -75.016242980957
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 11,
+   "x": 1.22770714759827,
+   "z": -79.6746597290039
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 14,
+   "x": 2.49723482131958,
+   "z": -77.5315780639648
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 16,
+   "x": 17.0026206970215,
+   "z": -76.0517501831055
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 8,
+   "x": 18.3459434509277,
+   "z": -77.3980865478516
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 6,
+   "x": -0.380199790000916,
+   "z": -80.7204284667969
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": 213.930236816406,
+   "z": 67.0331039428711
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": 202.20654296875,
+   "z": 60.3807487487793
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 7,
+   "x": 201.466110229492,
+   "z": 59.068660736084
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 194.038101196289,
+   "z": 45.9669761657715
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 183.065185546875,
+   "z": 29.7287445068359
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 187.722244262695,
+   "z": 25.0649394989014
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 169.33349609375,
+   "z": 10.0714302062988
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 164.977798461914,
+   "z": 7.09099197387695
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 95.7828140258789,
+   "z": -55.8832855224609
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 0.749429702758789,
+   "z": -87.0013427734375
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 52.4986877441406,
+   "z": 50.9983901977539
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 111.064384460449,
+   "z": 44.685733795166
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 39.5305862426758,
+   "z": 54.8742828369141
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 5.56130027770996,
+   "z": 52.748420715332
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 6.24849271774292,
+   "z": 52.9985466003418
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 36.8316078186035,
+   "z": -67.021728515625
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 14,
+   "x": -11.3349742889404,
+   "z": -17.5007781982422
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -11.9695253372192,
+   "z": 22.2791709899902
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 4,
+   "x": -11.3349742889404,
+   "z": -35.8764381408691
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 5,
+   "x": -212.978286743164,
+   "z": 16.5738754272461
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -214.594116210938,
+   "z": 18.0371589660645
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -219.192367553711,
+   "z": 12.0369987487793
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 197.261047363281,
+   "z": 58.8785934448242
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": 207.103485107422,
+   "z": 72.0230712890625
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 210.118072509766,
+   "z": 74.2685470581055
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 43.4999961853027,
+   "z": -42.1875648498535
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 10,
+   "x": -189.484085083008,
+   "z": -114.820762634277
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 4,
+   "x": -79.6420288085938,
+   "z": -95.2783355712891
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -91.4144287109375,
+   "z": -97.7320556640625
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -167.795303344727,
+   "z": -117.55233001709
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -177.235015869141,
+   "z": -113.678024291992
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -178.385803222656,
+   "z": -114.059005737305
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -180.815719604492,
+   "z": -113.671577453613
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 5,
+   "x": -176.721801757813,
+   "z": -120.238510131836
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 10,
+   "x": -180.559127807617,
+   "z": -114.636917114258
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 5,
+   "x": -580.868469238281,
+   "z": -296.501342773438
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -582.1708984375,
+   "z": -295.447235107422
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 5,
+   "x": -138.853698730469,
+   "z": -266.856018066406
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -205.800155639648,
+   "z": -343.107330322266
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -30.2745246887207,
+   "z": -111.129707336426
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -39.9194030761719,
+   "z": -112.419990539551
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -54.4544296264648,
+   "z": -96.0446319580078
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -55.7274398803711,
+   "z": -95.2505340576172
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -133.707794189453,
+   "z": -161.756759643555
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -141.978454589844,
+   "z": -153.992584228516
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -166.789794921875,
+   "z": -130.700698852539
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -168.786102294922,
+   "z": -129.512191772461
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 10,
+   "x": -6.06011867523193,
+   "z": -20.6767921447754
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 6,
+   "x": -7.52503395080566,
+   "z": -44.7518615722656
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 12,
+   "x": -6.71992206573486,
+   "z": -7.3828125
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 12,
+   "x": -7.452073097229,
+   "z": -61.305549621582
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 9,
+   "x": -7.50007152557373,
+   "z": -48.5019226074219
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": -8.76160621643066,
+   "z": -67.9299468994141
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 12,
+   "x": -6.05950546264648,
+   "z": -0.737159729003906
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 12,
+   "x": -7.43245315551758,
+   "z": -55.6219863891602
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 6,
+   "x": -7.55008459091187,
+   "z": -41.0031280517578
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -5.81184959411621,
+   "z": 1.75446510314941
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 9,
+   "x": -6.05946207046509,
+   "z": 0.92425537109375
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -10.9259366989136,
+   "z": -84.0786590576172
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 4,
+   "x": -13.6346702575684,
+   "z": -91.5622940063477
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 6,
+   "x": -26.8604888916016,
+   "z": -111.195915222168
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 4,
+   "x": -31.2910003662109,
+   "z": -118.215591430664
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -112.79216003418,
+   "z": -232.238677978516
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -118.356712341309,
+   "z": -239.300842285156
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -118.422409057617,
+   "z": -240.125045776367
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -113.73291015625,
+   "z": -234.343658447266
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -52.7814636230469,
+   "z": 6.97958517074585
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -57.2467651367188,
+   "z": 7.52708387374878
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 6,
+   "x": -45.825611114502,
+   "z": 2.43437385559082
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": -48.5,
+   "z": 2.5
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 4,
+   "x": -13.7251243591309,
+   "z": 2.5
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": -121.100006103516,
+   "z": -310.827484130859
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 5.01045608520508,
+   "z": 26.2677021026611
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 2,
+   "x": 6.08230972290039,
+   "z": 25.3449649810791
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 5.62006711959839,
+   "z": 35.0037727355957
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 4,
+   "x": 49.0868186950684,
+   "z": 38.0222663879395
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 3,
+   "x": 48.496410369873,
+   "z": 35.0812683105469
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 47.1991996765137,
+   "z": 35.3710136413574
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 4,
+   "x": 55.4396629333496,
+   "z": 27.2358551025391
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 2,
+   "x": 8.70812797546387,
+   "z": 14.0144424438477
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 2,
+   "x": 2.59295511245728,
+   "z": -63.0512275695801
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 3,
+   "x": 52.2172050476074,
+   "z": 27.5363903045654
+  }
+ ],
+ "calcada_solta": [
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 134.172164916992,
+   "z": -11.1717185974121
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 100.097930908203,
+   "z": -51.618236541748
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 138.090438842773,
+   "z": 0.302371978759766
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 136.116943359375,
+   "z": -0.794393539428711
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 92.8912048339844,
+   "z": -47.6133499145508
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 91.9279556274414,
+   "z": -48.7695083618164
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -51.9687652587891,
+   "z": -43.8769073486328
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -52.9852600097656,
+   "z": -51.6661682128906
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -53.8594665527344,
+   "z": -56.0945129394531
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -56.9632110595703,
+   "z": -70.9625244140625
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -57.9784927368164,
+   "z": -75.3644409179688
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -125.901397705078,
+   "z": -202.973571777344
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -123.911819458008,
+   "z": -211.612152099609
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -120.840637207031,
+   "z": -219.63606262207
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -49.9327659606934,
+   "z": -26.6856689453125
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -54.8801803588867,
+   "z": -61.264778137207
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -60.0665626525879,
+   "z": -39.1267395019531
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -63.0255889892578,
+   "z": -58.1232833862305
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -65.0049057006836,
+   "z": -67.5642700195313
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -67.0354995727539,
+   "z": -76.3650817871094
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -132.399505615234,
+   "z": -213.055618286133
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -129.138229370117,
+   "z": -222.021530151367
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -122.76049041748,
+   "z": -236.095428466797
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -216.092071533203,
+   "z": -4.61783218383789
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -215.06462097168,
+   "z": -10.5776634216309
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -214.037200927734,
+   "z": -16.5374908447266
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -212.111068725586,
+   "z": -27.7121658325195
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -211.083450317383,
+   "z": -33.6719970703125
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -208.001312255859,
+   "z": -51.5514755249023
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -207.230850219727,
+   "z": -56.0213508605957
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -206.075164794922,
+   "z": -62.7261581420898
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -204.020294189453,
+   "z": -74.6458129882813
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -203.121429443359,
+   "z": -79.8606567382813
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -202.093826293945,
+   "z": -85.8204879760742
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -197.213958740234,
+   "z": -114.127799987793
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -193.999588012695,
+   "z": -126.383033752441
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -201.715667724609,
+   "z": -129.365829467773
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -206.625930786133,
+   "z": -131.263366699219
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -222.753845214844,
+   "z": -137.498107910156
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -224.85823059082,
+   "z": -138.312042236328
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -237.481704711914,
+   "z": -143.191299438477
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -245.896392822266,
+   "z": -146.444854736328
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -248.702239990234,
+   "z": -147.529022216797
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -263.430084228516,
+   "z": -153.2216796875
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -268.34033203125,
+   "z": -155.119232177734
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -294.990203857422,
+   "z": -165.421447753906
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -302.703430175781,
+   "z": -168.403167724609
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -324.795928955078,
+   "z": -176.306121826172
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -336.880035400391,
+   "z": -180.472137451172
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -350.38427734375,
+   "z": -185.12907409668
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -353.938934326172,
+   "z": -186.354797363281
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -361.756866455078,
+   "z": -189.051208496094
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -367.443176269531,
+   "z": -191.011749267578
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -381.129608154297,
+   "z": -195.148681640625
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -211.533294677734,
+   "z": -133.160919189453
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -229.768478393555,
+   "z": -140.209060668945
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -289.378509521484,
+   "z": -163.252044677734
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -309.805572509766,
+   "z": -171.125946044922
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -312.711853027344,
+   "z": -172.139068603516
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -318.398132324219,
+   "z": -174.099578857422
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -373.841003417969,
+   "z": -193.218292236328
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -203.413604736328,
+   "z": -120.802139282227
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -221.647994995117,
+   "z": -127.84992980957
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -239.880950927734,
+   "z": -134.898803710938
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -242.687225341797,
+   "z": -135.983123779297
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -247.594985961914,
+   "z": -137.880279541016
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -252.505615234375,
+   "z": -139.778503417969
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -278.454040527344,
+   "z": -149.808303833008
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -286.168090820313,
+   "z": -152.790863037109
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -288.972961425781,
+   "z": -153.87516784668
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -304.402496337891,
+   "z": -159.839721679688
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -309.310241699219,
+   "z": -161.737411499023
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -312.100769042969,
+   "z": -162.814743041992
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -321.202941894531,
+   "z": -165.969329833984
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -324.045043945313,
+   "z": -166.949890136719
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -329.732055664063,
+   "z": -168.911010742188
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -332.574157714844,
+   "z": -169.891571044922
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -349.635314941406,
+   "z": -175.773864746094
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -358.875,
+   "z": -178.959625244141
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -361.717102050781,
+   "z": -179.940185546875
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -364.562042236328,
+   "z": -180.920761108398
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -367.404144287109,
+   "z": -181.901321411133
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -373.091186523438,
+   "z": -183.862442016602
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -378.067749023438,
+   "z": -185.578430175781
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -381.620330810547,
+   "z": -186.80305480957
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -384.104309082031,
+   "z": -188.823318481445
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -56.0873985290527,
+   "z": -5.52862644195557
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -57.0575866699219,
+   "z": -13.7212562561035
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 121.537223815918,
+   "z": 33.9797782897949
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 141.458389282227,
+   "z": 36.9065971374512
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 171.823516845703,
+   "z": 45.7494125366211
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 176.274429321289,
+   "z": 47.6388130187988
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": 181.115112304688,
+   "z": 49.7904624938965
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 148.628326416016,
+   "z": 47.1106147766113
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 169.491027832031,
+   "z": 54.0306396484375
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 176.240173339844,
+   "z": 57.0343551635742
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 181.080780029297,
+   "z": 59.1859397888184
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 143.482696533203,
+   "z": 46.0814819335938
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 187.673461914063,
+   "z": 62.1876220703125
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -157.852111816406,
+   "z": -320.501983642578
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -164.788208007813,
+   "z": -321.525634765625
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -202.697952270508,
+   "z": -327.010986328125
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -137.775161743164,
+   "z": -279.514404296875
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -203.913528442383,
+   "z": -332.491088867188
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -178.586685180664,
+   "z": -265.943420410156
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -190.299987792969,
+   "z": -313.418395996094
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -122.945655822754,
+   "z": -258.486328125
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": 32.1277275085449,
+   "z": -65.3002624511719
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": 35.0136451721191,
+   "z": -56.1700134277344
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": 31.0242347717285,
+   "z": -67.5866851806641
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": 36.0794792175293,
+   "z": -54.099178314209
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": 52.0580978393555,
+   "z": -3.53579521179199
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": 45.1105842590332,
+   "z": -26.4697532653809
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": 54.1103782653809,
+   "z": 3.21275806427002
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": 44.1056671142578,
+   "z": -30.0021953582764
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": 46.094295501709,
+   "z": -23.7235469818115
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": 55.0226287841797,
+   "z": 6.21202945709229
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": 42.1038589477539,
+   "z": -36.7719230651855
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": 48.1142616271973,
+   "z": -16.2663097381592
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": 50.0366821289063,
+   "z": -9.53867530822754
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": 53.0011215209961,
+   "z": 0.208383560180664
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 3,
+   "x": 17.1955986022949,
+   "z": -78.0101928710938
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -66.9555206298828,
+   "z": 1.56393778324127
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -107.995819091797,
+   "z": 6.09091377258301
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -122.931518554688,
+   "z": 8.03315353393555
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -91.5428619384766,
+   "z": 4.57802200317383
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -114.748077392578,
+   "z": 6.93594264984131
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -129.627838134766,
+   "z": 8.9309778213501
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -137.066864013672,
+   "z": 9.92849540710449
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 214.251998901367,
+   "z": 67.1224975585938
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 212.162048339844,
+   "z": 62.5480804443359
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 207.340148925781,
+   "z": 54.0176200866699
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": 206.226776123047,
+   "z": 52.0475769042969
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 203.258666992188,
+   "z": 46.7963676452637
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 188.196365356445,
+   "z": 24.5962924957275
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 156.220672607422,
+   "z": 0.536317825317383
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 154.243469238281,
+   "z": -0.561237335205078
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 97.021728515625,
+   "z": -55.5295639038086
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 95.0405578613281,
+   "z": -57.6263465881348
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 59.0703468322754,
+   "z": 49.441650390625
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": 0.291047394275665,
+   "z": -88.2021331787109
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -0.623435378074646,
+   "z": -88.1505355834961
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -13.0311012268066,
+   "z": 23.6743240356445
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 31.0938510894775,
+   "z": 57.2362899780273
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": 52.1216430664063,
+   "z": 51.8677177429199
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 11.4028167724609,
+   "z": -84.1920013427734
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 9.34465980529785,
+   "z": 55.1884689331055
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 38.1257934570313,
+   "z": 56.1113700866699
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 25.6257667541504,
+   "z": 58.1106414794922
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 14.8444814682007,
+   "z": 57.1894989013672
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 42.0311584472656,
+   "z": 55.4849624633789
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 58.8270950317383,
+   "z": -0.426490783691406
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -12.0008821487427,
+   "z": -52.502067565918
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 101.632202148438,
+   "z": 46.0264511108398
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 73.1942901611328,
+   "z": 48.0598373413086
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -12.0008821487427,
+   "z": -18.3753509521484
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 127.154113769531,
+   "z": 44.2047157287598
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -12.0008821487427,
+   "z": -57.7521324157715
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -12.0008821487427,
+   "z": -10.5015716552734
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 87.0498886108398,
+   "z": 47.0689353942871
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -57.3584480285645,
+   "z": 1.43372404575348
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -44.8762054443359,
+   "z": 8.11724281311035
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -26.6607551574707,
+   "z": 7.00818586349487
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": 198.102783203125,
+   "z": 68.0842895507813
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": 208.575103759766,
+   "z": 74.0032958984375
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -47.9449157714844,
+   "z": -9.04304504394531
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": 45.3434371948242,
+   "z": -42.0030517578125
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -333.666687011719,
+   "z": -202.02961730957
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -342.293029785156,
+   "z": -202.098541259766
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -335.948883056641,
+   "z": -193.707458496094
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -344.248748779297,
+   "z": -193.215515136719
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -336.921844482422,
+   "z": -189.285797119141
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -345.059722900391,
+   "z": -189.530014038086
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -340.975952148438,
+   "z": -170.858306884766
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -349.11328125,
+   "z": -171.103118896484
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -341.948913574219,
+   "z": -166.435485839844
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -350.086242675781,
+   "z": -166.680297851563
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -342.759613037109,
+   "z": -162.75
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -343.894836425781,
+   "z": -157.590408325195
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -352.032165527344,
+   "z": -157.835220336914
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -348.8271484375,
+   "z": -153.787475585938
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -189.484085083008,
+   "z": -114.820762634277
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -80.4156951904297,
+   "z": -87.8800354003906
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -85.5671081542969,
+   "z": -88.9535369873047
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -89.74267578125,
+   "z": -98.4036102294922
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -92.7052001953125,
+   "z": -99.020263671875
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -95.0651397705078,
+   "z": -90.9165191650391
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -100.185455322266,
+   "z": -91.8205261230469
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -98.7391662597656,
+   "z": -100.09538269043
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -106.110534667969,
+   "z": -92.8569030761719
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -103.921661376953,
+   "z": -101.000999450684
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -112.03564453125,
+   "z": -93.8932647705078
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -109.846771240234,
+   "z": -102.038986206055
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -117.960723876953,
+   "z": -94.9296569824219
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -115.767974853516,
+   "z": -103.07536315918
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -123.878051757813,
+   "z": -95.9660186767578
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -121.693069458008,
+   "z": -104.111740112305
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -126.879455566406,
+   "z": -105.018966674805
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -129.064453125,
+   "z": -96.8732528686523
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -134.336395263672,
+   "z": -97.796630859375
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -132.703491210938,
+   "z": -106.03596496582
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -140.572509765625,
+   "z": -99.7660675048828
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -139.343963623047,
+   "z": -108.20881652832
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -144.141571044922,
+   "z": -100.952568054199
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -145.762786865234,
+   "z": -110.347747802734
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -149.845031738281,
+   "z": -102.854202270508
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -152.698745727539,
+   "z": -103.806640625
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -150.758697509766,
+   "z": -112.012069702148
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -156.263885498047,
+   "z": -104.993148803711
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -157.749084472656,
+   "z": -114.38508605957
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -164.179565429688,
+   "z": -107.800399780273
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -167.002166748047,
+   "z": -108.839996337891
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -169.820877075195,
+   "z": -109.879592895508
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -164.976593017578,
+   "z": -116.51432800293
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -175.466033935547,
+   "z": -111.95881652832
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -180.835144042969,
+   "z": -122.369369506836
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -583.023620605469,
+   "z": -291.886077880859
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -164.635696411133,
+   "z": -312.956573486328
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -176.877288818359,
+   "z": -313.800018310547
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -208.603790283203,
+   "z": -320.943481445313
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -210.106597900391,
+   "z": -322.823669433594
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -211.255187988281,
+   "z": -325.86669921875
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -213.068618774414,
+   "z": -334.942413330078
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -204.800735473633,
+   "z": -344.611511230469
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -209.977676391602,
+   "z": -353.054138183594
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 3,
+   "x": -39.9261131286621,
+   "z": -103.929466247559
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -49.9934005737305,
+   "z": -107.313888549805
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -62.719856262207,
+   "z": -99.3744506835938
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -136.597869873047,
+   "z": -160.415222167969
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -152.2451171875,
+   "z": -145.040542602539
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 4,
+   "x": -168.025650024414,
+   "z": -130.912063598633
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -176.067901611328,
+   "z": -122.905067443848
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -6.18572092056274,
+   "z": -49.287281036377
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 3,
+   "x": -6.30338096618652,
+   "z": -34.6670951843262
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -7.25981664657593,
+   "z": -65.4413146972656
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -8.99316787719727,
+   "z": -80.3408966064453
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -5.68007278442383,
+   "z": -31.499080657959
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -8.67279148101807,
+   "z": -75.3752517700195
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -5.72971343994141,
+   "z": -13.2002620697021
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -7.69061994552612,
+   "z": -70.4066162109375
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -5.99655914306641,
+   "z": -47.7037162780762
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -8.09523391723633,
+   "z": 2.03707122802734
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -19.6324691772461,
+   "z": -100.682983398438
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 2,
+   "x": -32.0946426391602,
+   "z": -118.569961547852
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -69.782112121582,
+   "z": 10.0709972381592
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -77.9709320068359,
+   "z": 11.0747785568237
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -86.1585464477539,
+   "z": 12.0784587860107
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -102.536193847656,
+   "z": 14.0860223770142
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -110.72380065918,
+   "z": 15.0899047851563
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -118.112648010254,
+   "z": 16.0638885498047
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -125.545135498047,
+   "z": 17.0605754852295
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -147.561370849609,
+   "z": 20.0045566558838
+  },
+  {
+   "calcada": "Calcada clara",
+   "celulas": 1,
+   "x": -150.833999633789,
+   "z": 20.01171875
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 2,
+   "x": -12.8334436416626,
+   "z": 2.5
+  },
+  {
+   "calcada": "Calcada escura",
+   "celulas": 1,
+   "x": -122.100006103516,
+   "z": -311.827484130859
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 22.2942085266113,
+   "z": 26.602222442627
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 12.8931407928467,
+   "z": 25.0097274780273
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 2,
+   "x": 21.9293956756592,
+   "z": 42.1619110107422
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 42.587947845459,
+   "z": 41.2287406921387
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 2,
+   "x": 34.6540451049805,
+   "z": 31.2385654449463
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 3,
+   "x": 27.1452522277832,
+   "z": 28.318510055542
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 41.5536346435547,
+   "z": 33.4661407470703
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 6.83978748321533,
+   "z": 3.22359275817871
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 5.85659217834473,
+   "z": 3.22469329833984
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 21.3352355957031,
+   "z": 18.5022220611572
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 45.0464935302734,
+   "z": 27.4487762451172
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 45.0757904052734,
+   "z": 1.34735488891602
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 48.1284027099609,
+   "z": 7.96173095703125
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 37.1959228515625,
+   "z": -25.9783382415771
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 28.4356784820557,
+   "z": -52.4299736022949
+  },
+  {
+   "calcada": "Lajes da praca",
+   "celulas": 1,
+   "x": 1.8792417049408,
+   "z": -51.7141304016113
+  }
+ ],
+ "colisao": {
+  "MundoBlender/Alambrado da torre": {
+   "pontos": 6,
+   "via": "Rua de paralelepipedo",
+   "x": -8.7,
+   "z": -99.0
+  },
+  "MundoBlender/Arara de bambu": {
+   "pontos": 8,
+   "via": "Rua de paralelepipedo",
+   "x": -7.9,
+   "z": 36.2
+  },
+  "MundoBlender/Arrimo caiado": {
+   "pontos": 80,
+   "via": "Rua de paralelepipedo",
+   "x": 46.0,
+   "z": -8.1
+  },
+  "MundoBlender/Base caiada do poste_001": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": -10.3,
+   "z": 33.1
+  },
+  "MundoBlender/Base caiada do poste_006": {
+   "pontos": 4,
+   "via": "Rua de paralelepipedo",
+   "x": 67.4,
+   "z": 42.6
+  },
+  "MundoBlender/Base de pedra": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 67.0,
+   "z": 36.1
+  },
+  "MundoBlender/Base de pedra lateral": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": 68.0,
+   "z": 37.1
+  },
+  "MundoBlender/Calcada da casa azul": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": -10.9,
+   "z": 34.3
+  },
+  "MundoBlender/Calcada do Cantinho": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": -10.9,
+   "z": 34.3
+  },
+  "MundoBlender/Cantinho de Casa": {
+   "pontos": 32,
+   "via": "Rua de paralelepipedo",
+   "x": -10.7,
+   "z": 40.3
+  },
+  "MundoBlender/Casa 15 (verde-azulada)": {
+   "pontos": 5,
+   "via": "Rua de paralelepipedo",
+   "x": 61.7,
+   "z": 45.0
+  },
+  "MundoBlender/Casa amarela da grade": {
+   "pontos": 7,
+   "via": "Rua de paralelepipedo",
+   "x": 42.2,
+   "z": 51.2
+  },
+  "MundoBlender/Casa amarela da grade fundo_001": {
+   "pontos": 4,
+   "via": "Rua de paralelepipedo",
+   "x": 48.9,
+   "z": 50.3
+  },
+  "MundoBlender/Casa amarela da grade fundo_003": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 43.3,
+   "z": 51.1
+  },
+  "MundoBlender/Casa amarela pequena": {
+   "pontos": 9,
+   "via": "Rua de paralelepipedo",
+   "x": 67.2,
+   "z": 46.2
+  },
+  "MundoBlender/Casa amarelo-clara recuada": {
+   "pontos": 6,
+   "via": "Rua de paralelepipedo",
+   "x": 25.4,
+   "z": 55.5
+  },
+  "MundoBlender/Casa azul da descida": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 79.1,
+   "z": 43.3
+  },
+  "MundoBlender/Casa branca da garagem_001": {
+   "pontos": 8,
+   "via": "Rua de paralelepipedo",
+   "x": 103.1,
+   "z": 42.1
+  },
+  "MundoBlender/Casa branca do artesanato": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": -10.4,
+   "z": -19.7
+  },
+  "MundoBlender/Casa cinza sem reboco": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": -11.7,
+   "z": -109.8
+  },
+  "MundoBlender/Casa creme a venda": {
+   "pontos": 14,
+   "via": "Rua de paralelepipedo",
+   "x": -2.4,
+   "z": 44.0
+  },
+  "MundoBlender/Casa creme da descida (estimada)": {
+   "pontos": 6,
+   "via": "Rua de paralelepipedo",
+   "x": 78.9,
+   "z": 44.0
+  },
+  "MundoBlender/Casa creme da praca": {
+   "pontos": 5,
+   "via": "Rua de paralelepipedo",
+   "x": -10.4,
+   "z": -23.2
+  },
+  "MundoBlender/Casa da varanda de madeira": {
+   "pontos": 9,
+   "via": "Rua de paralelepipedo",
+   "x": 7.5,
+   "z": 45.4
+  },
+  "MundoBlender/Casa rosa da torre": {
+   "pontos": 9,
+   "via": "Rua de paralelepipedo",
+   "x": -13.9,
+   "z": -107.1
+  },
+  "MundoBlender/Casa vermelha": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": -10.4,
+   "z": -11.9
+  },
+  "MundoBlender/Desenho azul": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": -11.0,
+   "z": 35.1
+  },
+  "MundoBlender/Grade branca com pontas": {
+   "pontos": 40,
+   "via": "Rua de paralelepipedo",
+   "x": 44.5,
+   "z": 48.1
+  },
+  "MundoBlender/Grade branca e pilares de tijolo": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 91.9,
+   "z": 43.2
+  },
+  "MundoBlender/Grade branca_002": {
+   "pontos": 16,
+   "via": "Rua de paralelepipedo",
+   "x": 92.1,
+   "z": 43.1
+  },
+  "MundoBlender/Ixoras": {
+   "pontos": 16,
+   "via": "Rua de paralelepipedo",
+   "x": 45.3,
+   "z": 46.2
+  },
+  "MundoBlender/Loja azul do sul": {
+   "pontos": 8,
+   "via": "Rua de paralelepipedo",
+   "x": 11.5,
+   "z": 49.1
+  },
+  "MundoBlender/Medidor_003": {
+   "pontos": 8,
+   "via": "Rua de paralelepipedo",
+   "x": 61.5,
+   "z": 44.2
+  },
+  "MundoBlender/Mercadinho": {
+   "pontos": 51,
+   "via": "Rua de paralelepipedo",
+   "x": -1.9,
+   "z": 43.5
+  },
+  "MundoBlender/Mercadorias": {
+   "pontos": 24,
+   "via": "Rua de paralelepipedo",
+   "x": -7.0,
+   "z": 40.2
+  },
+  "MundoBlender/Mureta clara": {
+   "pontos": 16,
+   "via": "Rua de paralelepipedo",
+   "x": 28.1,
+   "z": 52.5
+  },
+  "MundoBlender/Mureta da casa amarela": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": 43.3,
+   "z": 48.7
+  },
+  "MundoBlender/Mureta de tijolinho claro rejunte": {
+   "pontos": 6,
+   "via": "Rua de paralelepipedo",
+   "x": 7.5,
+   "z": 45.4
+  },
+  "MundoBlender/Mureta do lote da torre": {
+   "pontos": 26,
+   "via": "Rua de paralelepipedo",
+   "x": -9.5,
+   "z": -100.4
+  },
+  "MundoBlender/Muro de pedra lilas": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": 52.7,
+   "z": 48.1
+  },
+  "MundoBlender/Muro e pilares": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 57.1,
+   "z": 45.6
+  },
+  "MundoBlender/Painel de tijolinho": {
+   "pontos": 5,
+   "via": "Rua de paralelepipedo",
+   "x": 65.6,
+   "z": 44.1
+  },
+  "MundoBlender/Palitos": {
+   "pontos": 8,
+   "via": "Rua de paralelepipedo",
+   "x": 3.4,
+   "z": 43.2
+  },
+  "MundoBlender/Palmeira-rafis": {
+   "pontos": 9,
+   "via": "Rua de paralelepipedo",
+   "x": -10.9,
+   "z": 8.8
+  },
+  "MundoBlender/Palmeira-rafis_001": {
+   "pontos": 4,
+   "via": "Rua de paralelepipedo",
+   "x": -10.2,
+   "z": 17.1
+  },
+  "MundoBlender/Pilares da varanda_001": {
+   "pontos": 4,
+   "via": "Rua de paralelepipedo",
+   "x": 109.1,
+   "z": 42.3
+  },
+  "MundoBlender/Pilares de tijolo": {
+   "pontos": 5,
+   "via": "Rua de paralelepipedo",
+   "x": 91.9,
+   "z": 43.2
+  },
+  "MundoBlender/Plataforma do mercadinho": {
+   "pontos": 33,
+   "via": "Rua de paralelepipedo",
+   "x": -6.3,
+   "z": 36.0
+  },
+  "MundoBlender/Platibanda branca": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": 43.5,
+   "z": 52.5
+  },
+  "MundoBlender/Portoes brancos": {
+   "pontos": 8,
+   "via": "Rua de paralelepipedo",
+   "x": 59.5,
+   "z": 45.3
+  },
+  "MundoBlender/Poste de concreto_066": {
+   "pontos": 4,
+   "via": "Rua de paralelepipedo",
+   "x": -10.3,
+   "z": 33.1
+  },
+  "MundoBlender/Poste de concreto_074": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 34.3,
+   "z": 49.3
+  },
+  "MundoBlender/Poste de concreto_076": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": 67.4,
+   "z": 42.6
+  },
+  "MundoBlender/Sobrado azul da varanda de madeira (sul)": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 101.9,
+   "z": 42.4
+  },
+  "MundoBlender/Testada creme": {
+   "pontos": 12,
+   "via": "Rua de paralelepipedo",
+   "x": -6.3,
+   "z": 36.0
+  },
+  "MundoBlender/Tronco_148": {
+   "pontos": 8,
+   "via": "Rua de paralelepipedo",
+   "x": -188.1,
+   "z": -105.7
+  },
+  "MundoBlender/Tronco_149": {
+   "pontos": 7,
+   "via": "Rua de paralelepipedo",
+   "x": -183.7,
+   "z": -111.9
+  },
+  "root/T/Principal/@Node3D@10": {
+   "pontos": 1,
+   "via": "Terra batida da trilha",
+   "x": -82.7,
+   "z": -2583.0
+  }
+ },
+ "degrau_na_rua": [
+  {
+   "celulas": 4,
+   "maior_m": 0.21,
+   "pisos": "Terra batida.001 / Terra batida.001",
+   "x": 79.416374206543,
+   "z": -90.5631713867188
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.2,
+   "pisos": "Terra batida.001 / Terra batida.001",
+   "x": 77.410041809082,
+   "z": -90.8093490600586
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.33,
+   "pisos": "Terra batida.001 / Terra batida.001",
+   "x": 69.0073394775391,
+   "z": -110.080726623535
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.33,
+   "pisos": "Terra batida.001 / Terra batida.001",
+   "x": 71.1172256469727,
+   "z": -101.054550170898
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.3,
+   "pisos": "Rua de paralelepipedo / Rua de paralelepipedo",
+   "x": 99.2981719970703,
+   "z": 38.0198440551758
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.23,
+   "pisos": "Rua de paralelepipedo / Rua de paralelepipedo",
+   "x": 64.2179946899414,
+   "z": 34.0927314758301
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -119.882827758789,
+   "z": -332.124359130859
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.34,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -123.312370300293,
+   "z": -336.410797119141
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.26,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -124.333633422852,
+   "z": -346.402648925781
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.35,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -124.89762878418,
+   "z": -354.004730224609
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -128.479583740234,
+   "z": -359.247100830078
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -108.37483215332,
+   "z": -1371.61657714844
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -110.300453186035,
+   "z": -1374.46923828125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.22,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -124.216789245605,
+   "z": -1393.48205566406
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -225.853363037109,
+   "z": -1464.64953613281
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.2,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -231.970657348633,
+   "z": -1469.80224609375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.3,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -254.946075439453,
+   "z": -1498.0302734375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.46,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -99.4580001831055,
+   "z": -2584.21069335938
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.47,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -103.918937683105,
+   "z": -2586.10766601563
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.26,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -689.985534667969,
+   "z": 1522.09680175781
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.3,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 695.069274902344,
+   "z": 112.085762023926
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.4,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 740.003967285156,
+   "z": 92.0125961303711
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.4,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 744.094116210938,
+   "z": 92.0423736572266
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.41,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 753.08203125,
+   "z": 87.0091400146484
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.41,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 766.058410644531,
+   "z": 81.0349426269531
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.41,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 768.146606445313,
+   "z": 80.0791397094727
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.39,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 773.039489746094,
+   "z": 75.0011825561523
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.4,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 775.112426757813,
+   "z": 74.0453720092773
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 786.031005859375,
+   "z": 69.0268249511719
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 792.021423339844,
+   "z": 69.0866012573242
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.39,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 802.06103515625,
+   "z": 63.1126136779785
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.39,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 813.050842285156,
+   "z": 57.0187301635742
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 822.048950195313,
+   "z": 52.0453033447266
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 831.052124023438,
+   "z": 47.0269927978516
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.2,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 836.036437988281,
+   "z": 44.3088035583496
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 840.070556640625,
+   "z": 44.0249366760254
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 857.965270996094,
+   "z": 24.0115089416504
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 865.647399902344,
+   "z": 17.14111328125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.22,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 874.610046386719,
+   "z": 9.195556640625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.22,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 936.875366210938,
+   "z": -51.9951171875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 941.834167480469,
+   "z": -55.8932418823242
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.22,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 945.421325683594,
+   "z": -58.65625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.2,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 950.151428222656,
+   "z": -62.420166015625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 954.653137207031,
+   "z": -65.89990234375
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 955.99951171875,
+   "z": -66.9752731323242
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 968.813293457031,
+   "z": -76.9821395874023
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 973.919555664063,
+   "z": -80.8353805541992
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 977.044250488281,
+   "z": -76.6834182739258
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.22,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 979.162902832031,
+   "z": -77.6690444946289
+  },
+  {
+   "celulas": 13,
+   "maior_m": 0.39,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 979.061279296875,
+   "z": -78.565185546875
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 984.086303710938,
+   "z": -79.9393157958984
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 982.699279785156,
+   "z": -84.9574508666992
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 986.011840820313,
+   "z": -84.5990524291992
+  },
+  {
+   "celulas": 13,
+   "maior_m": 0.36,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 990.101928710938,
+   "z": -84.59912109375
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 997.098205566406,
+   "z": -87.9296875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.36,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1008.01690673828,
+   "z": -92.9480285644531
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.36,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1015.12493896484,
+   "z": -99.9974899291992
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1021.13043212891,
+   "z": -99.9378433227539
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.36,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1028.03540039063,
+   "z": -105.912078857422
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.34,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1112.16857910156,
+   "z": -135.917297363281
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.33,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 336.114990234375,
+   "z": -2846.80590820313
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.35,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 334.219848632813,
+   "z": -2845.74536132813
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.41,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 329.159393310547,
+   "z": -2847.77661132813
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.45,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 321.263763427734,
+   "z": -2844.72973632813
+  },
+  {
+   "celulas": 11,
+   "maior_m": 0.48,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 316.030548095703,
+   "z": -2848.80737304688
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.48,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 310.253692626953,
+   "z": -2848.76245117188
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.3,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 307.250885009766,
+   "z": -2850.09155273438
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.49,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 304.187194824219,
+   "z": -2848.83715820313
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.49,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 302.170104980469,
+   "z": -2850.79345703125
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.5,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 298.400085449219,
+   "z": -2848.77734375
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.49,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 296.103607177734,
+   "z": -2850.88330078125
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.51,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 292.18115234375,
+   "z": -2849.703125
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.53,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 290.042205810547,
+   "z": -2850.8681640625
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.52,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 287.476348876953,
+   "z": -2853.01904296875
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.51,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 286.135040283203,
+   "z": -2849.74829101563
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.53,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 281.404815673828,
+   "z": -2853.00415039063
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.29,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 279.098114013672,
+   "z": -2849.01635742188
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.53,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 275.866760253906,
+   "z": -2854.64697265625
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.51,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 268.255615234375,
+   "z": -2854.00463867188
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.26,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 266.248718261719,
+   "z": -2856.02099609375
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.49,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 262.885284423828,
+   "z": -2854.75146484375
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.48,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 261.996154785156,
+   "z": -2856.63354492188
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.48,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 256.828918457031,
+   "z": -2854.73657226563
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.47,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 255.934692382813,
+   "z": -2856.61840820313
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.46,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 251.80908203125,
+   "z": -2858.03735351563
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.46,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 250.772583007813,
+   "z": -2854.7216796875
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.44,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 245.016036987305,
+   "z": -2859.00805664063
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.45,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 243.410491943359,
+   "z": -2855.78198242188
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.43,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 239.930160522461,
+   "z": -2859.71020507813
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 236.668273925781,
+   "z": -2855.00537109375
+  },
+  {
+   "celulas": 11,
+   "maior_m": 0.41,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 233.87385559082,
+   "z": -2859.69506835938
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.4,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 227.756469726563,
+   "z": -2860.69580078125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 219.774566650391,
+   "z": -2862.66748046875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 220.170852661133,
+   "z": -2860.84521484375
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.36,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 215.897857666016,
+   "z": -2863.68286132813
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.2,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 208.053085327148,
+   "z": -2863.0107421875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.28,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 133.009506225586,
+   "z": -2875.04858398438
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.29,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 127.090408325195,
+   "z": -2877.02026367188
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.36,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 120.12963104248,
+   "z": -2874.75024414063
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.32,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 120.048332214355,
+   "z": -2873.017578125
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.39,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 116.171714782715,
+   "z": -2875.78051757813
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.42,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 112.218826293945,
+   "z": -2876.81127929688
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.44,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 107.138000488281,
+   "z": -2878.7080078125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.33,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 99.1408233642578,
+   "z": -2879.021484375
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.5,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 95.0101318359375,
+   "z": -2875.73583984375
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.52,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 88.2221069335938,
+   "z": -2877.7373046875
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.54,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 83.1057510375977,
+   "z": -2878.76782226563
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.56,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 77.0799331665039,
+   "z": -2878.8125
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.58,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 71.0998001098633,
+   "z": -2879.75341796875
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.59,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 65.0892028808594,
+   "z": -2879.76831054688
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.6,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 59.0836944580078,
+   "z": -2879.85815429688
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.41,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 37.099006652832,
+   "z": -2880.05224609375
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.6,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 24.2089748382568,
+   "z": -2876.73657226563
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.58,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 11.0700073242188,
+   "z": -2877.73706054688
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.57,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 5.0797381401062,
+   "z": -2877.73706054688
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.52,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -4.8989520072937,
+   "z": -2876.70654296875
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.51,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -16.9658985137939,
+   "z": -2879.85815429688
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.51,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -18.9778881072998,
+   "z": -2879.78344726563
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.52,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -24.922477722168,
+   "z": -2877.76733398438
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.49,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -37.8581886291504,
+   "z": -2878.79760742188
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -57.7241897583008,
+   "z": -2871.6435546875
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -66.6968994140625,
+   "z": -2872.046875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 1.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -102.450622558594,
+   "z": -2677.90087890625
+  },
+  {
+   "celulas": 2,
+   "maior_m": 6.3,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -101.94010925293,
+   "z": -2672.888671875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.25,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 348.176818847656,
+   "z": 2917.23193359375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -201.805877685547,
+   "z": 2478.47314453125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -214.878784179688,
+   "z": 2468.28735351563
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -223.927719116211,
+   "z": 2461.3271484375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -227.987319946289,
+   "z": 2458.20581054688
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -236.812698364258,
+   "z": 2451.365234375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -241.786804199219,
+   "z": 2447.5419921875
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.24,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -250.825561523438,
+   "z": 2440.52221679688
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.26,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -258.970092773438,
+   "z": 2434.27905273438
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -285.873016357422,
+   "z": 2413.47436523438
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.22,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": -293.788909912109,
+   "z": 2407.35034179688
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.28,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1415.95532226563,
+   "z": -2208.89794921875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1356.61669921875,
+   "z": -2225.26708984375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1355.62585449219,
+   "z": -2227.2685546875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1345.56579589844,
+   "z": -2227.22387695313
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.35,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1341.8974609375,
+   "z": -2229.98657226563
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1339.7939453125,
+   "z": -2233.19775390625
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.26,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1337.79724121094,
+   "z": -2230.2109375
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1336.99450683594,
+   "z": -2234.8408203125
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.41,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1330.80615234375,
+   "z": -2232.15234375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.25,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1330.82641601563,
+   "z": -2230.36010742188
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.22,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1324.90222167969,
+   "z": -2234.31811523438
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1326.76171875,
+   "z": -2238.18627929688
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.42,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1324.84631347656,
+   "z": -2238.24633789063
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.22,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1319.9228515625,
+   "z": -2237.11083984375
+  },
+  {
+   "celulas": 11,
+   "maior_m": 0.45,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1317.93127441406,
+   "z": -2238.18627929688
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1315.80749511719,
+   "z": -2244.30981445313
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.45,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1313.96826171875,
+   "z": -2243.35400390625
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1313.89208984375,
+   "z": -2244.3994140625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1306.42333984375,
+   "z": -2250.62744140625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.22,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1300.20446777344,
+   "z": -2255.64575195313
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1289.82946777344,
+   "z": -2264.173828125
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.28,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1271.91943359375,
+   "z": -2281.0810546875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.26,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1269.96325683594,
+   "z": -2279.30346679688
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.27,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1265.93920898438,
+   "z": -2285.17333984375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.27,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1262.86535644531,
+   "z": -2287.24926757813
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.29,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1259.79138183594,
+   "z": -2289.35522460938
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.29,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1255.78271484375,
+   "z": -2292.04370117188
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.35,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1253.86730957031,
+   "z": -2292.3271484375
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.3,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1253.86218261719,
+   "z": -2291.296875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.34,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1246.8251953125,
+   "z": -2291.49096679688
+  },
+  {
+   "celulas": 13,
+   "maior_m": 0.42,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1246.98291015625,
+   "z": -2297.86840820313
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.34,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1243.75146484375,
+   "z": -2298.22680664063
+  },
+  {
+   "celulas": 10,
+   "maior_m": 0.42,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1241.86145019531,
+   "z": -2294.37353515625
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.44,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1241.96301269531,
+   "z": -2299.92944335938
+  },
+  {
+   "celulas": 13,
+   "maior_m": 0.47,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1235.75415039063,
+   "z": -2301.54248046875
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.35,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1234.76330566406,
+   "z": -2297.30053710938
+  },
+  {
+   "celulas": 11,
+   "maior_m": 0.43,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1229.90112304688,
+   "z": -2303.43920898438
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.47,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1227.99072265625,
+   "z": -2304.873046875
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.48,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1223.90051269531,
+   "z": -2305.20166015625
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1221.78198242188,
+   "z": -2303.185546875
+  },
+  {
+   "celulas": 13,
+   "maior_m": 0.45,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1217.93054199219,
+   "z": -2306.15747070313
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1215.77624511719,
+   "z": -2303.2900390625
+  },
+  {
+   "celulas": 16,
+   "maior_m": 0.46,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1211.99108886719,
+   "z": -2306.36645507813
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1208.75988769531,
+   "z": -2310.22021484375
+  },
+  {
+   "celulas": 10,
+   "maior_m": 0.48,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1205.79260253906,
+   "z": -2311.220703125
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.41,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1205.77734375,
+   "z": -2309.41333007813
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.35,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1198.958984375,
+   "z": -2311.05615234375
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.36,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1198.76586914063,
+   "z": -2309.234375
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.52,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1193.94409179688,
+   "z": -2317.03051757813
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.36,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1191.88647460938,
+   "z": -2315.28295898438
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.3,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1186.91235351563,
+   "z": -2315.22338867188
+  },
+  {
+   "celulas": 11,
+   "maior_m": 0.52,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1186.91748046875,
+   "z": -2319.19604492188
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.33,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1181.78576660156,
+   "z": -2318.28515625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.31,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1172.85363769531,
+   "z": -2334.07177734375
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.3,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1168.97192382813,
+   "z": -2337.11865234375
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.3,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1163.83020019531,
+   "z": -2341.2109375
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.29,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1155.78723144531,
+   "z": -2347.05078125
+  },
+  {
+   "celulas": 14,
+   "maior_m": 0.49,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1151.92590332031,
+   "z": -2348.48461914063
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.27,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1148.77062988281,
+   "z": -2345.2734375
+  },
+  {
+   "celulas": 14,
+   "maior_m": 0.49,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1145.833984375,
+   "z": -2348.9775390625
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.47,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1144.96008300781,
+   "z": -2352.890625
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.5,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1139.96044921875,
+   "z": -2350.88916015625
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.48,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1133.71618652344,
+   "z": -2351.9794921875
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.49,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1131.74487304688,
+   "z": -2352.90551757813
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.5,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1127.72595214844,
+   "z": -2352.93530273438
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.53,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1121.96411132813,
+   "z": -2353.96606445313
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.53,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1115.97399902344,
+   "z": -2351.99462890625
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.57,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1103.29724121094,
+   "z": -2353.99584960938
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.57,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1097.92687988281,
+   "z": -2352.935546875
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.59,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1096.23999023438,
+   "z": -2351.99438476563
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.59,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1091.98742675781,
+   "z": -2350.94921875
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.6,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1080.61145019531,
+   "z": -2352.98022460938
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.64,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1079.52404785156,
+   "z": -2351.994140625
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.64,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1073.92517089844,
+   "z": -2347.97680664063
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.66,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1067.20825195313,
+   "z": -2348.99243164063
+  },
+  {
+   "celulas": 10,
+   "maior_m": 0.66,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1061.54321289063,
+   "z": -2350.97875976563
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.67,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1055.91357421875,
+   "z": -2346.9462890625
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.25,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1054.86193847656,
+   "z": -2345.97534179688
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.68,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1049.4814453125,
+   "z": -2347.99169921875
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.66,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1044.35986328125,
+   "z": -2344.97485351563
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.69,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1041.62646484375,
+   "z": -2348.99243164063
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.7,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1037.61267089844,
+   "z": -2345.99047851563
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1031.97290039063,
+   "z": -2345.1689453125
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.69,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1031.45458984375,
+   "z": -2346.9013671875
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.68,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1025.76916503906,
+   "z": -2347.94677734375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.4,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1019.78912353516,
+   "z": -2348.15600585938
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.41,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1016.73052978516,
+   "z": -2343.19750976563
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.67,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1012.83850097656,
+   "z": -2345.90063476563
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.67,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1009.72406005859,
+   "z": -2346.85668945313
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.66,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1007.73236083984,
+   "z": -2346.93139648438
+  },
+  {
+   "celulas": 16,
+   "maior_m": 0.65,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 1001.93518066406,
+   "z": -2349.85864257813
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.33,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 999.039184570313,
+   "z": -2345.4228515625
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.7,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 995.960144042969,
+   "z": -2347.90209960938
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.34,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 994.476501464844,
+   "z": -2352.56201171875
+  },
+  {
+   "celulas": 12,
+   "maior_m": 0.73,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 989.883483886719,
+   "z": -2352.95043945313
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.36,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 989.355041503906,
+   "z": -2351.29248046875
+  },
+  {
+   "celulas": 11,
+   "maior_m": 0.66,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 983.766174316406,
+   "z": -2354.15991210938
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.67,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 981.911682128906,
+   "z": -2359.96997070313
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.33,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 977.115417480469,
+   "z": -2356.78881835938
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.3,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 975.047485351563,
+   "z": -2363.73364257813
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 971.882202148438,
+   "z": -2366.1533203125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.41,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 962.772277832031,
+   "z": -2373.02368164063
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.43,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 959.799987792969,
+   "z": -2375.27880859375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.52,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 933.953918457031,
+   "z": -2397.861328125
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.6,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 925.731201171875,
+   "z": -2406.85986328125
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.78,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 922.677062988281,
+   "z": -2409.15966796875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 918.995971679688,
+   "z": -2413.88696289063
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.66,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 915.839477539063,
+   "z": -2416.81811523438
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.74,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 916.621948242188,
+   "z": -2418.17700195313
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.76,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 910.47802734375,
+   "z": -2419.35327148438
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 906.979858398438,
+   "z": -2431.16723632813
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 900.933776855469,
+   "z": -2438.08251953125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 896.90966796875,
+   "z": -2443.33959960938
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 893.922119140625,
+   "z": -2447.14819335938
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.32,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 889.908386230469,
+   "z": -2452.31591796875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.34,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 886.93603515625,
+   "z": -2456.2138671875
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.32,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 883.963806152344,
+   "z": -2460.0224609375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.29,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 879.985595703125,
+   "z": -2465.1455078125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.29,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 874.899536132813,
+   "z": -2463.32299804688
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.36,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 877.866760253906,
+   "z": -2468.67016601563
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.35,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 875.941162109375,
+   "z": -2468.62548828125
+  },
+  {
+   "celulas": 15,
+   "maior_m": 0.36,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 875.570251464844,
+   "z": -2472.98657226563
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.35,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 869.935607910156,
+   "z": -2474.52490234375
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.31,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 872.897766113281,
+   "z": -2478.064453125
+  },
+  {
+   "celulas": 15,
+   "maior_m": 0.61,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 869.961059570313,
+   "z": -2478.12426757813
+  },
+  {
+   "celulas": 12,
+   "maior_m": 0.56,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 867.771179199219,
+   "z": -2484.75561523438
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.35,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 863.848876953125,
+   "z": -2485.89086914063
+  },
+  {
+   "celulas": 10,
+   "maior_m": 0.61,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 867.816955566406,
+   "z": -2490.6552734375
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.62,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 863.955505371094,
+   "z": -2491.5810546875
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.64,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 865.947204589844,
+   "z": -2496.94287109375
+  },
+  {
+   "celulas": 12,
+   "maior_m": 0.61,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 863.975830078125,
+   "z": -2497.54052734375
+  },
+  {
+   "celulas": 17,
+   "maior_m": 0.63,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 863.970764160156,
+   "z": -2503.57421875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.35,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 857.888977050781,
+   "z": -2505.84448242188
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.62,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 858.925537109375,
+   "z": -2508.2939453125
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.61,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 857.939819335938,
+   "z": -2508.59252929688
+  },
+  {
+   "celulas": 12,
+   "maior_m": 0.63,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 857.970336914063,
+   "z": -2514.23803710938
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.35,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 859.931396484375,
+   "z": -2516.67260742188
+  },
+  {
+   "celulas": 15,
+   "maior_m": 0.63,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 857.762023925781,
+   "z": -2520.76489257813
+  },
+  {
+   "celulas": 12,
+   "maior_m": 0.65,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 856.964294433594,
+   "z": -2526.2314453125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.37,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 851.974975585938,
+   "z": -2524.97680664063
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.64,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 851.939392089844,
+   "z": -2527.93383789063
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.64,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 854.942199707031,
+   "z": -2532.7880859375
+  },
+  {
+   "celulas": 13,
+   "maior_m": 0.65,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 851.969909667969,
+   "z": -2533.63940429688
+  },
+  {
+   "celulas": 16,
+   "maior_m": 0.62,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 851.929260253906,
+   "z": -2539.71826171875
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.59,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 845.959289550781,
+   "z": -2542.21240234375
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.6,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 848.931579589844,
+   "z": -2545.8564453125
+  },
+  {
+   "celulas": 12,
+   "maior_m": 0.29,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 845.969482421875,
+   "z": -2544.10913085938
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.29,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 846.934875488281,
+   "z": -2550.0234375
+  },
+  {
+   "celulas": 17,
+   "maior_m": 0.3,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 845.908569335938,
+   "z": -2550.15795898438
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.29,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 839.923217773438,
+   "z": -2552.60717773438
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.29,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 843.921936035156,
+   "z": -2556.19189453125
+  },
+  {
+   "celulas": 12,
+   "maior_m": 0.28,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 839.968994140625,
+   "z": -2556.50537109375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 840.944458007813,
+   "z": -2562.3154296875
+  },
+  {
+   "celulas": 17,
+   "maior_m": 0.25,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 839.918151855469,
+   "z": -2562.44995117188
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.24,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 837.906188964844,
+   "z": -2568.3642578125
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.23,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 833.88720703125,
+   "z": -2566.78125
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.53,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 833.780578613281,
+   "z": -2568.66284179688
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.24,
+   "pisos": "Asfalto da estrada / Asfalto da estrada",
+   "x": 833.872009277344,
+   "z": -2575.62280273438
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.31,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -878.966674804688,
+   "z": -465.872314453125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.32,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -886.89111328125,
+   "z": -466.876434326172
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.33,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -894.842529296875,
+   "z": -467.880523681641
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.34,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -912.963256835938,
+   "z": -470.912658691406
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.36,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -920.959411621094,
+   "z": -470.892517089844
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.37,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -930.932067871094,
+   "z": -471.896667480469
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.4,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -954.839721679688,
+   "z": -474.968994140625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.41,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -963.962707519531,
+   "z": -475.973052978516
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.43,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -972.72802734375,
+   "z": -476.876708984375
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.47,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -984.587890625,
+   "z": -478.965148925781
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.51,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -998.943298339844,
+   "z": -478.904907226563
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.46,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1003.54052734375,
+   "z": -480.993255615234
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.45,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1007.69958496094,
+   "z": -479.888824462891
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.51,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1009.97137451172,
+   "z": -480.93310546875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.46,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1018.71875,
+   "z": -481.917114257813
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.52,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1025.9814453125,
+   "z": -481.937194824219
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.52,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1027.85974121094,
+   "z": -482.941162109375
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.48,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1036.67846679688,
+   "z": -483.885009765625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.48,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1038.6552734375,
+   "z": -483.985412597656
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.48,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1050.68505859375,
+   "z": -483.824798583984
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.48,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1056.63293457031,
+   "z": -484.989562988281
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.51,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1064.86145019531,
+   "z": -485.993591308594
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.5,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1068.64489746094,
+   "z": -483.985443115234
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.5,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1075.90747070313,
+   "z": -483.965301513672
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.5,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1081.98950195313,
+   "z": -480.872802734375
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.49,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1086.92663574219,
+   "z": -481.917022705078
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1089.94091796875,
+   "z": -479.96923828125
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.49,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1093.79577636719,
+   "z": -481.957244873047
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.34,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1096.79211425781,
+   "z": -479.989196777344
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.45,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1098.68823242188,
+   "z": -478.945129394531
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.49,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1100.63806152344,
+   "z": -481.977355957031
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.49,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1104.81494140625,
+   "z": -479.868804931641
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.35,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1109.76098632813,
+   "z": -480.953125
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.5,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1110.87902832031,
+   "z": -479.989196777344
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.5,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1117.85559082031,
+   "z": -479.929016113281
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.44,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1123.81237792969,
+   "z": -475.973052978516
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.44,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1128.77624511719,
+   "z": -476.916900634766
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.5,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1134.83154296875,
+   "z": -476.997161865234
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.5,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1140.87768554688,
+   "z": -476.997222900391
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1139.65234375,
+   "z": -473.964996337891
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1145.70751953125,
+   "z": -473.944946289063
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.44,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1148.80224609375,
+   "z": -475.973205566406
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.43,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1146.8076171875,
+   "z": -472.980987548828
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.5,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1152.97021484375,
+   "z": -473.844543457031
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.43,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1156.75354003906,
+   "z": -474.969055175781
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.49,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1158.62280273438,
+   "z": -473.884674072266
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.49,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1164.66918945313,
+   "z": -473.964935302734
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.48,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1174.89233398438,
+   "z": -471.83642578125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.41,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1176.95837402344,
+   "z": -469.94873046875
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.46,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1183.77380371094,
+   "z": -471.997009277344
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.45,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1188.9345703125,
+   "z": -470.932861328125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.45,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1194.89135742188,
+   "z": -469.828338623047
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.47,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1202.83374023438,
+   "z": -469.968902587891
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1231.79479980469,
+   "z": -475.872711181641
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1236.95568847656,
+   "z": -476.916931152344
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.41,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1241.43664550781,
+   "z": -481.997497558594
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1244.83544921875,
+   "z": -479.868804931641
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.24,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1245.75671386719,
+   "z": -481.9169921875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1248.85131835938,
+   "z": -483.925201416016
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1258.779296875,
+   "z": -485.953460693359
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.24,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1260.94372558594,
+   "z": -485.913177490234
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.24,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1268.86828613281,
+   "z": -488.885131835938
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.23,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1279.77124023438,
+   "z": -493.925445556641
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.25,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1289.97644042969,
+   "z": -496.957794189453
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.23,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1294.7705078125,
+   "z": -501.998107910156
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.22,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1298.74169921875,
+   "z": -503.885620117188
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.2,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1308.80395507813,
+   "z": -508.845642089844
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1318.68713378906,
+   "z": -511.978393554688
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.32,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1577.56909179688,
+   "z": -632.430725097656
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1587.52685546875,
+   "z": -631.426635742188
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.42,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1597.4697265625,
+   "z": -630.422607421875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.37,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1605.48962402344,
+   "z": -630.121398925781
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.34,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1613.43518066406,
+   "z": -647.457946777344
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1619.66613769531,
+   "z": -668.576477050781
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.44,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1623.43762207031,
+   "z": -676.408142089844
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.46,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1624.45129394531,
+   "z": -682.4658203125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.47,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1625.53942871094,
+   "z": -685.544860839844
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.51,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1628.59533691406,
+   "z": -694.4140625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.52,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1629.68359375,
+   "z": -697.526611328125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.56,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1633.44006347656,
+   "z": -705.458679199219
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.89,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1634.45373535156,
+   "z": -711.415893554688
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.61,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1642.56311035156,
+   "z": -712.219177246094
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.62,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1644.63525390625,
+   "z": -712.21923828125
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.63,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1651.46252441406,
+   "z": -709.374389648438
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.63,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1656.23278808594,
+   "z": -709.140075683594
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.2,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1659.19921875,
+   "z": -707.366333007813
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.63,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1663.08984375,
+   "z": -706.3623046875
+  },
+  {
+   "celulas": 12,
+   "maior_m": 0.64,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1668.62036132813,
+   "z": -706.42919921875
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.54,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1676.64025878906,
+   "z": -702.84814453125
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.62,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1680.48620605469,
+   "z": -701.74365234375
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.99,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1679.84521484375,
+   "z": -701.911010742188
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.3,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1694.2900390625,
+   "z": -690.39794921875
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.71,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1700.05895996094,
+   "z": -687.050964355469
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.64,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1709.68884277344,
+   "z": -691.301513671875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.29,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1709.06274414063,
+   "z": -689.762023925781
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.59,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1711.03051757813,
+   "z": -689.728515625
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.59,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1712.35717773438,
+   "z": -691.234619140625
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.56,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1718.31994628906,
+   "z": -691.26806640625
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.56,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1719.66162109375,
+   "z": -689.695068359375
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.59,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1722.24047851563,
+   "z": -691.335021972656
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.6,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1722.43432617188,
+   "z": -689.862487792969
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.42,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1727.26403808594,
+   "z": -696.522521972656
+  },
+  {
+   "celulas": 9,
+   "maior_m": 0.44,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1726.45910644531,
+   "z": -702.580383300781
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.42,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1728.06909179688,
+   "z": -707.16552734375
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.49,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1726.71252441406,
+   "z": -708.604553222656
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.48,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1728.24792480469,
+   "z": -709.073120117188
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.57,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1730.02197265625,
+   "z": -714.361267089844
+  },
+  {
+   "celulas": 11,
+   "maior_m": 0.52,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1737.41564941406,
+   "z": -717.2060546875
+  },
+  {
+   "celulas": 18,
+   "maior_m": 0.46,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1740.09887695313,
+   "z": -717.306396484375
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.42,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1749.57971191406,
+   "z": -716.302368164063
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.34,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -887.973327636719,
+   "z": 2730.19750976563
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.37,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -890.808654785156,
+   "z": 2734.17333984375
+  },
+  {
+   "celulas": 11,
+   "maior_m": 0.42,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -890.987487792969,
+   "z": 2736.34204101563
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -894.717224121094,
+   "z": 2740.31787109375
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.22,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -895.59375,
+   "z": 2742.06494140625
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.22,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -893.983825683594,
+   "z": 2742.44653320313
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.22,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -898.590087890625,
+   "z": 2748.16967773438
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.2,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -900.91552734375,
+   "z": 2752.86889648438
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.21,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -899.824340820313,
+   "z": 2754.27465820313
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.47,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -901.953125,
+   "z": 2755.03784179688
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.45,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -904.976196289063,
+   "z": 2761.08178710938
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.46,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -906.908203125,
+   "z": 2765.05810546875
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.46,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -907.9814453125,
+   "z": 2767.2265625
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.44,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -907.990356445313,
+   "z": 2788.11108398438
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.44,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -907.945617675781,
+   "z": 2790.11889648438
+  },
+  {
+   "celulas": 6,
+   "maior_m": 0.44,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -906.99755859375,
+   "z": 2796.92651367188
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.43,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -906.881286621094,
+   "z": 2802.08715820313
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.22,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -905.208740234375,
+   "z": 2805.62158203125
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.42,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -905.968933105469,
+   "z": 2808.05126953125
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.44,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -904.20703125,
+   "z": 2814.8388671875
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.5,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -903.911865234375,
+   "z": 2828.86206054688
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.43,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1120.94116210938,
+   "z": 3095.47045898438
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.45,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1130.82446289063,
+   "z": 3105.30981445313
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.32,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -2107.18115234375,
+   "z": 3479.68676757813
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.39,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -906.99755859375,
+   "z": 2818.95532226563
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.42,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -897.937133789063,
+   "z": 2835.84326171875
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.45,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -895.826354980469,
+   "z": 2839.69897460938
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.44,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -892.910522460938,
+   "z": 2841.80737304688
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.41,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -889.431213378906,
+   "z": 2844.919921875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -888.831970214844,
+   "z": 2852.75146484375
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.41,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -887.982299804688,
+   "z": 2850.94384765625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.42,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -881.971862792969,
+   "z": 2862.93286132813
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.42,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -873.948974609375,
+   "z": 2873.97680664063
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.42,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -863.958312988281,
+   "z": 2884.86108398438
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.38,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -861.561401367188,
+   "z": 2888.23461914063
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.23,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -857.6259765625,
+   "z": 2889.64038085938
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.22,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -856.284301757813,
+   "z": 2893.35522460938
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.37,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -857.581176757813,
+   "z": 2899.35961914063
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.37,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -854.674438476563,
+   "z": 2905.1025390625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.22,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -851.588623046875,
+   "z": 2906.60913085938
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.35,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -852.894470214844,
+   "z": 2912.55297851563
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.2,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -850.506408691406,
+   "z": 2912.13134765625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.34,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -847.876831054688,
+   "z": 2928.97900390625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -833.950805664063,
+   "z": 2949.78271484375
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.37,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -831.956298828125,
+   "z": 2952.794921875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.36,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -827.976135253906,
+   "z": 2958.79931640625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.33,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -820.910278320313,
+   "z": 2973.79956054688
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.33,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -816.93017578125,
+   "z": 2979.76391601563
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.31,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -812.914184570313,
+   "z": 2983.9609375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -805.580017089844,
+   "z": 2989.20190429688
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -799.506958007813,
+   "z": 2993.17797851563
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.34,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -743.266235351563,
+   "z": 865.416748046875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.37,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -732.27392578125,
+   "z": 873.40869140625
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.35,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -721.236755371094,
+   "z": 881.421264648438
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.25,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -816.965881347656,
+   "z": 1586.20373535156
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.33,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -806.885864257813,
+   "z": 1574.07470703125
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -786.931518554688,
+   "z": 1549.03393554688
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.38,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -775.930236816406,
+   "z": 1540.05725097656
+  },
+  {
+   "celulas": 5,
+   "maior_m": 0.61,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1672.06384277344,
+   "z": -699.902954101563
+  },
+  {
+   "celulas": 4,
+   "maior_m": 0.62,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1673.06262207031,
+   "z": -695.836486816406
+  },
+  {
+   "celulas": 8,
+   "maior_m": 0.63,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1676.06262207031,
+   "z": -695.928588867188
+  },
+  {
+   "celulas": 12,
+   "maior_m": 0.62,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1680.1396484375,
+   "z": -695.811462402344
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.62,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -1681.15710449219,
+   "z": -689.862426757813
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.52,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -112.803169250488,
+   "z": -2657.75219726563
+  },
+  {
+   "celulas": 7,
+   "maior_m": 0.48,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -896.994995117188,
+   "z": 2809.34985351563
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.47,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -895.955322265625,
+   "z": 2814.84692382813
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.29,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -893.089477539063,
+   "z": 2819.95922851563
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.21,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -898.52294921875,
+   "z": 2824.07568359375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.64,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -100.556594848633,
+   "z": -2595.14404296875
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.82,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -92.3461303710938,
+   "z": -2588.05810546875
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.78,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -89.8085632324219,
+   "z": -2586.10302734375
+  },
+  {
+   "celulas": 1,
+   "maior_m": 0.78,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -88.9762573242188,
+   "z": -2585.17529296875
+  },
+  {
+   "celulas": 3,
+   "maior_m": 0.93,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -83.7367858886719,
+   "z": -2583.1591796875
+  },
+  {
+   "celulas": 2,
+   "maior_m": 0.32,
+   "pisos": "Terra batida da trilha / Terra batida da trilha",
+   "x": -55.5813446044922,
+   "z": -2583.4248046875
+  }
+ ],
+ "mover": [
+  {
+   "id": "placa_1839",
+   "motivo": "em cima da via",
+   "nome": "ponto de missão",
+   "novo": [
+    5.51,
+    0.42,
+    -9.36
+   ],
+   "tipo": "ponto",
+   "x": 3.58,
+   "y": 0.17,
+   "z": -9.88
+  },
+  {
+   "id": "placa_1956",
+   "motivo": "em cima da via",
+   "nome": "ponto de missão",
+   "novo": [
+    7.53,
+    -0.64,
+    25.07
+   ],
+   "tipo": "ponto",
+   "x": 2.58,
+   "y": -0.56,
+   "z": 20.12
+  },
+  {
+   "id": "danca",
+   "motivo": "em cima da via",
+   "nome": "ponto de missão",
+   "novo": [
+    4.08,
+    0.47,
+    -21.88
+   ],
+   "tipo": "ponto",
+   "x": 2.58,
+   "y": 0.21,
+   "z": -21.88
+  },
+  {
+   "id": "nascente_3",
+   "motivo": "em cima da via",
+   "nome": "ponto de missão",
+   "novo": [
+    -204.09,
+    -21.99,
+    -460.38
+   ],
+   "tipo": "ponto",
+   "x": -201.62,
+   "y": -22.66,
+   "z": -462.85
+  },
+  {
+   "id": "garimpo",
+   "motivo": "em cima da via",
+   "nome": "ponto de missão",
+   "novo": [
+    -218.33,
+    -30.9,
+    -571.23
+   ],
+   "tipo": "ponto",
+   "x": -216.88,
+   "y": -30.92,
+   "z": -570.84
+  },
+  {
+   "id": "m_divino",
+   "motivo": "em cima da via",
+   "nome": "ponto de missão",
+   "novo": [
+    5.0,
+    0.36,
+    -6.0
+   ],
+   "tipo": "ponto",
+   "x": 2.0,
+   "y": 0.09,
+   "z": -6.0
+  },
+  {
+   "id": "m_sonhos",
+   "motivo": "em cima da via",
+   "nome": "ponto de missão",
+   "novo": [
+    -558.8,
+    28.22,
+    -505.87
+   ],
+   "tipo": "ponto",
+   "x": -559.71,
+   "y": 28.42,
+   "z": -509.25
+  },
+  {
+   "id": "m_devoniano",
+   "motivo": "em cima da via",
+   "nome": "ponto de missão",
+   "novo": [
+    -511.78,
+    23.61,
+    -300.76
+   ],
+   "tipo": "ponto",
+   "x": -513.28,
+   "y": 23.74,
+   "z": -300.76
+  },
+  {
+   "id": "m_nascente_mata",
+   "motivo": "em cima da via",
+   "nome": "ponto de missão",
+   "novo": [
+    -200.63,
+    -20.75,
+    -450.96
+   ],
+   "tipo": "ponto",
+   "x": -196.3,
+   "y": -21.71,
+   "z": -453.46
+  }
+ ],
+ "pisos": [
+  {
+   "material": "Asfalto",
+   "peca": "BA-425 (asfalto)",
+   "textura": true
+  },
+  {
+   "material": "Parede 143",
+   "peca": "BA-425 faixa amarela",
+   "textura": false
+  },
+  {
+   "material": "Parede 143",
+   "peca": "BA-425 faixa amarela 2",
+   "textura": false
+  },
+  {
+   "material": "Caiado",
+   "peca": "BA-425 faixa branca (dir)",
+   "textura": false
+  },
+  {
+   "material": "Caiado",
+   "peca": "BA-425 faixa branca (esq)",
+   "textura": false
+  },
+  {
+   "material": "Cimento do beco",
+   "peca": "Beco de cimento (leste-oeste)",
+   "textura": true
+  },
+  {
+   "material": "Cimento do beco",
+   "peca": "Beco de cimento (norte-sul)",
+   "textura": true
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada da entrada (leste)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada da entrada (leste) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada da entrada (oeste)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada da entrada (oeste) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada da rua de dentro (leste)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada da rua de dentro (leste) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada da rua de dentro (oeste)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada da rua de dentro (oeste) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada da rua do campo (oeste)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada da rua do campo (oeste) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada da rua do cemiterio (norte)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada da rua do cemiterio (norte) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada da rua do cemiterio (sul)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada da rua do cemiterio (sul) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada da rua do norte",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada da rua do norte meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada da saida (norte)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada da saida (norte) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada da saida (sul)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada da saida (sul) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada da travessa (sul)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada da travessa (sul) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada de fora do laco (norte)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada de fora do laco (norte) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada de fora do laco (sul)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada de fora do laco (sul) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada leste da rua norte",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada leste da rua norte meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada escura",
+   "peca": "Calcada leste norte",
+   "textura": true
+  },
+  {
+   "material": "Caiado",
+   "peca": "Calcada leste norte guia",
+   "textura": false
+  },
+  {
+   "material": "Calcada escura",
+   "peca": "Calcada leste sul",
+   "textura": true
+  },
+  {
+   "material": "Caiado",
+   "peca": "Calcada leste sul guia",
+   "textura": false
+  },
+  {
+   "material": "Calcada escura",
+   "peca": "Calcada norte",
+   "textura": true
+  },
+  {
+   "material": "Caiado",
+   "peca": "Calcada norte guia",
+   "textura": false
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada norte meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada norte_001",
+   "textura": true
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua da entrada (pedra))",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua da entrada (pedra)) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua da Matriz)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua da Matriz) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua da Palha (oeste))",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua da Palha (oeste)) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua da Palha)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua da Palha) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua da saida (pedra))",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua da saida (pedra)) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua de dentro)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua de dentro) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua de tras)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua de tras) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua do anel)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua do anel) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua do campo)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua do campo) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua do cemiterio)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua do cemiterio) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua do laco (leste e norte))",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua do laco (leste e norte)) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua do laco (sul e oeste))",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua do laco (sul e oeste)) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua do ponto 10)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua do ponto 10) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Rua norte)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Rua norte) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada nova (Travessa da pousada)",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado",
+   "peca": "Calcada nova (Travessa da pousada) meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada escura",
+   "peca": "Calcada oeste",
+   "textura": true
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada oeste da rua norte",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada oeste da rua norte meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Caiado",
+   "peca": "Calcada oeste guia",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Calcada sul",
+   "textura": true
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Calcada sul meio-fio",
+   "textura": false
+  },
+  {
+   "material": "Calcada escura",
+   "peca": "Calcadas",
+   "textura": true
+  },
+  {
+   "material": "Caminho de pedra",
+   "peca": "Caminho",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Cruzamento do ponto 22",
+   "textura": true
+  },
+  {
+   "material": "Branco sujo",
+   "peca": "Degrau caiado do mural",
+   "textura": false
+  },
+  {
+   "material": "Calcada escura",
+   "peca": "Degrau da porta norte",
+   "textura": true
+  },
+  {
+   "material": "Ceramica do barrado.001",
+   "peca": "Degrau de ceramica",
+   "textura": false
+  },
+  {
+   "material": "Parede 289.001",
+   "peca": "Degrau de ceramica da loja",
+   "textura": false
+  },
+  {
+   "material": "Piso cinza pintado",
+   "peca": "Degraus",
+   "textura": false
+  },
+  {
+   "material": "Cimento azulado",
+   "peca": "Degraus azulados",
+   "textura": false
+  },
+  {
+   "material": "Cimento com limo",
+   "peca": "Degraus do anexo",
+   "textura": false
+  },
+  {
+   "material": "Calcada clara",
+   "peca": "Escada da igreja",
+   "textura": true
+  },
+  {
+   "material": "Calcada escura",
+   "peca": "Escada da Villa de Ferro",
+   "textura": true
+  },
+  {
+   "material": "Calcada escura",
+   "peca": "Escada externa",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Estrada de pedra ate a BA-425",
+   "textura": true
+  },
+  {
+   "material": "Terra batida.001",
+   "peca": "Estrada de terra da Mirantes",
+   "textura": true
+  },
+  {
+   "material": "Terra batida.001",
+   "peca": "Estrada de terra do largo",
+   "textura": true
+  },
+  {
+   "material": "Terra batida.001",
+   "peca": "Estrada de terra para o sul",
+   "textura": true
+  },
+  {
+   "material": "Terra batida.001",
+   "peca": "Estrada de terra rumo a serra",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Estrada rumo a serra (calcada)",
+   "textura": true
+  },
+  {
+   "material": "Terra batida.001",
+   "peca": "Estrada rumo a serra (terra)",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Largo da esquina do campo",
+   "textura": true
+  },
+  {
+   "material": "Amarelo da igreja",
+   "peca": "Lombada_001",
+   "textura": false
+  },
+  {
+   "material": "Preto",
+   "peca": "Lombada_002",
+   "textura": false
+  },
+  {
+   "material": "Amarelo da igreja",
+   "peca": "Lombada_003",
+   "textura": false
+  },
+  {
+   "material": "Preto",
+   "peca": "Lombada_004",
+   "textura": false
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Meio-fio da rua do campo (leste)",
+   "textura": false
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Meio-fio da rua do cemiterio (fora)",
+   "textura": false
+  },
+  {
+   "material": "Meio-fio caiado.001",
+   "peca": "Meio-fio da rua do cemiterio (fora, norte)",
+   "textura": false
+  },
+  {
+   "material": "Caiado",
+   "peca": "Meios-fios",
+   "textura": false
+  },
+  {
+   "material": "Lajes da praca",
+   "peca": "Parquinho",
+   "textura": true
+  },
+  {
+   "material": "Caiado",
+   "peca": "Parquinho guia",
+   "textura": false
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Pedra do triangulo (oeste)",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Pedra do triangulo (sul)",
+   "textura": true
+  },
+  {
+   "material": "Madeira da ponte",
+   "peca": "Pontes de madeira",
+   "textura": false
+  },
+  {
+   "material": "Lajes da praca",
+   "peca": "Praca da Matriz",
+   "textura": true
+  },
+  {
+   "material": "Caiado",
+   "peca": "Praca da Matriz guia",
+   "textura": false
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Ramal da Mirantes (pedra)",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua da entrada (pedra)",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua da Matriz",
+   "textura": true
+  },
+  {
+   "material": "Rua da Palha",
+   "peca": "Rua da Palha",
+   "textura": true
+  },
+  {
+   "material": "Rua da Palha",
+   "peca": "Rua da Palha (oeste)",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua da saida (pedra)",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua de dentro",
+   "textura": true
+  },
+  {
+   "material": "Terra batida.001",
+   "peca": "Rua de terra das bananeiras",
+   "textura": true
+  },
+  {
+   "material": "Terra batida.001",
+   "peca": "Rua de terra do ponto 23",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua de tras",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua do anel",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua do campo",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua do cemiterio",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua do laco (leste e norte)",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua do laco (sul e oeste)",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua do ponto 10",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Rua norte",
+   "textura": true
+  },
+  {
+   "material": "Rua de paralelepipedo",
+   "peca": "Travessa da pousada",
+   "textura": true
+  },
+  {
+   "material": "Asfalto da estrada",
+   "peca": "Trilhas e estradas (asfalto)",
+   "textura": true
+  },
+  {
+   "material": "Terra batida da trilha",
+   "peca": "Trilhas e estradas (terra)",
+   "textura": true
+  },
+  {
+   "material": "Terra batida da trilha",
+   "peca": "Trilhas e estradas (trilha do Pianco)",
+   "textura": true
+  }
+ ],
+ "pontos_via": 149289,
+ "sem_textura": [],
+ "trilhas": [
+  {
+   "cachoeira": "Cachoeira do Coxinho",
+   "ok": true,
+   "placa_mais_perto_m": 4.1,
+   "x": -142.300003051758,
+   "z": -972.200012207031
+  },
+  {
+   "cachoeira": "Cachoeira Véu de Noiva",
+   "ok": true,
+   "placa_mais_perto_m": 4.1,
+   "x": -1358.30004882813,
+   "z": -538.200012207031
+  },
+  {
+   "cachoeira": "Cachoeira do Piancó",
+   "ok": true,
+   "placa_mais_perto_m": 4.1,
+   "x": -102.599998474121,
+   "z": -2596.60009765625
+  },
+  {
+   "cachoeira": "Cachoeira das Arapongas",
+   "ok": true,
+   "placa_mais_perto_m": 4.1,
+   "x": -904.599975585938,
+   "z": 2816.30004882813
+  }
+ ],
+ "vao_entre_ruas": [
+  {
+   "celulas": 7,
+   "tipo": "faixa de Cimento do beco",
+   "x": -212.5,
+   "z": -341.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "faixa de Rua de paralelepipedo",
+   "x": -211.5,
+   "z": -342.5
+  },
+  {
+   "celulas": 14,
+   "tipo": "faixa de Cimento do beco",
+   "x": -209.5,
+   "z": -341.5
+  },
+  {
+   "celulas": 5,
+   "tipo": "faixa de Rua de paralelepipedo",
+   "x": -209.5,
+   "z": -342.5
+  },
+  {
+   "celulas": 8,
+   "tipo": "terra (sem piso)",
+   "x": -164.5,
+   "z": -344.5
+  },
+  {
+   "celulas": 8,
+   "tipo": "terra (sem piso)",
+   "x": -164.5,
+   "z": -338.5
+  },
+  {
+   "celulas": 6,
+   "tipo": "terra (sem piso)",
+   "x": -157.5,
+   "z": -344.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -157.5,
+   "z": -338.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -155.5,
+   "z": -344.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -191.5,
+   "z": -313.5
+  },
+  {
+   "celulas": 9,
+   "tipo": "terra (sem piso)",
+   "x": 215.5,
+   "z": 69.5
+  },
+  {
+   "celulas": 18,
+   "tipo": "faixa de Rua de paralelepipedo",
+   "x": -212.5,
+   "z": 13.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "faixa de Rua de paralelepipedo",
+   "x": -209.5,
+   "z": 13.5
+  },
+  {
+   "celulas": 6,
+   "tipo": "faixa de Rua de paralelepipedo",
+   "x": -210.5,
+   "z": 11.5
+  },
+  {
+   "celulas": 16,
+   "tipo": "faixa de Rua de paralelepipedo",
+   "x": -219.5,
+   "z": 14.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "faixa de Rua de paralelepipedo",
+   "x": -217.5,
+   "z": 18.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": 248.5,
+   "z": 144.5
+  },
+  {
+   "celulas": 5,
+   "tipo": "terra (sem piso)",
+   "x": 253.5,
+   "z": 154.5
+  },
+  {
+   "celulas": 5,
+   "tipo": "terra (sem piso)",
+   "x": 254.5,
+   "z": 156.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": 269.5,
+   "z": 179.5
+  },
+  {
+   "celulas": 8,
+   "tipo": "terra (sem piso)",
+   "x": 269.5,
+   "z": 180.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "faixa de Asfalto da estrada",
+   "x": 211.5,
+   "z": 73.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "faixa de Rua de paralelepipedo",
+   "x": 81.5,
+   "z": -87.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "faixa de Asfalto da estrada",
+   "x": 238.5,
+   "z": 186.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -226.5,
+   "z": 28.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -228.5,
+   "z": 30.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -227.5,
+   "z": 30.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -232.5,
+   "z": 36.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -304.5,
+   "z": 90.5
+  },
+  {
+   "celulas": 9,
+   "tipo": "terra (sem piso)",
+   "x": -121.5,
+   "z": -258.5
+  },
+  {
+   "celulas": 6,
+   "tipo": "faixa de Rua de paralelepipedo",
+   "x": -114.5,
+   "z": -280.5
+  },
+  {
+   "celulas": 8,
+   "tipo": "terra (sem piso)",
+   "x": -113.5,
+   "z": -286.5
+  },
+  {
+   "celulas": 4,
+   "tipo": "terra (sem piso)",
+   "x": -189.5,
+   "z": -101.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": 245.5,
+   "z": 178.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": 246.5,
+   "z": 179.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": 244.5,
+   "z": 180.5
+  },
+  {
+   "celulas": 8,
+   "tipo": "terra (sem piso)",
+   "x": 86.5,
+   "z": -59.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": 197.5,
+   "z": 55.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": 69.5,
+   "z": 35.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": 69.5,
+   "z": 36.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -81.5,
+   "z": -97.5
+  },
+  {
+   "celulas": 12,
+   "tipo": "terra (sem piso)",
+   "x": -144.5,
+   "z": -274.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -150.5,
+   "z": -309.5
+  },
+  {
+   "celulas": 4,
+   "tipo": "terra (sem piso)",
+   "x": -180.5,
+   "z": -313.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -179.5,
+   "z": -313.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -181.5,
+   "z": -311.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -179.5,
+   "z": -274.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -181.5,
+   "z": -276.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -33.5,
+   "z": -117.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -128.5,
+   "z": -2061.5
+  },
+  {
+   "celulas": 5,
+   "tipo": "faixa de Terra batida da trilha",
+   "x": -170.5,
+   "z": -2290.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "faixa de Terra batida da trilha",
+   "x": -167.5,
+   "z": -2292.5
+  },
+  {
+   "celulas": 12,
+   "tipo": "faixa de Terra batida da trilha",
+   "x": -168.5,
+   "z": -2292.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -169.5,
+   "z": -2319.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "faixa de Asfalto da estrada",
+   "x": -112.5,
+   "z": -2478.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "faixa de Asfalto da estrada",
+   "x": 237.5,
+   "z": 185.5
+  },
+  {
+   "celulas": 13,
+   "tipo": "faixa de Asfalto da estrada",
+   "x": -542.5,
+   "z": 1440.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "faixa de Asfalto da estrada",
+   "x": -803.5,
+   "z": 1647.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": 447.5,
+   "z": -2976.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -80.5,
+   "z": -2852.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -126.5,
+   "z": -2764.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": 448.5,
+   "z": 3111.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "faixa de Asfalto da estrada",
+   "x": -636.5,
+   "z": 2122.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": 1172.5,
+   "z": -2326.5
+  },
+  {
+   "celulas": 8,
+   "tipo": "faixa de Terra batida da trilha",
+   "x": 800.5,
+   "z": -2608.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "faixa de Asfalto da estrada",
+   "x": 799.5,
+   "z": -2610.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -1062.5,
+   "z": -481.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -1548.5,
+   "z": -633.5
+  },
+  {
+   "celulas": 4,
+   "tipo": "terra (sem piso)",
+   "x": -1605.5,
+   "z": -632.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -1636.5,
+   "z": -710.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -1638.5,
+   "z": -711.5
+  },
+  {
+   "celulas": 7,
+   "tipo": "terra (sem piso)",
+   "x": -1668.5,
+   "z": -703.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -1675.5,
+   "z": -702.5
+  },
+  {
+   "celulas": 11,
+   "tipo": "terra (sem piso)",
+   "x": -1687.5,
+   "z": -694.5
+  },
+  {
+   "celulas": 4,
+   "tipo": "terra (sem piso)",
+   "x": -1723.5,
+   "z": -693.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -1730.5,
+   "z": -712.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -1737.5,
+   "z": -793.5
+  },
+  {
+   "celulas": 8,
+   "tipo": "terra (sem piso)",
+   "x": -903.5,
+   "z": 2805.5
+  },
+  {
+   "celulas": 5,
+   "tipo": "terra (sem piso)",
+   "x": -902.5,
+   "z": 2829.5
+  },
+  {
+   "celulas": 17,
+   "tipo": "terra (sem piso)",
+   "x": -902.5,
+   "z": 2832.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -897.5,
+   "z": 2825.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -897.5,
+   "z": 2826.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -800.5,
+   "z": 2996.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -756.5,
+   "z": 3090.5
+  },
+  {
+   "celulas": 8,
+   "tipo": "terra (sem piso)",
+   "x": -356.5,
+   "z": 230.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -354.5,
+   "z": 224.5
+  },
+  {
+   "celulas": 4,
+   "tipo": "terra (sem piso)",
+   "x": -355.5,
+   "z": 279.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -357.5,
+   "z": 282.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -353.5,
+   "z": 287.5
+  },
+  {
+   "celulas": 5,
+   "tipo": "terra (sem piso)",
+   "x": -353.5,
+   "z": 288.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -398.5,
+   "z": 304.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -427.5,
+   "z": 282.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -764.5,
+   "z": 772.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -791.5,
+   "z": 829.5
+  },
+  {
+   "celulas": 5,
+   "tipo": "terra (sem piso)",
+   "x": -664.5,
+   "z": 1414.5
+  },
+  {
+   "celulas": 5,
+   "tipo": "terra (sem piso)",
+   "x": -660.5,
+   "z": 1408.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -659.5,
+   "z": 1407.5
+  },
+  {
+   "celulas": 10,
+   "tipo": "terra (sem piso)",
+   "x": -353.5,
+   "z": 224.5
+  },
+  {
+   "celulas": 15,
+   "tipo": "terra (sem piso)",
+   "x": -518.5,
+   "z": -384.5
+  },
+  {
+   "celulas": 8,
+   "tipo": "terra (sem piso)",
+   "x": -523.5,
+   "z": -522.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -610.5,
+   "z": -478.5
+  },
+  {
+   "celulas": 5,
+   "tipo": "terra (sem piso)",
+   "x": -612.5,
+   "z": -477.5
+  },
+  {
+   "celulas": 2,
+   "tipo": "terra (sem piso)",
+   "x": -604.5,
+   "z": -467.5
+  },
+  {
+   "celulas": 3,
+   "tipo": "terra (sem piso)",
+   "x": -55.5,
+   "z": -2586.5
+  },
+  {
+   "celulas": 4,
+   "tipo": "terra (sem piso)",
+   "x": -53.5,
+   "z": -2586.5
+  }
+ ],
+ "visivel": {
+  "MundoBlender/Azulejo_001": {
+   "pontos": 17,
+   "via": "Rua de paralelepipedo",
+   "x": -2.7,
+   "z": 38.1
+  },
+  "MundoBlender/Banco verde": {
+   "pontos": 11,
+   "via": "Rua de paralelepipedo",
+   "x": 47.5,
+   "z": 48.0
+  },
+  "MundoBlender/Beira caiada": {
+   "pontos": 14,
+   "via": "Rua de paralelepipedo",
+   "x": -7.7,
+   "z": 33.3
+  },
+  "MundoBlender/Beira de ceramica": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": 56.3,
+   "z": 19.1
+  },
+  "MundoBlender/Cantinho de Casa interior": {
+   "pontos": 19,
+   "via": "Rua de paralelepipedo",
+   "x": -9.6,
+   "z": 39.2
+  },
+  "MundoBlender/Casa 15 (verde-azulada) interior": {
+   "pontos": 5,
+   "via": "Rua de paralelepipedo",
+   "x": 61.7,
+   "z": 45.0
+  },
+  "MundoBlender/Casa amarelo-clara recuada portas e janelas": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 25.4,
+   "z": 55.5
+  },
+  "MundoBlender/Casa azul das grades da travessa barrado": {
+   "pontos": 5,
+   "via": "Rua de paralelepipedo",
+   "x": -171.9,
+   "z": -124.8
+  },
+  "MundoBlender/Casa azul das grades da travessa portas e janelas": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": -171.7,
+   "z": -125.1
+  },
+  "MundoBlender/Casa branca das janelas escuras barrado": {
+   "pontos": 14,
+   "via": "Rua de paralelepipedo",
+   "x": 12.5,
+   "z": 49.4
+  },
+  "MundoBlender/Casa branca das janelas escuras portas e janelas": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": 14.1,
+   "z": 50.0
+  },
+  "MundoBlender/Casa caiada da rua do 23 portas e janelas": {
+   "pontos": 1,
+   "via": "Terra batida.001",
+   "x": -220.5,
+   "z": 41.1
+  },
+  "MundoBlender/Casa creme a venda barrado": {
+   "pontos": 18,
+   "via": "Rua de paralelepipedo",
+   "x": 0.3,
+   "z": 42.1
+  },
+  "MundoBlender/Casa creme a venda molduras": {
+   "pontos": 8,
+   "via": "Rua de paralelepipedo",
+   "x": 0.3,
+   "z": 42.1
+  },
+  "MundoBlender/Casa creme a venda portas e janelas": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": 3.4,
+   "z": 43.2
+  },
+  "MundoBlender/Casa da varanda de madeira interior": {
+   "pontos": 18,
+   "via": "Rua de paralelepipedo",
+   "x": 5.3,
+   "z": 46.1
+  },
+  "MundoBlender/Casa de azulejo do banco barrado": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": -112.8,
+   "z": -146.8
+  },
+  "MundoBlender/Casa de taipa (rua do 23) portas e janelas": {
+   "pontos": 1,
+   "via": "Terra batida.001",
+   "x": -225.9,
+   "z": 36.1
+  },
+  "MundoBlender/Casa de tijolo das bananeiras barrado": {
+   "pontos": 1,
+   "via": "Terra batida.001",
+   "x": -82.9,
+   "z": -270.5
+  },
+  "MundoBlender/Casa do azulejo lilas molduras": {
+   "pontos": 10,
+   "via": "Rua de paralelepipedo",
+   "x": 65.8,
+   "z": 34.4
+  },
+  "MundoBlender/Casa do azulejo lilas portas e janelas": {
+   "pontos": 10,
+   "via": "Rua de paralelepipedo",
+   "x": 65.8,
+   "z": 34.4
+  },
+  "MundoBlender/Casa do portao cinza interior": {
+   "pontos": 11,
+   "via": "Rua de paralelepipedo",
+   "x": 62.2,
+   "z": 45.5
+  },
+  "MundoBlender/Casa laranja das portas azuis molduras": {
+   "pontos": 13,
+   "via": "Rua de paralelepipedo",
+   "x": 31.9,
+   "z": 50.5
+  },
+  "MundoBlender/Casa laranja das portas azuis portas e janelas": {
+   "pontos": 13,
+   "via": "Rua de paralelepipedo",
+   "x": 31.5,
+   "z": 51.4
+  },
+  "MundoBlender/Casa rosa da rua oeste portas e janelas": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": -204.9,
+   "z": -318.1
+  },
+  "MundoBlender/Casa rosa da torre portas e janelas": {
+   "pontos": 12,
+   "via": "Rua de paralelepipedo",
+   "x": -12.9,
+   "z": -107.2
+  },
+  "MundoBlender/Casa velha de adobe barrado": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": -108.5,
+   "z": -141.6
+  },
+  "MundoBlender/Casa vermelha da garagem": {
+   "pontos": 4,
+   "via": "Terra batida.001",
+   "x": -261.1,
+   "z": 53.1
+  },
+  "MundoBlender/Casa vermelha do portao branco barrado": {
+   "pontos": 15,
+   "via": "Rua de paralelepipedo",
+   "x": 17.5,
+   "z": 52.1
+  },
+  "MundoBlender/Casa vermelha do portao branco molduras": {
+   "pontos": 8,
+   "via": "Rua de paralelepipedo",
+   "x": 17.5,
+   "z": 52.1
+  },
+  "MundoBlender/Casa vermelha do portao branco portas e janelas": {
+   "pontos": 8,
+   "via": "Rua de paralelepipedo",
+   "x": 17.5,
+   "z": 52.1
+  },
+  "MundoBlender/Cerca da casa branca e azul": {
+   "pontos": 2,
+   "via": "Terra batida.001",
+   "x": -227.5,
+   "z": 21.3
+  },
+  "MundoBlender/Cerca da casa branca e azul arame": {
+   "pontos": 6,
+   "via": "Terra batida.001",
+   "x": -227.5,
+   "z": 21.3
+  },
+  "MundoBlender/Cerca do lote das arvores": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": -84.8,
+   "z": -202.4
+  },
+  "MundoBlender/Cerca do lote das arvores arame": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": -84.8,
+   "z": -202.4
+  },
+  "MundoBlender/Copa_144": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": -204.8,
+   "z": -54.1
+  },
+  "MundoBlender/Copa_146": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": -199.4,
+   "z": -85.4
+  },
+  "MundoBlender/Deck": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": 23.7,
+   "z": -74.5
+  },
+  "MundoBlender/Desenho azul": {
+   "pontos": 16,
+   "via": "Rua de paralelepipedo",
+   "x": -10.9,
+   "z": 34.3
+  },
+  "MundoBlender/Esteios de madeira": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": -113.8,
+   "z": -148.0
+  },
+  "MundoBlender/Frisos do porcelanato": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": 57.1,
+   "z": 45.6
+  },
+  "MundoBlender/Frisos do portao": {
+   "pontos": 5,
+   "via": "Rua de paralelepipedo",
+   "x": 62.6,
+   "z": 44.1
+  },
+  "MundoBlender/Grade branca do balcao": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": -2.8,
+   "z": 39.5
+  },
+  "MundoBlender/Grade branca do jardim": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": -72.8,
+   "z": -179.6
+  },
+  "MundoBlender/Grade branca e pilares de tijolo": {
+   "pontos": 4,
+   "via": "Rua de paralelepipedo",
+   "x": 92.1,
+   "z": 43.1
+  },
+  "MundoBlender/Grade branca_002": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 92.1,
+   "z": 43.1
+  },
+  "MundoBlender/Grade da rampa": {
+   "pontos": 7,
+   "via": "Rua de paralelepipedo",
+   "x": -58.0,
+   "z": -163.1
+  },
+  "MundoBlender/Ixoras": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": 43.5,
+   "z": 47.1
+  },
+  "MundoBlender/Loja cinza da esquina barrado": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": -64.1,
+   "z": -83.0
+  },
+  "MundoBlender/Losangos do cobogo": {
+   "pontos": 4,
+   "via": "Rua de paralelepipedo",
+   "x": 49.0,
+   "z": 48.1
+  },
+  "MundoBlender/Mercadorias": {
+   "pontos": 5,
+   "via": "Rua de paralelepipedo",
+   "x": -4.9,
+   "z": 40.2
+  },
+  "MundoBlender/Mesas do bar": {
+   "pontos": 6,
+   "via": "Rua de paralelepipedo",
+   "x": -96.8,
+   "z": -123.2
+  },
+  "MundoBlender/Mureta clara": {
+   "pontos": 7,
+   "via": "Rua de paralelepipedo",
+   "x": 26.3,
+   "z": 53.4
+  },
+  "MundoBlender/Mureta de tijolinho claro": {
+   "pontos": 6,
+   "via": "Rua de paralelepipedo",
+   "x": 7.5,
+   "z": 45.4
+  },
+  "MundoBlender/Mureta de tijolinho claro rejunte": {
+   "pontos": 6,
+   "via": "Rua de paralelepipedo",
+   "x": 7.5,
+   "z": 45.4
+  },
+  "MundoBlender/Muro de blocos do ponto 24": {
+   "pontos": 4,
+   "via": "Terra batida.001",
+   "x": -249.8,
+   "z": 39.0
+  },
+  "MundoBlender/Muro de pedra lilas": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 52.7,
+   "z": 48.1
+  },
+  "MundoBlender/Muro de tijolo da entrada": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": 171.2,
+   "z": 17.3
+  },
+  "MundoBlender/Muro de tijolo do ponto 22": {
+   "pontos": 4,
+   "via": "Terra batida.001",
+   "x": -218.7,
+   "z": 18.6
+  },
+  "MundoBlender/Muro e pilares": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": 61.7,
+   "z": 45.0
+  },
+  "MundoBlender/Ondas da chapa": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": 64.0,
+   "z": 28.2
+  },
+  "MundoBlender/Paineis de concreto da obra": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": 242.9,
+   "z": 124.5
+  },
+  "MundoBlender/Palitos": {
+   "pontos": 18,
+   "via": "Rua de paralelepipedo",
+   "x": 0.3,
+   "z": 42.1
+  },
+  "MundoBlender/Palmeira-rafis": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": -10.9,
+   "z": 8.8
+  },
+  "MundoBlender/Palmeira-rafis_001": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": -10.2,
+   "z": 17.1
+  },
+  "MundoBlender/Pilar do muro": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": 54.6,
+   "z": 46.6
+  },
+  "MundoBlender/Pilares da varanda verde": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": -22.8,
+   "z": -115.0
+  },
+  "MundoBlender/Pilares da varanda_007": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": 123.2,
+   "z": -16.8
+  },
+  "MundoBlender/Pilares de pedra do Serra Azul": {
+   "pontos": 1,
+   "via": "Terra batida.001",
+   "x": -236.7,
+   "z": 28.3
+  },
+  "MundoBlender/Pilares de tijolo": {
+   "pontos": 6,
+   "via": "Rua de paralelepipedo",
+   "x": 92.1,
+   "z": 43.1
+  },
+  "MundoBlender/Pintura do muro da Rua de tras": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 57.6,
+   "z": -51.7
+  },
+  "MundoBlender/Porta da loja azul": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 11.0,
+   "z": 47.4
+  },
+  "MundoBlender/Portao de aluminio": {
+   "pontos": 5,
+   "via": "Rua de paralelepipedo",
+   "x": 62.6,
+   "z": 44.1
+  },
+  "MundoBlender/Portao de chapa": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": 64.0,
+   "z": 28.2
+  },
+  "MundoBlender/Portao de ripas": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": 54.6,
+   "z": 46.6
+  },
+  "MundoBlender/Portoes brancos": {
+   "pontos": 2,
+   "via": "Rua de paralelepipedo",
+   "x": 58.3,
+   "z": 45.1
+  },
+  "MundoBlender/Rejunte_001": {
+   "pontos": 17,
+   "via": "Rua de paralelepipedo",
+   "x": -2.7,
+   "z": 38.1
+  },
+  "MundoBlender/Ripado de madeira": {
+   "pontos": 10,
+   "via": "Rua de paralelepipedo",
+   "x": 5.3,
+   "z": 46.1
+  },
+  "MundoBlender/Sobrado branco e laranja barrado": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": -86.4,
+   "z": -109.1
+  },
+  "MundoBlender/Sobrado de tijolo da obra (entrada) portas e janelas": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": 190.2,
+   "z": 39.8
+  },
+  "MundoBlender/Sobrado laranja do bar portas e janelas_001": {
+   "pontos": 3,
+   "via": "Rua de paralelepipedo",
+   "x": -97.3,
+   "z": -122.6
+  },
+  "MundoBlender/Tampo creme": {
+   "pontos": 14,
+   "via": "Rua de paralelepipedo",
+   "x": 46.1,
+   "z": 46.6
+  },
+  "MundoBlender/Tronco_021": {
+   "pontos": 4,
+   "via": "Rua de paralelepipedo",
+   "x": 2.2,
+   "z": -19.6
+  },
+  "MundoBlender/Tronco_154": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": 220.2,
+   "z": 86.4
+  },
+  "MundoBlender/Varanda_007": {
+   "pontos": 1,
+   "via": "Rua de paralelepipedo",
+   "x": 123.2,
+   "z": -16.8
+  }
+ }
+}

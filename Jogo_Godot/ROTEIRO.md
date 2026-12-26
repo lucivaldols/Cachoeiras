@@ -220,3 +220,7 @@ Servem para um tipo novo de missão `quiz`, ou para o locutor da rádio comunit�
 3. **NPCs novos:** Contadora, Mestre das Fitas, Dona da Palha, Seu Guardião e Raizeira.
 4. **Mecânicas novas:** Livro da Pedra Grande no Álbum, quiz, plantar mudas, Dança de Fitas e a gruta da megafauna.
 5. **Revisão da comunidade:** mostrar os textos dos capítulos 5 e 6 à Casa de Cultura (ASPAFF), à AMUVA e às comunidades quilombolas antes de lançar.
+
+## Segundo arco
+
+O arco "O Mapa da Memória" (54 missões novas) está em [ROTEIRO-MAPA-DA-MEMORIA.md](ROTEIRO-MAPA-DA-MEMORIA.md).

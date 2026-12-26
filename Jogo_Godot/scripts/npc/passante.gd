@@ -15,6 +15,7 @@ const FALAS := [
 
 var modelo := "Turista"
 var rota: PackedVector2Array
+var _olho := randf() * 0.2   ## relógio da olhada para a parede
 var mundo: Mundo
 var jogador: Jogador
 var avisar: Callable
@@ -108,6 +109,14 @@ func _physics_process(dt: float) -> void:
 			_i = clampi(_i + 2 * _passo, 0, rota.size() - 1)
 			_parado = randf_range(0.5, 2.5)
 		return
+	_olho -= dt
+	if _olho <= 0.0:        # 26/12 (pedido dele): olha 0,8 m à frente na altura do peito; parede na frente = meia-volta (não atravessa casa)
+		_olho = 0.2
+		if _parede_na_frente(Vector3(falta.x, 0, falta.y).normalized()):
+			_passo = -_passo
+			_i = clampi(_i + _passo, 0, rota.size() - 1)
+			_parado = randf_range(0.3, 1.2)
+			return
 	var anda := falta.limit_length(vel * dt)
 	_pousar(aqui + anda)
 	_olhar(Vector3(falta.x, 0, falta.y), dt * 6.0)
@@ -121,6 +130,14 @@ func _pousar(p: Vector2) -> void:
 func _olhar(d: Vector3, t: float) -> void:
 	if Vector2(d.x, d.z).length() > 0.01:
 		boneco.rotation.y = lerp_angle(boneco.rotation.y, atan2(d.x, d.z), clampf(t, 0.0, 1.0))
+
+
+func _parede_na_frente(f: Vector3) -> bool:
+	var o := global_position + Vector3.UP * 1.0
+	var q := PhysicsRayQueryParameters3D.create(o, o + f * 0.8)
+	q.exclude = [get_rid()]
+	var r := get_world_3d().direct_space_state.intersect_ray(q)
+	return not r.is_empty() and not (r.collider is Jogador) and r.collider.get_parent() != null and not r.collider.is_in_group("passantes") and not r.collider.is_in_group("pessoas")
 
 
 func _alguem_na_frente() -> bool:

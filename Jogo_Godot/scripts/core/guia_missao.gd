@@ -62,7 +62,7 @@ func _conferir_lugares() -> void:
 			continue
 		for nome: String in _faltam(m):
 			var d := jogador.global_position - _ponto(nome)
-			if Vector2(d.x, d.z).length() < _chegada(nome) and (nome != "mirante" or d.y > 4.5):
+			if Vector2(d.x, d.z).length() < _chegada(nome):   # 23/12: o mirante inventado (com escada) saiu do mapa do Blender
 				Jogo.visitar(m.id, nome)
 
 

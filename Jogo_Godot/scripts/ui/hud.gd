@@ -452,7 +452,6 @@ func _falar(npc: Npc, fala: String, oferta: Dictionary) -> void:
 	l.add_child(v)
 	v.add_child(Tema.texto(npc.dados.nome, 24, Tema.SOL, true))
 	v.add_child(Tema.paragrafo(fala, 21))
-	Som.falar(npc.id, fala)
 	var opcoes := HFlowContainer.new()
 	opcoes.add_theme_constant_override("h_separation", 10)
 	opcoes.add_theme_constant_override("v_separation", 10)
@@ -475,30 +474,62 @@ func _falar(npc: Npc, fala: String, oferta: Dictionary) -> void:
 	var tchau := Tema.botao("Agora não" if oferta else "Até logo", fechar)
 	opcoes.add_child(tchau)
 	_abrir(l, 860, true)
+	Som.falar(npc.id, fala)   # 26/12: depois do _abrir; antes, o fechar() da janela anterior calava a resposta das perguntas
 	_focar(primeiro if primeiro else tchau)
 
 
+## Categorias da loja: alimentação (comer e beber), equipamentos (mão, cinto, kit) e roupas (pés e pernas).
+const CATEGORIAS := {"Alimentação": ["vida", "mana"], "Equipamentos": ["cura", "mao", "cinto"], "Roupas": ["pes", "pernas"]}
+var _categoria := ""
+
+
+static func categoria_de(i: Dictionary) -> String:
+	var chave: String = i.get("lugar", i.tipo) if i.tipo == "equipa" else i.tipo
+	for c: String in CATEGORIAS:
+		if chave in CATEGORIAS[c]:
+			return c
+	return "Equipamentos"
+
+
 func abrir_loja() -> void:
+	_categoria = ""
 	_abrir_itens(true, "umbu")
 
 
 func abrir_mochila() -> void:
+	_categoria = ""
 	_abrir_itens(false, "")
 
 
 ## Loja e mochila são a mesma tela: figuras em cima, explicação e botão embaixo.
 func _abrir_itens(na_loja: bool, escolhido: String) -> void:
-	var ids := Jogo.loja.keys().filter(func(id: String) -> bool: return na_loja or Jogo.tem(id) > 0)
+	var ids := Jogo.loja.keys().filter(func(id: String) -> bool: return (na_loja or Jogo.tem(id) > 0) and (_categoria == "" or categoria_de(Jogo.loja[id]) == _categoria))
 	if not escolhido in ids:
 		escolhido = ids[0] if ids else ""
 	var v := Tema.coluna(12)
 	v.add_child(_cabecalho("Loja" if na_loja else "Mochila", "%d moedas" % Jogo.d.moedas))
+	var abas := Tema.linha(8)
+	for c: String in [""] + CATEGORIAS.keys():
+		var aba := Tema.botao(c if c else "Tudo", func() -> void:
+			_categoria = c
+			Som.tocar("clique", -12.0)
+			_abrir_itens(na_loja, ""), c == _categoria)
+		aba.custom_minimum_size = Vector2(150, 48)
+		abas.add_child(aba)
+	v.add_child(abas)
 	v.add_child(Tema.texto("Ataque %d   •   Defesa %d%%   •   Vida %d de %d   •   Mana %d de %d" % [Jogo.ataque(), Jogo.defesa(), Jogo.d.vida, Jogo.VIDA_MAX, Jogo.d.mana, Jogo.mana_max()], 17, Tema.APAGADO))
+	# 23/12: a grade rola dentro de uma caixa do tamanho que sobra da tela (antes a loja passava da tela no celular)
+	var tela := get_viewport().get_visible_rect().size
 	var g := GridContainer.new()
-	g.columns = 5
+	g.columns = clampi(int((min(tela.x - 80.0, 800.0) - 44.0) / 150.0), 2, 5)
 	g.add_theme_constant_override("h_separation", 10)
 	g.add_theme_constant_override("v_separation", 10)
-	v.add_child(g)
+	var rolo := ScrollContainer.new()
+	rolo.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	var linhas := ceili(float(max(ids.size(), 1)) / g.columns)
+	rolo.custom_minimum_size = Vector2(g.columns * 151.0, clampf(tela.y - 400.0, 150.0, linhas * 148.0))
+	rolo.add_child(g)
+	v.add_child(rolo)
 	for id: String in ids:
 		g.add_child(_cartao(id, na_loja, id == escolhido))
 	var l := Tema.linha(14)
@@ -543,7 +574,7 @@ func _abrir_itens(na_loja: bool, escolhido: String) -> void:
 		v.add_child(baixo)
 	else:
 		v.add_child(fim)
-	_abrir(v, 800)
+	_abrir(v, min(800.0, get_viewport().get_visible_rect().size.x - 40.0))
 	_focar(fim)
 
 
@@ -730,10 +761,24 @@ func abrir_mapa() -> void:
 	m.jogador = jogador
 	m.guia = guia
 	m.inteiro = true
-	m.custom_minimum_size = Vector2(590, 510)
 	m.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
-	v.add_child(m)
 	var b := Tema.botao("Voltar ao jogo", fechar, true)
+	if Jogo.mapa.get("mundo_glb", false):
+		# mapa real é comprido (norte-sul): fica à esquerda, na altura da tela; título e botões à direita, sempre visíveis
+		var alto := clampf(get_viewport().get_visible_rect().size.y - 150.0, 300.0, 760.0)
+		m.custom_minimum_size = Vector2(alto * 0.5, alto)
+		var fila := Tema.linha(18)
+		fila.add_child(m)
+		v.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		v.custom_minimum_size.x = 300
+		fila.add_child(v)
+		v.add_child(b)
+		if Territorio.dados():
+			v.add_child(Tema.botao("Painel ambiental", abrir_painel_ambiental))
+		_abrir(fila, alto * 0.5 + 340)
+		return
+	m.custom_minimum_size = Vector2(590, 510)
+	v.add_child(m)
 	if Territorio.dados():
 		var l := Tema.linha(10)
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -772,53 +817,121 @@ func abrir_painel_ambiental(ano := 0) -> void:
 	_focar(b)
 
 
+## Menu principal do jogo (pausa): atalhos para tudo, em botões grandes para o dedo.
 func abrir_pausa() -> void:
 	var v := Tema.coluna(12)
-	v.add_child(Tema.texto("Pausa", 30, Tema.SOL, true))
-	var b := Tema.botao("Continuar", fechar, true)
+	v.add_child(_cabecalho("Menu", "Nível %d   •   %d moedas" % [Jogo.nivel(), Jogo.d.moedas]))
+	var b := Tema.botao("Continuar aventura", fechar, true)
 	v.add_child(b)
-	v.add_child(Tema.botao("Som: " + ("ligado" if Jogo.d.som else "desligado"), func() -> void:
-		Jogo.d.som = not Jogo.d.som
-		Som.ligar(Jogo.d.som)
-		abrir_pausa()))
-	for c: String in Som.CANAIS:     # barras de volume: música (rádio e paredão), efeitos e ambiente
-		var l := Tema.linha(14)
-		var t := Tema.texto(Som.CANAIS[c], 20)
-		t.custom_minimum_size.x = 120
-		l.add_child(t)
-		var s := HSlider.new()
-		s.min_value = 0.0
-		s.max_value = 1.0
-		s.step = 0.05
-		s.value = float(Jogo.d.volumes.get(c, 1.0))
-		s.custom_minimum_size = Vector2(360, 40)
-		s.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		s.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-		var n := Tema.texto("%d%%" % roundi(s.value * 100), 18, Tema.APAGADO)
-		n.custom_minimum_size.x = 60
-		s.value_changed.connect(func(x: float) -> void:
-			Jogo.d.volumes[c] = x
-			Som.volume(c, x)
-			n.text = "%d%%" % roundi(x * 100)
-			if c == "efeitos":
-				Som.tocar("clique", -8.0))
-		l.add_child(s)
-		l.add_child(n)
-		v.add_child(l)
-	if not OS.has_feature("mobile"):
-		v.add_child(Tema.botao("Botões na tela: " + ("sim" if Controles.toque else "não"), func() -> void:
-			Controles.toque = not Controles.toque
-			abrir_pausa()))
-	v.add_child(Tema.botao("Voltar para a praça", func() -> void:
-		fechar()
-		voltar_para_praca()))
+	var g := GridContainer.new()
+	g.columns = 3
+	g.add_theme_constant_override("h_separation", 10)
+	g.add_theme_constant_override("v_separation", 10)
+	for par: Array in [["Mapa", abrir_mapa], ["Missões", abrir_missoes], ["Mochila", abrir_mochila], ["Loja", abrir_loja],
+			["Álbum de fotos", abrir_album], ["Personalizar", abrir_mochila], ["Configurações", abrir_config], ["Salvar progresso", func() -> void:
+				Jogo.salvar()
+				avisar("Progresso salvo no celular")
+				fechar()], ["Voltar para a praça", func() -> void:
+				fechar()
+				voltar_para_praca()]]:
+		var x := Tema.botao(par[0], par[1])
+		x.custom_minimum_size = Vector2(200, 62)
+		x.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		g.add_child(x)
+	v.add_child(g)
 	v.add_child(Tema.botao("Salvar e ir para o início", func() -> void:
 		fechar(false)
 		voltar_ao_inicio.emit()))
 	if not OS.has_feature("mobile"):
 		v.add_child(Tema.paragrafo("Andar: W A S D ou setas   •   Correr: Shift   •   Pular: Espaço\nUsar: E   •   Câmera: V   •   Mochila: B   •   Álbum: Tab   •   Mapa: M   •   Rádio: N\nAtacar: clique ou F   •   Grito: Q   •   Escudo: R   •   Fruta, água e kit: 1, 2, 3", 16, Tema.APAGADO))
-	_abrir(v, 680)
+	_abrir(v, 700)
 	_focar(b)
+
+
+## Barra deslizante com rótulo e valor; devolve a linha pronta.
+func _deslizar(rotulo: String, de: float, ate: float, passo: float, valor: float, formato: Callable, mudou: Callable) -> HBoxContainer:
+	var l := Tema.linha(14)
+	var t := Tema.texto(rotulo, 20)
+	t.custom_minimum_size.x = 190
+	l.add_child(t)
+	var s := HSlider.new()
+	s.min_value = de
+	s.max_value = ate
+	s.step = passo
+	s.value = valor
+	s.custom_minimum_size = Vector2(300, 40)
+	s.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	s.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	var n := Tema.texto(formato.call(valor), 18, Tema.APAGADO)
+	n.custom_minimum_size.x = 70
+	s.value_changed.connect(func(x: float) -> void:
+		mudou.call(x)
+		n.text = formato.call(x))
+	l.add_child(s)
+	l.add_child(n)
+	return l
+
+
+## Configurações: som, volumes, câmera e controles de toque (tamanho, opacidade, joystick flutuante). Fica salvo no progresso.
+func abrir_config() -> void:
+	var v := Tema.coluna(10)
+	v.add_child(_cabecalho("Configurações", "fica salvo no celular"))
+	var pct := func(x: float) -> String: return "%d%%" % roundi(x * 100)
+	v.add_child(Tema.botao("Som: " + ("ligado" if Jogo.d.som else "desligado"), func() -> void:
+		Jogo.d.som = not Jogo.d.som
+		Som.ligar(Jogo.d.som)
+		abrir_config()))
+	for c: String in Som.CANAIS:     # música (rádio e paredão), efeitos e ambiente
+		v.add_child(_deslizar(Som.CANAIS[c], 0.0, 1.0, 0.05, float(Jogo.d.volumes.get(c, 1.0)), pct, func(x: float) -> void:
+			Jogo.d.volumes[c] = x
+			Som.volume(c, x)
+			if c == "efeitos":
+				Som.tocar("clique", -8.0)))
+	v.add_child(_deslizar("Câmera (sensib.)", 0.3, 2.5, 0.1, float(Jogo.cfg("sens")), pct, func(x: float) -> void: Jogo.ajustar("sens", x)))
+	v.add_child(_deslizar("Tamanho dos botões", 0.7, 1.4, 0.05, float(Jogo.cfg("tam")), pct, func(x: float) -> void: Jogo.ajustar("tam", x)))
+	v.add_child(_deslizar("Opacidade", 0.2, 1.0, 0.05, float(Jogo.cfg("opac")), pct, func(x: float) -> void: Jogo.ajustar("opac", x)))
+	v.add_child(Tema.botao("Joystick: " + ("aparece onde o dedo toca" if Jogo.cfg("flutuante") else "fixo no canto"), func() -> void:
+		Jogo.ajustar("flutuante", not Jogo.cfg("flutuante"))
+		abrir_config()))
+	if not OS.has_feature("mobile"):
+		v.add_child(Tema.botao("Botões na tela: " + ("sim" if Controles.toque else "não"), func() -> void:
+			Controles.toque = not Controles.toque
+			abrir_config()))
+	v.add_child(Tema.botao("Padrão dos controles", func() -> void:
+		for k: String in Jogo.CONFIG:
+			Jogo.ajustar(k, Jogo.CONFIG[k])
+		abrir_config()))
+	var volta := Tema.botao("Voltar ao menu", func() -> void:
+		Jogo.salvar()
+		abrir_pausa(), true)
+	v.add_child(volta)
+	_abrir(v, 760)
+	_focar(volta)
+
+
+## Missões em andamento, com o objetivo e quanto falta; embaixo, quantas já foram cumpridas.
+func abrir_missoes() -> void:
+	var v := Tema.coluna(10)
+	var feitas := Jogo.missoes.filter(func(m: Dictionary) -> bool: return Jogo.estado(m.id) == "concluida").size()
+	v.add_child(_cabecalho("Missões", "%d de %d cumpridas" % [feitas, Jogo.missoes.size()]))
+	var lista := Jogo.ativas()
+	if lista.is_empty():
+		v.add_child(Tema.paragrafo("Nenhuma missão em andamento. Converse com os moradores da vila (o ! em cima da cabeça) para receber uma.", 19))
+	var rolar := ScrollContainer.new()
+	rolar.custom_minimum_size = Vector2(0, mini(lista.size(), 4) * 92)
+	rolar.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	var c := Tema.coluna(8)
+	c.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	rolar.add_child(c)
+	for m: Dictionary in lista:
+		c.add_child(Tema.texto("%s   (%d de %d)   +%d moedas" % [m.titulo, Jogo.feito(m.id), int(m.get("total", 1)), int(m.get("moedas", 0))], 20, Tema.SOL, true))
+		c.add_child(Tema.paragrafo(str(m.get("objetivo", "")), 17, Tema.APAGADO))
+	if lista:
+		v.add_child(rolar)
+	var volta := Tema.botao("Voltar ao menu", abrir_pausa, true)
+	v.add_child(volta)
+	_abrir(v, 760)
+	_focar(volta)
 
 
 func voltar_para_praca() -> void:

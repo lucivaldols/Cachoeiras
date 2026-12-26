@@ -12,7 +12,7 @@ def vinheta(seed):
     for k in range(8):
         F.add(k*b,M.zabumba(k%2==0),.8); F.add(k*b+.5*b,M.triangulo(True),.3,.4)
     return (F.L+F.R)/2
-for i in range(1,7):
+for i in range(1,13):   # 26/12: 6 falas novas (b7 a b12)
     v=ler(f'{D}/fala_gemini/b{i}.wav'); v=v/np.sqrt(np.mean(v**2))*10**(-19/20)
     j=vinheta(i); cama=M.lpf(M.baiao('c',67,118,int(len(v)/SR/2.03)+3,40+i).L,1200)
     cama=cama/np.sqrt(np.mean(cama**2))*10**(-35/20)

@@ -4,9 +4,9 @@ extends CharacterBody3D
 ## sozinho devagar pelas ruas e para quando tem gente ou carro na frente.
 
 const MEDIDAS := {  # comprimento, largura, altura (m)
-	"Picape_Paredao": Vector3(4.6, 1.8, 2.1), "Picape": Vector3(4.6, 1.8, 1.8),
+	"Picape_Paredao": Vector3(4.6, 1.8, 2.1), "Picape": Vector3(4.6, 1.8, 1.8), "Moto": Vector3(2.1, 0.7, 1.25),
 	"Popular": Vector3(3.8, 1.66, 1.5), "Perua": Vector3(4.3, 1.74, 1.95)}
-const NOMES := {"Picape_Paredao": "a picape do paredão", "Picape": "a picape", "Popular": "o carro", "Perua": "a perua"}
+const NOMES := {"Picape_Paredao": "a picape do paredão", "Picape": "a picape", "Popular": "o carro", "Perua": "a perua", "Moto": "a moto"}
 const MAXIMA := 13.0      ## m/s, uns 47 km/h
 const RE := 4.5
 const ACELERA := 5.5
@@ -22,17 +22,23 @@ var motorista: Jogador             ## quem está dirigindo agora
 var alcance := 3.6
 var meio := 1.0
 var vel := 0.0
+var e_moto := false             ## moto: o piloto aparece sentado e ela deita na curva
+var _inclina := 0.0
+## Onde o quadril do piloto fica, no jeito da moto (banco a 0,98 m, um pouco atrás do meio).
+const BANCO_MOTO := Vector3(0.0, 1.03, -0.28)
 var _alvo := 0
 var _rodas: Array[Node3D] = []
 var _frente: Array[Node3D] = []
 var _giro_rodas := 0.0
 var _andou := 0.0
-var _som_motor: AudioStreamPlayer3D
+var _som_motor: AudioStreamPlayer3D   ## 26/12: ronco que sobe quando acelera (guia/sons_motor.py)
+var _acel := 0.0
 var _paredao: AudioStreamPlayer3D
 
 
 func _ready() -> void:
 	motion_mode = CharacterBody3D.MOTION_MODE_FLOATING
+	e_moto = modelo == "Moto"
 	var cena := load("res://assets/carros/%s.glb" % modelo) as PackedScene
 	var corpo := cena.instantiate()
 	add_child(corpo)
@@ -49,6 +55,17 @@ func _ready() -> void:
 	forma.shape = caixa
 	forma.position.y = 0.45 + (m.z - 0.45) / 2.0
 	add_child(forma)
+	_som_motor = AudioStreamPlayer3D.new()
+	var w := load("res://audio/motor_%s.wav" % ("moto" if e_moto else "carro")) as AudioStreamWAV
+	w.loop_mode = AudioStreamWAV.LOOP_FORWARD
+	w.loop_begin = 0
+	w.loop_end = int(w.get_length() * w.mix_rate)
+	_som_motor.stream = w
+	_som_motor.bus = "efeitos"
+	_som_motor.position = Vector3(0, 0.8, 1.2)
+	_som_motor.unit_size = 5.0
+	_som_motor.max_distance = 45.0
+	add_child(_som_motor)
 	if rota.is_empty():
 		add_to_group("interativo")
 	else:
@@ -88,6 +105,7 @@ func interagir(quem: Jogador) -> void:
 		if not Radio.ligado:
 			Radio.ligar()
 		Som.tocar("clique", -8.0)
+		Som.tocar("partida", -6.0)
 	_tocar_paredao()
 
 
@@ -95,6 +113,21 @@ func interagir(quem: Jogador) -> void:
 func porta() -> Vector3:
 	var m: Vector3 = MEDIDAS.get(modelo, Vector3(4, 1.7, 1.6))
 	return global_position + global_basis.x * (m.y / 2.0 + 0.9) + Vector3.UP * 0.3
+
+
+## Ronco: só no veículo dirigido. Tom e volume sobem com a velocidade; o acelerador dá um empurrão a mais.
+func _roncar(dt: float) -> void:
+	if not motorista:
+		if _som_motor.playing:
+			_som_motor.stop()
+		_acel = 0.0
+		return
+	if not _som_motor.playing:
+		_som_motor.play()
+	var r := clampf(absf(vel) / MAXIMA, 0.0, 1.0)
+	var alvo := (0.85 + r * (1.5 if e_moto else 1.2) + _acel * 0.25)
+	_som_motor.pitch_scale = lerpf(_som_motor.pitch_scale, alvo, 1.0 - exp(-4.0 * dt))
+	_som_motor.volume_db = lerpf(_som_motor.volume_db, -14.0 + r * 6.0 + _acel * 4.0, 1.0 - exp(-6.0 * dt))
 
 
 func _tocar_paredao() -> void:
@@ -120,6 +153,7 @@ func _physics_process(dt: float) -> void:
 		if absf(vel) > 0.05:
 			_andar(dt, 0.0)
 	_girar_rodas(dt)
+	_roncar(dt)
 	if _paredao and Engine.get_physics_frames() % 30 == 0:
 		_tocar_paredao()
 
@@ -127,6 +161,7 @@ func _physics_process(dt: float) -> void:
 func _dirigir(dt: float) -> void:
 	var c := motorista.direcao if not Jogo.painel_aberto else Vector2.ZERO
 	var quer := -c.y
+	_acel = maxf(quer, 0.0)
 	if quer > 0.05:
 		vel = move_toward(vel, MAXIMA * quer, (ACELERA if vel >= 0.0 else FREIA) * dt)
 	elif quer < -0.05:
@@ -182,7 +217,9 @@ func _tem_alguem_na_frente() -> bool:
 
 func _andar(dt: float, volante: float) -> void:
 	if absf(vel) > 0.01:
-		rotation.y += volante * 0.6 * vel / ENTRE_EIXOS * dt
+		rotation.y += volante * 0.6 * vel / (1.45 if e_moto else ENTRE_EIXOS) * dt
+	if e_moto:   # deita para dentro da curva, mais quanto mais rápido
+		_inclina = lerpf(_inclina, -volante * clampf(absf(vel) / MAXIMA, 0.0, 1.0) * 0.45, 1.0 - exp(-6.0 * dt))
 	velocity = global_basis.z * vel
 	velocity.y = 0.0
 	move_and_slide()
@@ -203,7 +240,7 @@ func _assentar() -> void:
 	var hd := mundo.altura(p.x - l.x, p.z - l.z)
 	global_position.y = (hf + ht + he + hd) / 4.0
 	var y := rotation.y
-	rotation = Vector3(-atan2(hf - ht, m.x * 0.76), y, atan2(he - hd, m.y * 0.8))
+	rotation = Vector3(-atan2(hf - ht, m.x * 0.76), y, _inclina if e_moto else atan2(he - hd, m.y * 0.8))
 
 
 func _girar_rodas(dt: float) -> void:

@@ -16,12 +16,12 @@ general/ios/enabled=false
 
 config/name="Caça às Cachoeiras"
 config/description="Aventura e educação ambiental em Itaitu, Jacobina-BA"
-config/version="0.7.0"
+config/version="0.11.0"
 run/main_scene="res://scenes/main.tscn"
 config/quit_on_go_back=false
 config/features=PackedStringArray("4.7", "GL Compatibility")
-boot_splash/bg_color=Color(0.09, 0.2, 0.22, 1)
-boot_splash/show_image=false
+boot_splash/bg_color=Color(0.06, 0.12, 0.1, 1)
+boot_splash/image="res://textures/capa_splash.png"
 config/icon="res://icon.png"
 
 [autoload]

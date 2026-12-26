@@ -12,6 +12,7 @@ VOZ = dict(
  vendedor=(A, '+4Hz', '+8%'), mestre_fitas=(A, '+2Hz', '+10%'), guardiao=(A, '-16Hz', '-14%'),
  vendedora=(F, '+5Hz', '+8%'), dona_palha=(F, '-7Hz', '-8%'), raizeira=(F, '-14Hz', '-16%'),
  contadora=(T, '-3Hz', '-6%'),
+ tropeiro=(A, '-12Hz', '-10%'), torcedora=(F, '+9Hz', '+10%'),      # 23/12: NPCs das missões novas
  # personagens que a pessoa joga: narram as curiosidades
  Guia=(A, '+10Hz', '+2%'), Turista=(A, '+3Hz', '+0%'), Brigadista=(A, '-5Hz', '+0%'),
  Ambientalista=(A, '+7Hz', '-3%'), Aventureira=(T, '+5Hz', '+4%'))

@@ -2,7 +2,9 @@ class_name ControlesDeToque
 extends Control
 ## Joystick e botões para celular. Cuida de cada dedo separado: dá para andar, olhar e pular ao mesmo tempo.
 
-const RAIO := 78.0
+const RAIO0 := 78.0
+var RAIO := RAIO0      ## muda com o tamanho escolhido nas Configurações
+var _base := Vector2.ZERO   ## lugar do joystick parado (o flutuante volta para cá)
 const PEDAIS := ["esquerda", "direita", "acelerar", "frear"]   ## no carro: volante e pedais separados
 
 var botoes := {}          ## ação -> [centro, raio, texto]
@@ -29,11 +31,15 @@ func _ready() -> void:
 	set_anchors_and_offsets_preset(PRESET_FULL_RECT)
 	mouse_filter = MOUSE_FILTER_IGNORE
 	resized.connect(_arrumar)
+	Jogo.config_mudou.connect(_arrumar)
 	_arrumar()
 
 
 func _arrumar() -> void:
-	_centro = Vector2(150, size.y - 150)
+	var k := float(Jogo.cfg("tam"))
+	RAIO = RAIO0 * k
+	_base = Vector2(150, size.y - 150) + Vector2(-1, 1) * (k - 1.0) * 40.0
+	_centro = _base
 	_ponta = _centro
 	if dirigindo:   # volante na esquerda, pedais na direita, como num carro de verdade
 		botoes = {
@@ -56,6 +62,10 @@ func _arrumar() -> void:
 		"camera": [size - Vector2(66, 340), 34.0, "Câmera"],
 	}
 	# os três da barra de baixo são desenhados pelo Hud; aqui só recebem o dedo
+	for acao: String in botoes:       # tamanho: o raio cresce e o botão se afasta do canto na mesma medida
+		var b: Array = botoes[acao]
+		b[0] = size - (size - b[0]) * k
+		b[1] = b[1] * k
 	for i in 3:
 		botoes[Hud.RAPIDOS[i][0]] = [Vector2(size.x / 2 + (i - 1) * Hud.CASA, size.y - 52), 34.0, ""]
 	queue_redraw()
@@ -63,6 +73,7 @@ func _arrumar() -> void:
 
 func soltar_tudo() -> void:
 	_dedo_joy = -1
+	_centro = _base
 	_ponta = _centro
 	_dedos_olhar.clear()
 	for acao: String in _dedos_botao.values():
@@ -105,8 +116,11 @@ func _apertou(dedo: int, p: Vector2) -> void:
 				Controles.apertar(acao)
 			get_viewport().set_input_as_handled()
 			return
-	if not dirigindo and p.distance_to(_centro) < RAIO * 1.9 and _dedo_joy < 0:
+	var flutua: bool = Jogo.cfg("flutuante") and p.x < size.x * 0.42 and p.y > size.y * 0.35
+	if not dirigindo and _dedo_joy < 0 and (p.distance_to(_centro) < RAIO * 1.9 or flutua):
 		_dedo_joy = dedo
+		if flutua and p.distance_to(_base) >= RAIO * 1.9:   # joystick flutuante: nasce embaixo do polegar
+			_centro = Vector2(clampf(p.x, RAIO + 20, size.x * 0.42), clampf(p.y, size.y * 0.35, size.y - RAIO - 20))
 		_mover_joystick(p)
 	elif p.y > 120.0:
 		_dedos_olhar[dedo] = true
@@ -115,6 +129,7 @@ func _apertou(dedo: int, p: Vector2) -> void:
 func _soltou(dedo: int) -> void:
 	if dedo == _dedo_joy:
 		_dedo_joy = -1
+		_centro = _base
 		_ponta = _centro
 		Controles.joystick = Vector2.ZERO
 	_dedos_olhar.erase(dedo)
@@ -142,18 +157,20 @@ func _mover_joystick(p: Vector2) -> void:
 
 
 func _draw() -> void:
+	var op := float(Jogo.cfg("opac"))     ## opacidade escolhida: 0,55 é o padrão de antes
+	var ko := op / 0.55
 	if not dirigindo:
-		draw_circle(_centro, RAIO + 14, Color(0.08, 0.19, 0.18, 0.4))
-		draw_arc(_centro, RAIO + 14, 0, TAU, 48, Color(1, 0.96, 0.87, 0.6), 3.0, true)
-		draw_circle(_ponta, 36, Color(1, 0.96, 0.87, 0.85))
+		draw_circle(_centro, RAIO + 14, Color(0.08, 0.19, 0.18, minf(0.4 * ko, 0.9)))
+		draw_arc(_centro, RAIO + 14, 0, TAU, 48, Color(1, 0.96, 0.87, minf(0.6 * ko, 1.0)), 3.0, true)
+		draw_circle(_ponta, 36 * RAIO / RAIO0, Color(1, 0.96, 0.87, minf(0.85 * ko, 1.0)))
 	var fonte: Font = preload("res://fonts/nunito-900.woff2")
 	for acao: String in botoes:
 		var b: Array = botoes[acao]
 		if b[2] == "" or (acao == "interagir" and not tem_alvo):
 			continue
 		var aceso: bool = acao in _dedos_botao.values() or (acao == "correr" and Controles.correr_toque and cansado <= 0.0) or acao == "interagir"
-		draw_circle(b[0], b[1], Color(Tema.SOL, 0.9) if aceso else Color(0.08, 0.19, 0.18, 0.55))
-		draw_arc(b[0], b[1], 0, TAU, 40, Color(1, 0.96, 0.87, 0.75), 3.0, true)
+		draw_circle(b[0], b[1], Color(Tema.SOL, 0.9) if aceso else Color(0.08, 0.19, 0.18, op))
+		draw_arc(b[0], b[1], 0, TAU, 40, Color(1, 0.96, 0.87, minf(0.75 * ko, 1.0)), 3.0, true)
 		if acao == "esquerda" or acao == "direita":   # seta desenhada, sem depender da fonte
 			var lado := -1.0 if acao == "esquerda" else 1.0
 			var c: Vector2 = b[0]

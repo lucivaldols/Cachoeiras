@@ -14,6 +14,9 @@ const PERSONAGENS: Array[String] = ["Guia", "Turista", "Aventureira", "Brigadist
 const XP_POR_NIVEL := 100
 const VIDA_MAX := 100
 const CABEM := 9 ## quantos de cada fruta ou bebida cabem na mochila
+## Ajustes dos controles de toque (menu Configurações): sensibilidade da câmera, tamanho e opacidade dos botões, joystick que aparece onde o dedo toca.
+const CONFIG := {"sens": 1.0, "tam": 1.0, "opac": 0.55, "flutuante": true}
+signal config_mudou
 
 var mapa: Dictionary
 var missoes: Array
@@ -96,7 +99,8 @@ func painel(ponto: String) -> void:
 
 func _novo() -> Dictionary:
 	return {"versao": 1, "personagem": "Guia", "moedas": 0, "xp": 0, "missoes": {}, "album": [], "coletados": [], "posicao": [], "som": true,
-		"vida": VIDA_MAX, "mana": 100, "itens": {"umbu": 2, "agua": 1}, "usando": {}, "radio_volume": 0.7, "carro": "", "volumes": {"musica": 1.0, "efeitos": 1.0, "ambiente": 1.0}}
+		"vida": VIDA_MAX, "mana": 100, "itens": {"umbu": 2, "agua": 1}, "usando": {}, "radio_volume": 0.7, "carro": "", "volumes": {"musica": 1.0, "efeitos": 1.0, "ambiente": 1.0},
+		"config": CONFIG.duplicate()}
 
 
 static func ler_json(caminho: String) -> Variant:
@@ -134,6 +138,12 @@ func restaurar(lido: Variant) -> bool:
 	for c: String in Som.CANAIS:
 		d.volumes[c] = clampf(float(d.volumes.get(c, 1.0)), 0.0, 1.0)
 	Som.aplicar(d.volumes)
+	for k: String in CONFIG:      # salvo antigo ou estragado: completa e põe dentro do limite
+		if typeof(d.config.get(k)) != typeof(CONFIG[k]):
+			d.config[k] = CONFIG[k]
+	d.config.sens = clampf(d.config.sens, 0.3, 2.5)
+	d.config.tam = clampf(d.config.tam, 0.7, 1.4)
+	d.config.opac = clampf(d.config.opac, 0.2, 1.0)
 	_arrumar_mochila()
 	mudou.emit()
 	return true
@@ -155,6 +165,17 @@ func _arrumar_mochila() -> void:
 	d.mana = clampi(d.mana, 0, mana_max())
 
 
+func cfg(k: String) -> Variant:
+	return d.get("config", CONFIG).get(k, CONFIG[k]) if d else CONFIG[k]
+
+
+func ajustar(k: String, v: Variant) -> void:
+	if not d.has("config"):
+		d.config = CONFIG.duplicate()
+	d.config[k] = v
+	config_mudou.emit()
+
+
 func salvar() -> void:
 	if sem_salvar or not jogando:
 		return
@@ -167,8 +188,10 @@ func recomecar(personagem: String) -> void:
 	var som: bool = d.som
 	var vol: float = d.radio_volume
 	var volumes: Dictionary = d.volumes
+	var config: Dictionary = d.get("config", CONFIG.duplicate())
 	d = _novo()
 	d.volumes = volumes
+	d.config = config
 	d.som = som
 	d.radio_volume = vol
 	d.personagem = personagem
@@ -268,6 +291,9 @@ func registrar(especie: String) -> bool:
 	d.moedas += 10
 	especie_registrada.emit(especie)
 	_ganhar_xp(10)
+	if d.album.size() % 5 == 0:   # educação ambiental: cada 5 espécies fotografadas vale um prêmio
+		d.moedas += 25
+		aviso.emit("Guardião da biodiversidade: %d espécies no álbum, +25 moedas" % d.album.size())
 	evento("registro", especie)
 	return true
 

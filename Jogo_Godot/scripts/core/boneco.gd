@@ -78,6 +78,54 @@ func golpear() -> void:
 	_preso = anim.get_animation("Atacar").length
 
 
+## Pose de quem pilota a moto: senta, pernas para a pedaleira, mãos no guidão. Montada sobre os ossos.
+func pilotar() -> void:
+	if not tem("Pilotar") and not _criar_pilotar():
+		return
+	_preso = 0.0
+	tocar("Pilotar", 1.0, 0.25)
+
+
+func _criar_pilotar() -> bool:
+	if not anim:
+		return false
+	var e: Skeleton3D = find_children("*", "Skeleton3D", true, false)[0]
+	# direção de cada osso, com o boneco olhando para +Z (L fica em +X); pai antes do filho
+	var alvo := [
+		["coluna", Vector3(0, 1, 0.32)], ["peito", Vector3(0, 1, 0.12)],
+		["coxa.L", Vector3(0.22, -0.18, 1)], ["canela.L", Vector3(0.06, -1, -0.12)],
+		["coxa.R", Vector3(-0.22, -0.18, 1)], ["canela.R", Vector3(-0.06, -1, -0.12)],
+		["braco.L", Vector3(0.38, -0.55, 1)], ["antebraco.L", Vector3(0.12, -0.2, 1)],
+		["braco.R", Vector3(-0.38, -0.55, 1)], ["antebraco.R", Vector3(-0.12, -0.2, 1)],
+	]
+	var a := Animation.new()
+	a.length = 1.0
+	var raiz := anim.get_node(anim.root_node)
+	var posado := {}   # osso -> base global já posada
+	for par: Array in alvo:
+		var osso := e.find_bone(par[0])
+		if osso < 0:
+			continue
+		var pai := _global_posado(e, e.get_bone_parent(osso), posado)
+		var b := _apontar(e, osso, pai, par[1])
+		posado[osso] = pai * b
+		var t := a.add_track(Animation.TYPE_ROTATION_3D)
+		a.track_set_path(t, NodePath(str(raiz.get_path_to(e)) + ":" + e.get_bone_name(osso)))
+		a.rotation_track_insert_key(t, 0.0, b.get_rotation_quaternion())
+	a.loop_mode = Animation.LOOP_LINEAR
+	anim.get_animation_library("").add_animation("Pilotar", a)
+	return true
+
+
+## Base global de um osso, usando a pose já montada dos pais (ou o repouso).
+func _global_posado(e: Skeleton3D, osso: int, posado: Dictionary) -> Basis:
+	if osso < 0:
+		return Basis()
+	if posado.has(osso):
+		return posado[osso]
+	return _global_posado(e, e.get_bone_parent(osso), posado) * e.get_bone_rest(osso).basis.orthonormalized()
+
+
 func _criar_golpe() -> bool:
 	var e: Skeleton3D = find_children("*", "Skeleton3D", true, false)[0]
 	var braco := e.find_bone("braco.R")

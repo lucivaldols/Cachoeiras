@@ -17,10 +17,12 @@ const CARROS := [
 	["Picape", "Picape", "Vai bem na estrada de terra."],
 	["Popular", "Carro popular", "Leve e econômico para rodar na vila."],
 	["Perua", "Perua", "Cabe a família inteira e a farofa."],
+	["Moto", "Moto de trilha", "Sobe a serra e as estradas de terra."],
 ]
-const VERSAO := "0.5.3"
+var VERSAO := str(ProjectSettings.get_setting("application/config/version", ""))   ## lida do project.godot, para não ficar velha
 
 ## Em frente à igreja, de costas para ela.
+const IGREJA := Vector2(18.0, -2.0)   ## frente da igreja matriz (portas amarelas), para o menu
 const LUGAR := Vector3(145.2, 0, 94.0)
 const FRENTE := Vector3(-0.954, 0, 0.299)
 ## Vitrine da garagem: na rua de pedra ao lado da praça, com a rua livre atrás da câmera.
@@ -118,18 +120,18 @@ func _arrumar(dt: float) -> void:
 		_carro.visible = pagina == "garagem"
 	match pagina:
 		"menu", "config":
-			var k := _cachoeira()
-			var dir: Vector2 = (k.queda - k.heroi).normalized()
+			# 26/12 (pedido dele): a paisagem do menu é a praça em frente à igreja (fachada das portas amarelas, x 17, olhando para leste)
+			var dir := Vector2(1, 0)
 			var lat := Vector2(-dir.y, dir.x)
-			var h: Vector2 = k.heroi + lat * 1.2
+			var h: Vector2 = IGREJA - dir * 13.0 + lat * 4.5      # mais para a direita: a árvore da praça fica à esquerda da fachada, como na foto do ponto 1
 			_heroi.position = _no_chao(h)
-			_heroi.rotation.y = atan2(-dir.x, -dir.y)
+			_heroi.rotation.y = atan2(-dir.x, -dir.y) + 0.35      # de frente para a câmera, meio de lado para a igreja
 			_amigo.position = _no_chao(h + lat * 1.6 + dir * 1.4)
-			_amigo.rotation.y = atan2(-dir.x, -dir.y) + 0.4
-			var giro := sin(_tempo * 0.12) * 0.18
-			var cam: Vector2 = k.heroi - dir.rotated(giro) * 7.5 - lat * 1.6
-			camera.position = _no_chao(cam) + Vector3.UP * 2.2
-			camera.look_at(_no_chao(k.heroi + dir * 9.0) + Vector3.UP * 3.2)
+			_amigo.rotation.y = atan2(-dir.x, -dir.y) - 0.2
+			var giro := sin(_tempo * 0.12) * 0.15
+			var cam: Vector2 = h - dir.rotated(giro) * 8.0 + lat * 0.6
+			camera.position = _no_chao(cam) + Vector3.UP * 1.9
+			camera.look_at(_no_chao(IGREJA + dir * 4.0 + lat * 1.5) + Vector3.UP * 5.0)
 		"inicio":
 			var p := LUGAR + FRENTE * 2.5
 			_heroi.position = Vector3(p.x, mundo.altura(p.x, p.z), p.z)

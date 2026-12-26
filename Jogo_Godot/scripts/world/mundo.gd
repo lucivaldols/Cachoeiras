@@ -47,15 +47,232 @@ func _ready() -> void:
 	_ondas = _textura("agua")
 	_mat_folhas = _folha(0.018, 1.5, 0.35)
 	_mat_capim = _folha(0.22, 1.3, 0.9)
-	_bytes = FileAccess.get_file_as_bytes("res://data/malhas.bin")
+	if not Jogo.mapa.get("mundo_glb", false):   # 26/12: só o mapa antigo usa malhas.bin (170 MB); no GLB ele era lido e não usado
+		_bytes = FileAccess.get_file_as_bytes("res://data/malhas.bin")
 	_luz()
-	_terreno()
-	_casas()
-	_agua()
-	_props()
-	_plantas()
-	_paredes()
+	if Jogo.mapa.get("mundo_glb", false):   # mapa real do Blender: um GLB só, nas coordenadas do Blender
+		_mundo_glb()
+		_criar_nuvens()
+		_props()
+		_plantas()   # mata das trilhas (mundo_glb.py); perto vira árvore completa, longe só copa
+	else:
+		_terreno()
+		_casas()
+		_agua()
+		_props()
+		_plantas()
+		_paredes()
 	_bytes = PackedByteArray()
+
+
+## Mundo do GLB exportado do Blender (Vila_Itaitu_3D/exportar_glb.py): o desenho vem inteiro de lá.
+## Colisão: "Terreno-colonly" vira chão pelo importador; peças marcadas "chao" (ruas, calçadas, praça, trilhas, pontes)
+## ganham colisão exata; "parede" ganha caixa; "tronco" ganha cilindro. A altura e a água para NPC, bicho e nado vêm do terreno.bin.
+const GLB := "res://assets/mundo/vila.glb"
+const LONGE_PEQUENO := 230.0   ## peça pequena (planta, móvel, poste) some depois desta distância
+
+func _mundo_glb() -> void:
+	_h = FileAccess.get_file_as_bytes("res://data/terreno.bin").to_float32_array()
+	_pintura = _imagem("pintura")
+	_piso = _imagem("piso")
+	var cena := (load(GLB) as PackedScene).instantiate() as Node3D
+	cena.name = "MundoBlender"
+	add_child(cena)
+	var conta := {"chao": 0, "parede": 0, "tronco": 0, "terreno": 0}
+	var longe := LONGE_PEQUENO * (0.65 if Jogo.leve else 1.0)
+	for n: Node in cena.find_children("*", "MeshInstance3D", true, false):
+		var m := n as MeshInstance3D
+		var marca: String = str((m.get_meta("extras", {}) as Dictionary).get("jogo", "")) if m.has_meta("extras") else ""
+		if marca == "" and m.get_parent() and m.get_parent().has_meta("extras"):
+			marca = str((m.get_parent().get_meta("extras") as Dictionary).get("jogo", ""))
+		var caixa := m.global_transform * m.get_aabb()
+		if m.name.begins_with("Terreno"):
+			conta.terreno += 1
+			m.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+			_cor_glb(m)
+		elif marca == "chao":
+			conta.chao += 1        # rua, calçada e trilha pisam no relevo de colisão (sem degrau de meio-fio que trava)
+			_piso_glb(m)
+		elif marca == "parede":
+			m.create_trimesh_collision()   # forma exata: caixa do contorno invadia a rua (parede invisível)
+			conta.parede += 1
+		elif marca == "tronco" and maxf(caixa.size.x, caixa.size.z) > 1.5:
+			m.create_trimesh_collision()   # 23/12: troncos juntados num objeto só viravam UM cilindro gigante (parede invisível na Rua do Cemitério)
+			conta.tronco += 1
+		elif marca == "tronco":
+			var b := _corpo(cena)
+			var f := CylinderShape3D.new()
+			f.radius = maxf(0.15, minf(caixa.size.x, caixa.size.z) * 0.5)
+			f.height = caixa.size.y
+			_forma(b, f, caixa.get_center())
+			conta.tronco += 1
+		# 26/12 Fase B: reboco, tábua e casca. Fica FORA da cadeia if/elif acima: dentro dela tirava a colisão das paredes e troncos (0.10.6 e 0.10.7)
+		if not m.name.begins_with("Terreno"):
+			_superficie_glb(m, marca == "parede")   # no chão só pega o que o _piso_glb deixou (ponte, deck, meio-fio)
+		if caixa.size.length() < 15.0 and marca != "chao":
+			m.visibility_range_end = longe
+			m.visibility_range_end_margin = 20.0
+	for c: Node in cena.find_children("Terreno*", "StaticBody3D", true, false):
+		c.queue_free()        # o terreno simplificado do Blender ficava acima da rua em vários pontos
+	_chao_glb()
+	print("mundo GLB: ", conta)
+
+
+## Chão de colisão: relevo do Blender medido de cima (inclui ruas, calçadas, praça e trilhas).
+## Grade de 4 m no mapa todo e de 1 m na vila (onde a fina existe, a grossa desce 1 m para não aparecer).
+func _chao_glb() -> void:
+	var f: Dictionary = Jogo.mapa.get("fina", {})
+	var fx0: float = f.get("origem", [0, 0])[0]
+	var fz0: float = f.get("origem", [0, 0])[1]
+	var fn: int = f.get("celulas", [0, 0])[0]
+	var fp: float = f.get("passo", 1.0)
+	var fim := (fn - 1) * fp
+	var dados := FileAccess.get_file_as_bytes("res://data/colisao.bin").to_float32_array()   # feito no guia/mundo_glb.py
+	_relevo_colisao("Chao", dados, _nx, _nz, Vector3(_ox + (_nx - 1) * _passo / 2, 0, _oz + (_nz - 1) * _passo / 2), _passo)
+	if fn > 0:
+		var fina := FileAccess.get_file_as_bytes("res://data/chao_vila.bin").to_float32_array()
+		_relevo_colisao("ChaoVila", fina, fn, fn, Vector3(fx0 + fim / 2, 0, fz0 + fim / 2), fp)
+
+
+func _relevo_colisao(nome: String, dados: PackedFloat32Array, nx: int, nz: int, centro: Vector3, passo: float) -> void:
+	var forma := HeightMapShape3D.new()
+	forma.map_width = nx
+	forma.map_depth = nz
+	forma.map_data = dados
+	var corpo := StaticBody3D.new()
+	corpo.name = nome
+	corpo.position = centro
+	add_child(corpo)
+	_forma(corpo, forma)
+	(corpo.get_child(0) as Node3D).scale = Vector3.ONE * passo
+
+
+## O chão do Blender guarda a cor do uso do solo (MapBiomas) no vértice; o material do glTF passa a usá-la.
+## O material do Blender (paralelepípedo de nós) chega ao GLB como cor lisa. Aqui o piso ganha a textura da v7,
+## pelo nome do material: rua de pedra, laje da praça e da calçada, cimento e terra.
+const PISOS := {
+	"Rua de paralelepipedo": ["paralelepipedo", 1.4, Color(1.45, 1.38, 1.26)], "Rua da Palha": ["paralelepipedo", 1.4, Color(1.48, 1.37, 1.2)],   # tom clareado pelas fotos dos pontos 1, 5 e 6 (pedra cinza-bege)   # 26/12: textura da skill pisos-e-paisagismo, 1 quadro = 1,4 m (fiadas de 17,5 cm)
+	"Caminho de pedra": ["calcada", 1.8, Color(1.0, 1.0, 1.0)], "Lajes da praca": ["laje", 4.8, Color(1.75, 1.62, 1.45)],
+	"Calcada clara": ["laje", 2.4, Color(1.6, 1.55, 1.45)], "Calcada escura": ["laje", 2.4, Color(1.2, 1.15, 1.08)],
+	"Cimento do beco": ["laje", 3.0, Color(1.3, 1.3, 1.3)],
+	"Terra batida da trilha": ["terra", 5.0, Color(0.68, 0.56, 0.45)],   # estradas vicinais e trilhas (24/12): a de cima ficava laranja demais
+	"Terra batida": ["terra", 5.0, Color(1.0, 0.9, 0.8)],
+	"Asfalto da estrada": ["terra", 5.0, Color(0.62, 0.52, 0.43)],   # 25/12: estrada das cachoeiras (tertiary do OSM) era cor lisa; vira terra batida como o resto do caminho
+	"Asfalto": ["asfalto", 3.0, Color(1.0, 1.0, 1.0)],                 # 25/12: BA-425 sem textura (agente fiscal)
+}
+var _mat_piso := {}
+
+func _piso_glb(m: MeshInstance3D) -> void:
+	if not m.mesh:
+		return
+	for i in m.mesh.get_surface_count():
+		var orig := m.get_active_material(i)
+		if not orig:
+			continue
+		var nome := orig.resource_name
+		for chave: String in PISOS:
+			if not nome.begins_with(chave):
+				continue
+			if not _mat_piso.has(chave):
+				var d: Array = PISOS[chave]
+				var sm := ShaderMaterial.new()
+				sm.shader = preload("res://shaders/piso_glb.gdshader")
+				sm.set_shader_parameter("textura", load("res://textures/%s.png" % d[0]))
+				var rel := "res://textures/%s_relevo.png" % d[0]
+				sm.set_shader_parameter("relevo", load(rel) if ResourceLoader.exists(rel) else load("res://textures/calcada_relevo.png"))
+				sm.set_shader_parameter("forca_relevo", 1.0 if ResourceLoader.exists(rel) else 0.0)
+				sm.set_shader_parameter("mancha", load("res://textures/terra.png"))
+				sm.set_shader_parameter("escala", d[1])
+				var t: Color = d[2]
+				sm.set_shader_parameter("tinta", Vector3(t.r, t.g, t.b))
+				_mat_piso[chave] = sm
+			m.set_surface_override_material(i, _mat_piso[chave])
+			break
+
+
+## Fase B (26/12): paredes, madeiras e troncos ganham textura (guia/texturas_faseB.py) multiplicada pela cor do material.
+const SUPERFICIES := {
+	"Parede": ["reboco", 2.0], "Caiado": ["reboco", 2.0],   # "Amarelo da igreja" saiu (26/12): na foto do ponto 1 é pintura lisa de porta e friso
+	"Cal da igreja": ["reboco", 2.0], "Branco sujo": ["reboco", 2.0], "Meio-fio caiado": ["reboco", 1.0],
+	"Madeira": ["madeira", 1.2], "Deck de madeira": ["madeira", 1.2], "Tabuas": ["madeira", 1.2], "Tora de madeira": ["casca", 1.0],
+	"Casca de arvore": ["casca", 1.5],
+}
+## Peça marcada "parede" pela exportação: o que não é destes materiais vira reboco (as cores "Verde lateral", "Parede 58"... não têm nome comum).
+const NAO_REBOCO := ["Amarelo", "Esquadria", "Preto", "Vaso", "Aluminio", "Metal", "Folha", "Flor", "Mercadorias", "Grade", "Palha", "Vidro", "Mural",
+	"Pedra", "Tijolo", "Bloco", "Plastico", "Telha", "Interior", "Fundo", "Moldura", "Branco moldura", "Letra"]
+var _mat_sup := {}
+
+func _superficie_glb(m: MeshInstance3D, eh_parede := false) -> void:
+	if not m.mesh:
+		return
+	for i in m.mesh.get_surface_count():
+		var orig := m.get_active_material(i) as BaseMaterial3D
+		if not orig or orig.albedo_texture or orig.vertex_color_use_as_albedo or orig.transparency != BaseMaterial3D.TRANSPARENCY_DISABLED:
+			continue
+		var nome := orig.resource_name
+		var achou := ""
+		for chave: String in SUPERFICIES:
+			if nome.begins_with(chave):
+				achou = chave
+				break
+		if achou == "" and eh_parede and not NAO_REBOCO.any(func(k: String) -> bool: return nome.begins_with(k)):
+			achou = "Parede"
+		if achou != "":
+			if not _mat_sup.has(nome):
+				var d: Array = SUPERFICIES[achou]
+				var sm := ShaderMaterial.new()
+				sm.shader = preload("res://shaders/parede_glb.gdshader")
+				sm.set_shader_parameter("textura", load("res://textures/%s.png" % d[0]))
+				sm.set_shader_parameter("relevo", load("res://textures/%s_relevo.png" % d[0]))
+				sm.set_shader_parameter("escala", d[1])
+				sm.set_shader_parameter("tinta", orig.albedo_color)
+				sm.set_shader_parameter("aspereza", orig.roughness)
+				_mat_sup[nome] = sm
+			m.set_surface_override_material(i, _mat_sup[nome])
+
+
+## Fase B (26/12): nuvens. Cartões brancos longe (600 a 900 m), sempre virados para a câmera, que seguem o jogador e
+## giram devagar: ele nunca chega nelas e o céu não precisa ser refeito a cada quadro (barato no celular).
+var _nuvens: Node3D
+
+func _criar_nuvens() -> void:
+	_nuvens = Node3D.new()
+	_nuvens.name = "Nuvens"
+	add_child(_nuvens)
+	var mat := StandardMaterial3D.new()
+	mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	mat.albedo_texture = load("res://textures/nuvem.png")
+	mat.billboard_mode = BaseMaterial3D.BILLBOARD_FIXED_Y
+	mat.disable_fog = true
+	mat.cull_mode = BaseMaterial3D.CULL_DISABLED
+	var r := RandomNumberGenerator.new()
+	r.seed = 26
+	var n := 5 if Jogo.leve else 8
+	for i in n:
+		var q := MeshInstance3D.new()
+		var qm := QuadMesh.new()
+		var lado := r.randf_range(170.0, 300.0)
+		qm.size = Vector2(lado, lado * 0.5)
+		q.mesh = qm
+		q.material_override = mat
+		q.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		var ang := TAU * i / n + r.randf_range(-0.3, 0.3)
+		var dist := r.randf_range(600.0, 900.0)
+		q.position = Vector3(cos(ang) * dist, r.randf_range(230.0, 330.0), sin(ang) * dist)
+		_nuvens.add_child(q)
+
+
+func _cor_glb(m: MeshInstance3D) -> void:
+	if not m.mesh:
+		return
+	for i in m.mesh.get_surface_count():
+		var mat := m.get_active_material(i) as BaseMaterial3D
+		if mat and m.mesh.surface_get_format(i) & Mesh.ARRAY_FORMAT_COLOR:
+			mat = mat.duplicate() as BaseMaterial3D
+			mat.vertex_color_use_as_albedo = true
+			mat.albedo_color = Color(2.1, 2.0, 1.8)   # MapBiomas vem em cor linear e escura; clareia como no render do Blender
+			m.set_surface_override_material(i, mat)
 
 
 func _amostra(x: float, z: float, canal: int) -> float:
@@ -141,6 +358,11 @@ func _luz() -> void:
 func _terreno() -> void:
 	var bruto := FileAccess.get_file_as_bytes("res://data/terreno.bin")
 	_h = bruto.to_float32_array()
+	if FileAccess.file_exists("res://data/altura.bin"):     # vila 3D: altura do piso de verdade (rua, praça, chão), para carro, NPC e bichos
+		var alt := FileAccess.get_file_as_bytes("res://data/altura.bin").to_float32_array()
+		if alt.size() == _h.size() / 4:
+			for i in alt.size():
+				_h[i * 4] = alt[i]
 	_pintura = _imagem("pintura")
 	_piso = _imagem("piso")
 	var mat := ShaderMaterial.new()
@@ -245,6 +467,10 @@ func _casas() -> void:
 	mat.set_shader_parameter("grao", _textura("areia_grao"))
 	mat.set_shader_parameter("laje", _textura("laje"))
 	mat.set_shader_parameter("laje_relevo", _textura("laje_relevo"))
+	if ResourceLoader.exists("res://textures/vila3d_atlas.png"):     # vila 3D: cores e texturas assadas do Blender
+		var at := _textura("vila3d_atlas")
+		mat.set_shader_parameter("atlas", at)
+		mat.set_shader_parameter("atlas_n", Vector2(32.0, float(at.get_height()) / 128.0))
 	for d: Dictionary in Jogo.mapa.malhas.casas:
 		_malha_pronta(d, mat)
 	for d: Dictionary in Jogo.mapa.malhas.colisao:
@@ -718,6 +944,9 @@ func _grupo(pai: Node3D, tipo: String, ts: Array, alcance := 0.0, mat: Material 
 
 
 func _process(dt: float) -> void:
+	if _nuvens and alvo:
+		_nuvens.position = Vector3(alvo.global_position.x, 0.0, alvo.global_position.z)
+		_nuvens.rotation.y += dt * 0.004
 	_relogio -= dt
 	if _relogio > 0.0 or not alvo:
 		return

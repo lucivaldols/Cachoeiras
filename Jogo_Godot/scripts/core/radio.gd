@@ -51,7 +51,8 @@ func _ready() -> void:
 
 func _boletins() -> void:
 	var c: Dictionary = estacoes[3]
-	for f: String in ["comunitaria_1.ogg", "comunitaria_2.ogg", "comunitaria_3.ogg", "comunitaria_4.ogg", "comunitaria_5.ogg", "comunitaria_6.ogg"]:
+	for i in range(1, 13):   # 26/12: 12 falas (guia/radio/fala.ps1); a que não tiver arquivo fica de fora
+		var f := "comunitaria_%d.ogg" % i
 		if ResourceLoader.exists(PASTA + f):
 			c.faixas.append([f, ""])
 

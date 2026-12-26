@@ -91,5 +91,19 @@
   "valor": 30,
   "preco": 12,
   "texto": "Recupera 30 de vida. Feito de mandioca, nas casas de farinha da vila."
+ },
+ "banana": {
+  "nome": "Banana",
+  "tipo": "vida",
+  "valor": 20,
+  "preco": 8,
+  "texto": "Recupera 20 de vida. A banana é a fruta de destaque das roças de Itaitu."
+ },
+ "melaco": {
+  "nome": "Melaço",
+  "tipo": "vida",
+  "valor": 25,
+  "preco": 10,
+  "texto": "Recupera 25 de vida. Os engenhos faziam rapadura, melaço e cachaça."
  }
 }

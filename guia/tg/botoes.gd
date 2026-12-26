@@ -39,8 +39,8 @@ func _ready():
 	await toca(2, t.botoes.direita[0], false); await toca(1, t.botoes.acelerar[0], false); await toca(1, t.botoes.frear[0], true); await espera(2.5); vale(pk.vel < 0.5, "freio parou e deu re (%.1f)" % pk.vel); await toca(1, t.botoes.frear[0], false)
 	vale(pk.global_position.distance_to(p0) > 10.0, "andou %.0f m" % pk.global_position.distance_to(p0))
 	await toca(3, t.botoes.interagir[0], true); await toca(3, t.botoes.interagir[0], false); await espera(0.6); vale(J.carro == null and not t.dirigindo, "saiu pelo botao Sair"); await foto("a_pe_de_novo")
-	P.hud.abrir_pausa(); await espera(0.3); await foto("pausa_volumes")
-	var barras: Array = P.hud.painel.find_children("*", "HSlider", true, false); vale(barras.size() == Som.CANAIS.size(), "%d barras de volume" % barras.size())
+	P.hud.abrir_config(); await espera(0.3); await foto("pausa_volumes")
+	var barras: Array = P.hud.painel.find_children("*", "HSlider", true, false); vale(barras.size() == Som.CANAIS.size() + 3, "%d barras: volumes + camera, tamanho, opacidade" % barras.size())
 	barras[0].value = 0.3; barras[2].value = 0.0
 	vale(absf(AudioServer.get_bus_volume_db(AudioServer.get_bus_index("musica")) - linear_to_db(0.3)) < 0.1 and AudioServer.is_bus_mute(AudioServer.get_bus_index("ambiente")), "musica 30%, ambiente mudo")
 	vale(Jogo.d.volumes.musica == 0.3, "volume guardado no jogo salvo"); P.hud.fechar()

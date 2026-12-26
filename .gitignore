@@ -12,3 +12,9 @@ __pycache__/
 *.tmp
 Jogo_Godot/addons/admob/ios/bin/
 Jogo_Godot/android/
+
+# copias de seguranca e trabalhos fora do jogo (grandes)
+guia/copias/
+guia/personagens/
+# 26/12: a vila 3D usa o GLB; malhas.bin (170 MB) so serve ao mapa antigo e passa do limite do GitHub
+Jogo_Godot/data/malhas.bin

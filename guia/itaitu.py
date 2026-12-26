@@ -6,8 +6,9 @@ from PIL import Image,ImageDraw,ImageFilter,ImageChops
 from scipy.ndimage import gaussian_filter,gaussian_filter1d,map_coordinates
 from shapely.geometry import Polygon,LineString,Point
 from geo import *; import casas as K
-G=os.path.abspath('../Jogo_Godot'); rng=np.random.default_rng(7)
-X0,X1,Z0,Z1,P_=-480,400,-480,280,2; NX,NZ=(X1-X0)//P_+1,(Z1-Z0)//P_+1; X,Z=np.meshgrid(np.linspace(X0,X1,NX),np.linspace(Z0,Z1,NZ))
+G=os.path.abspath(os.environ.get('ITAITU_G','../Jogo_Godot')); rng=np.random.default_rng(7)
+X0,X1,Z0,Z1,P_=-480,int(os.environ.get('ITAITU_X1',400)),-480,int(os.environ.get('ITAITU_Z1',280)),2;   # ITAITU_X1/Z1: mapa maior (cópia vila 3D)
+NX,NZ=(X1-X0)//P_+1,(Z1-Z0)//P_+1; X,Z=np.meshgrid(np.linspace(X0,X1,NX),np.linspace(Z0,Z1,NZ))
 def ss(a,b,x): t=np.clip((x-a)/(b-a),0,1); return t*t*(3-2*t)
 def suave(P,n=8):
     P=np.array(P,float); Q=np.vstack([2*P[0]-P[1],P,2*P[-1]-P[-2]]); o=[]
